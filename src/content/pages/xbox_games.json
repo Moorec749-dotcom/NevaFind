@@ -1,0 +1,51 @@
+{
+  "hero": {
+    "eyebrow": "Xbox Games",
+    "headline": "Xbox Series X|S & Xbox Games",
+    "headlineAccent": "Browse Every Title",
+    "subhead": "From Xbox Series X|S exclusives to backward-compatible classics — find the games you want at the best prices on Amazon and eBay.",
+    "amazonHref": "https://amzn.to/4g9ZNXf",
+    "ebayHref": "https://ebay.us/ACfa3x"
+  },
+  "sections": [
+    {
+      "id": "xbox-series-games",
+      "title": "Xbox Series X|S Games",
+      "description": "Optimised for Xbox Series X|S — including Xbox exclusives, Game Pass titles available to buy, and the latest multi-platform releases.",
+      "amazonHref": "https://amzn.to/4g9ZNXf",
+      "ebayHref": "https://ebay.us/ACfa3x",
+      "amazonBullets": [
+        "Xbox Series X|S exclusives",
+        "New releases",
+        "Action & adventure",
+        "Sports & racing"
+      ],
+      "ebayBullets": [
+        "New & used Xbox Series games",
+        "Bundle deals",
+        "Pre-owned titles",
+        "eBay Money Back Guarantee"
+      ]
+    },
+    {
+      "id": "xbox-one-games",
+      "title": "Xbox One Games",
+      "description": "The Xbox One library plays on Xbox Series X|S via backward compatibility — thousands of titles available at great value.",
+      "amazonHref": "https://amzn.to/4g9ZNXf",
+      "ebayHref": "https://ebay.us/ACfa3x",
+      "amazonBullets": [
+        "Xbox One exclusives",
+        "Backward-compatible titles",
+        "New & sealed copies",
+        "Multi-platform titles"
+      ],
+      "ebayBullets": [
+        "New & used Xbox One games",
+        "Bulk game lots",
+        "Pre-owned titles",
+        "eBay Money Back Guarantee"
+      ]
+    }
+  ],
+  "futureNote": "Individual game listings with live prices will be added when the eBay API integration is complete."
+}

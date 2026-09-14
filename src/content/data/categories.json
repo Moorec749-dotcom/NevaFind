@@ -1,0 +1,232 @@
+[
+  {
+    "id": "ps5-consoles",
+    "slug": "ps5-consoles",
+    "name": "PS5 & PS5 Pro",
+    "platform": "playstation",
+    "tagline": "Next-gen PlayStation gaming.",
+    "description": "PlayStation 5 consoles, bundles, and the PS5 Pro — the fastest, most powerful PlayStation ever made. Browse current listings on Amazon and eBay to find the right model at the best price.",
+    "image": "/airo-assets/images/gaming/ps5-console",
+    "amazonHref": "https://amzn.to/4g9ZNXf",
+    "ebayHref": "https://ebay.us/ACfa3x",
+    "amazonBullets": [
+      "PS5 Digital Edition",
+      "PS5 Disc Edition",
+      "PS5 Pro",
+      "PS5 bundles"
+    ],
+    "ebayBullets": [
+      "New & used PS5 consoles",
+      "Bundle deals with games",
+      "PS5 Pro listings",
+      "eBay Money Back Guarantee"
+    ]
+  },
+  {
+    "id": "ps4",
+    "slug": "ps4",
+    "name": "PS4 & PS4 Pro",
+    "platform": "playstation",
+    "tagline": "Thousands of great games at great value.",
+    "description": "The PlayStation 4 library is one of the greatest in gaming history. Browse PS4 Slim, PS4 Pro, and bundle listings on Amazon and eBay at every budget.",
+    "image": "/airo-assets/images/gaming/ps4-console",
+    "amazonHref": "https://amzn.to/4g9ZNXf",
+    "ebayHref": "https://ebay.us/ACfa3x",
+    "amazonBullets": [
+      "PS4 Slim 1TB",
+      "PS4 Pro 1TB",
+      "PS4 console bundles",
+      "Refurbished options"
+    ],
+    "ebayBullets": [
+      "New & used PS4 consoles",
+      "PS4 Pro listings",
+      "Bundle deals",
+      "eBay Money Back Guarantee"
+    ]
+  },
+  {
+    "id": "xbox-series",
+    "slug": "xbox-series",
+    "name": "Xbox Series X & Series S",
+    "platform": "xbox",
+    "tagline": "Microsoft's most powerful consoles ever.",
+    "description": "Xbox Series X delivers true 4K gaming and Xbox Series S brings next-gen performance at a budget-friendly price. Both include access to Xbox Game Pass. Browse current listings on Amazon and eBay.",
+    "image": "/airo-assets/images/gaming/xbox-console",
+    "amazonHref": "https://amzn.to/4g9ZNXf",
+    "ebayHref": "https://ebay.us/ACfa3x",
+    "amazonBullets": [
+      "Xbox Series X 1TB",
+      "Xbox Series S 512GB",
+      "Xbox Series X 2TB",
+      "Xbox bundles with Game Pass"
+    ],
+    "ebayBullets": [
+      "New & used Xbox Series X",
+      "Xbox Series S listings",
+      "Bundle deals",
+      "eBay Money Back Guarantee"
+    ]
+  },
+  {
+    "id": "ps-games",
+    "slug": "ps-games",
+    "name": "PlayStation Games",
+    "platform": "playstation",
+    "tagline": "PS5 exclusives, PS4 classics, and new releases.",
+    "description": "Browse PlayStation games — PS5 exclusives, PS4 titles, new releases, and all-time classics. Shop on Amazon or eBay to find the best prices on the games you want.",
+    "image": "/airo-assets/images/gaming/games-ps5-exclusives",
+    "amazonHref": "https://amzn.to/4g9ZNXf",
+    "ebayHref": "https://ebay.us/ACfa3x",
+    "amazonBullets": [
+      "PS5 exclusive titles",
+      "PS4 games",
+      "New releases",
+      "PlayStation hits"
+    ],
+    "ebayBullets": [
+      "New & used PS5 games",
+      "PS4 game listings",
+      "Bundle deals",
+      "eBay Money Back Guarantee"
+    ]
+  },
+  {
+    "id": "xbox-games",
+    "slug": "xbox-games",
+    "name": "Xbox Games",
+    "platform": "xbox",
+    "tagline": "Xbox exclusives, Game Pass titles, and new releases.",
+    "description": "Browse Xbox games — Series X|S titles, Xbox exclusives, Game Pass games, and backward-compatible classics. Shop on Amazon or eBay to find the best prices.",
+    "image": "/airo-assets/images/gaming/games-xbox-titles",
+    "amazonHref": "https://amzn.to/4g9ZNXf",
+    "ebayHref": "https://ebay.us/ACfa3x",
+    "amazonBullets": [
+      "Xbox Series X|S titles",
+      "Xbox exclusives",
+      "New releases",
+      "Backward-compatible games"
+    ],
+    "ebayBullets": [
+      "New & used Xbox games",
+      "Bundle deals",
+      "Xbox One titles",
+      "eBay Money Back Guarantee"
+    ]
+  },
+  {
+    "id": "ps-controllers",
+    "slug": "ps-controllers",
+    "name": "PlayStation Controllers",
+    "platform": "playstation",
+    "tagline": "DualSense, DualSense Edge, and more.",
+    "description": "Browse PlayStation controllers — the DualSense with haptic feedback and adaptive triggers, the DualSense Edge pro controller, and accessories. Shop on Amazon or eBay.",
+    "image": "/airo-assets/images/gaming/dualsense-controller",
+    "amazonHref": "https://amzn.to/4g9ZNXf",
+    "ebayHref": "https://ebay.us/ACfa3x",
+    "amazonBullets": [
+      "DualSense Wireless Controller",
+      "DualSense Edge pro controller",
+      "DualSense colours & editions",
+      "DualShock 4 (PS4)"
+    ],
+    "ebayBullets": [
+      "New & used DualSense",
+      "DualSense Edge listings",
+      "Bundle deals",
+      "eBay Money Back Guarantee"
+    ]
+  },
+  {
+    "id": "xbox-controllers",
+    "slug": "xbox-controllers",
+    "name": "Xbox Controllers",
+    "platform": "xbox",
+    "tagline": "Xbox Wireless, Elite Series 2, and more.",
+    "description": "Browse Xbox controllers — the standard Xbox Wireless Controller, the Xbox Elite Series 2 pro controller, and special editions. Compatible with Xbox Series X|S, Xbox One, and PC.",
+    "image": "/airo-assets/images/gaming/xbox-controller",
+    "amazonHref": "https://amzn.to/4g9ZNXf",
+    "ebayHref": "https://ebay.us/ACfa3x",
+    "amazonBullets": [
+      "Xbox Wireless Controller",
+      "Xbox Elite Series 2",
+      "Special edition controllers",
+      "Xbox One controllers"
+    ],
+    "ebayBullets": [
+      "New & used Xbox controllers",
+      "Elite Series 2 listings",
+      "Bundle deals",
+      "eBay Money Back Guarantee"
+    ]
+  },
+  {
+    "id": "headsets",
+    "slug": "headsets",
+    "name": "Gaming Headsets",
+    "platform": "both",
+    "tagline": "Immersive audio for PlayStation and Xbox.",
+    "description": "Browse gaming headsets compatible with PS5, PS4, Xbox Series X|S, and PC — from Sony's PULSE 3D to premium options from SteelSeries, HyperX, and Turtle Beach.",
+    "image": "/airo-assets/images/gaming/headset",
+    "amazonHref": "https://amzn.to/4g9ZNXf",
+    "ebayHref": "https://ebay.us/ACfa3x",
+    "amazonBullets": [
+      "PlayStation PULSE 3D Wireless",
+      "SteelSeries Arctis Nova Pro",
+      "HyperX Cloud II Wireless",
+      "Turtle Beach Stealth 600"
+    ],
+    "ebayBullets": [
+      "New & used gaming headsets",
+      "PS5 & Xbox compatible",
+      "Bundle deals",
+      "eBay Money Back Guarantee"
+    ]
+  },
+  {
+    "id": "storage",
+    "slug": "storage",
+    "name": "Storage & SSD",
+    "platform": "both",
+    "tagline": "Expand your PS5 or Xbox storage.",
+    "description": "Browse PS5-compatible NVMe SSDs, Xbox expansion cards, and external storage solutions. Never run out of space for your game library.",
+    "image": "/airo-assets/images/gaming/ssd-nvme",
+    "amazonHref": "https://amzn.to/4g9ZNXf",
+    "ebayHref": "https://ebay.us/ACfa3x",
+    "amazonBullets": [
+      "PS5 NVMe SSD (M.2)",
+      "Xbox Expansion Card",
+      "External USB hard drives",
+      "Heatsink options"
+    ],
+    "ebayBullets": [
+      "New & used NVMe SSDs",
+      "Xbox expansion cards",
+      "External drives",
+      "eBay Money Back Guarantee"
+    ]
+  },
+  {
+    "id": "accessories",
+    "slug": "accessories",
+    "name": "Gaming Accessories",
+    "platform": "both",
+    "tagline": "Charging docks, cables, capture cards, and more.",
+    "description": "Browse gaming accessories for PlayStation and Xbox — charging stations, HDMI 2.1 cables, capture cards, and everything else that completes your setup.",
+    "image": "/airo-assets/images/gaming/accessories",
+    "amazonHref": "https://amzn.to/4g9ZNXf",
+    "ebayHref": "https://ebay.us/ACfa3x",
+    "amazonBullets": [
+      "DualSense Charging Station",
+      "Xbox Play & Charge Kit",
+      "HDMI 2.1 cables",
+      "Capture cards"
+    ],
+    "ebayBullets": [
+      "New & used accessories",
+      "Charging docks",
+      "Cable & adapter deals",
+      "eBay Money Back Guarantee"
+    ]
+  }
+]

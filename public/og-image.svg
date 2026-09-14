@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#FAFAF8"/>
+  <rect x="0" y="0" width="1200" height="630" fill="#1C2B3A"/>
+  <!-- Accent bar -->
+  <rect x="80" y="260" width="80" height="6" fill="#D97706" rx="3"/>
+  <!-- Headline -->
+  <text x="80" y="340" font-family="Georgia, serif" font-size="72" font-weight="700" fill="#FFFFFF" letter-spacing="-1">NevaFind</text>
+  <!-- Tagline -->
+  <text x="80" y="400" font-family="Georgia, serif" font-size="32" fill="#FFFFFF" opacity="0.7">Find Better. Buy Smarter.</text>
+  <!-- Sub -->
+  <text x="80" y="450" font-family="Arial, sans-serif" font-size="22" fill="#FFFFFF" opacity="0.5">Independent reviews across Home, Beauty, Electronics, Fashion &amp; more.</text>
+</svg>

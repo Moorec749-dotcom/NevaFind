@@ -1,0 +1,788 @@
+{
+  "hero": {
+    "eyebrow": "Women's Fashion",
+    "headline": "Women's Fashion Reviews & Buying Guides",
+    "subheadline": "Compare handbags, shoes, dresses, jewelry, and accessories to find the best quality, value, and style for every budget.",
+    "image": "/airo-assets/images/fashion/hero"
+  },
+  "stats": [
+    {
+      "id": "fs1",
+      "value": "6 categories",
+      "label": "Handbags, shoes, dresses, jewelry, watches & accessories"
+    },
+    {
+      "id": "fs2",
+      "value": "Black-owned",
+      "label": "Independent designers spotlighted every season"
+    },
+    {
+      "id": "fs3",
+      "value": "No sponsored picks",
+      "label": "Every recommendation is editorially independent"
+    },
+    {
+      "id": "fs4",
+      "value": "$18 – $2,000+",
+      "label": "Budget to luxury covered across every category"
+    }
+  ],
+  "collections": [
+    {
+      "id": "col1",
+      "title": "Luxury Worth the Investment",
+      "description": "Timeless pieces from heritage houses and emerging designers that hold their value — and their shape.",
+      "image": "/airo-assets/images/fashion/collections/luxury",
+      "href": "#featured",
+      "tag": "Luxury"
+    },
+    {
+      "id": "col2",
+      "title": "Chic Under $150",
+      "description": "Trend-forward, well-made, and priced for real life. Our editors' favorite affordable finds that look anything but.",
+      "image": "/airo-assets/images/fashion/collections/affordable",
+      "href": "#affordable",
+      "tag": "Affordable"
+    },
+    {
+      "id": "col3",
+      "title": "Black-Owned Brands We Love",
+      "description": "Independent designers and founders building some of the most exciting fashion labels right now.",
+      "image": "/airo-assets/images/fashion/collections/black-owned",
+      "href": "#black-owned",
+      "tag": "Black-Owned"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat1",
+      "name": "Handbags",
+      "icon": "👜",
+      "href": "#handbags",
+      "count": "Editor's Picks"
+    },
+    {
+      "id": "cat2",
+      "name": "Shoes",
+      "icon": "👠",
+      "href": "#shoes",
+      "count": "Top Rated"
+    },
+    {
+      "id": "cat3",
+      "name": "Dresses",
+      "icon": "👗",
+      "href": "#dresses",
+      "count": "Trending Now"
+    },
+    {
+      "id": "cat4",
+      "name": "Jewelry",
+      "icon": "💎",
+      "href": "#jewelry",
+      "count": "Best Value"
+    },
+    {
+      "id": "cat5",
+      "name": "Watches",
+      "icon": "⌚",
+      "href": "#watches",
+      "count": "Editor's Picks"
+    },
+    {
+      "id": "cat6",
+      "name": "Accessories",
+      "icon": "🧣",
+      "href": "#accessories",
+      "count": "Customer Favorites"
+    }
+  ],
+  "featuredProducts": [
+    {
+      "id": "fp1",
+      "name": "Polène Numéro Un Mini",
+      "brand": "Polène",
+      "brandType": "Luxury",
+      "category": "Handbags",
+      "rating": 4.9,
+      "reviewCount": 1243,
+      "price": "$295",
+      "verdict": "Best Structured Bag",
+      "description": "Parisian minimalism at its finest. Buttery leather, architectural silhouette, and a price that undercuts the big houses without sacrificing quality.",
+      "href": "/reviews/polene-numero-un-mini",
+      "image": "/airo-assets/images/fashion/featured/handbag-polene"
+    },
+    {
+      "id": "fp2",
+      "name": "Sam Edelman Penny Loafer",
+      "brand": "Sam Edelman",
+      "brandType": "Affordable",
+      "category": "Shoes",
+      "rating": 4.7,
+      "reviewCount": 9821,
+      "price": "$110",
+      "verdict": "Best Affordable Flat",
+      "description": "The loafer that proves you don't need to spend $500 for a polished flat. Comfortable from day one, available in a wide range of colors, and built to last.",
+      "href": "/reviews/sam-edelman-penny-loafer",
+      "image": "/airo-assets/images/fashion/featured/shoes-sam-edelman"
+    },
+    {
+      "id": "fp3",
+      "name": "Reformation Slip Dress",
+      "brand": "Reformation",
+      "brandType": "Sustainable",
+      "category": "Dresses",
+      "rating": 4.7,
+      "reviewCount": 3210,
+      "price": "$218",
+      "verdict": "Editor's Pick",
+      "description": "Sustainably made, effortlessly flattering, and available in an unusually wide size range. The dress our editors reach for most.",
+      "href": "/reviews/reformation-slip-dress",
+      "image": "/airo-assets/images/fashion/featured/dress-reformation"
+    },
+    {
+      "id": "fp4",
+      "name": "Mejuri Bold Chain Necklace",
+      "brand": "Mejuri",
+      "brandType": "Affordable Luxury",
+      "category": "Jewelry",
+      "rating": 4.8,
+      "reviewCount": 5432,
+      "price": "$128",
+      "verdict": "Best Everyday Jewelry",
+      "description": "Solid 14k gold-filled, tarnish-resistant, and priced so you can actually wear it every day without anxiety. A genuine alternative to fine jewelry.",
+      "href": "/reviews/mejuri-bold-chain",
+      "image": "/airo-assets/images/fashion/featured/jewelry-mejuri"
+    },
+    {
+      "id": "fp5",
+      "name": "Tissot PRX Powermatic 80",
+      "brand": "Tissot",
+      "brandType": "Affordable Luxury",
+      "category": "Watches",
+      "rating": 4.8,
+      "reviewCount": 2341,
+      "price": "$625",
+      "verdict": "Best Mid-Range Watch",
+      "description": "Swiss-made automatic movement, integrated bracelet, and a design that punches well above its price. The best watch under $1,000 we've reviewed.",
+      "href": "/reviews/tissot-prx-powermatic",
+      "image": "/airo-assets/images/fashion/featured/watch-tissot"
+    },
+    {
+      "id": "fp6",
+      "name": "Loewe Puzzle Bag",
+      "brand": "Loewe",
+      "brandType": "Luxury",
+      "category": "Handbags",
+      "rating": 4.8,
+      "reviewCount": 987,
+      "price": "$2,350",
+      "verdict": "Best Investment Bag",
+      "description": "Architectural, distinctive, and made from the finest Spanish leather. The bag that signals you know exactly what you're doing.",
+      "href": "/reviews/loewe-puzzle-bag",
+      "image": "/airo-assets/images/fashion/featured/handbag-loewe"
+    }
+  ],
+  "trending": [
+    {
+      "id": "tr1",
+      "title": "The Quiet Luxury Wardrobe",
+      "description": "Understated, impeccably made, and built to last. The anti-logo movement is here and it's not going anywhere.",
+      "image": "/airo-assets/images/fashion/trending/quiet-luxury",
+      "tag": "Trending Now",
+      "href": "#featured"
+    },
+    {
+      "id": "tr2",
+      "title": "Best White Sneakers of the Year",
+      "description": "From Golden Goose to New Balance, we tested 24 pairs to find the ones worth the hype — and the ones to skip.",
+      "image": "/airo-assets/images/fashion/trending/sneakers-guide",
+      "tag": "Buying Guide",
+      "href": "/guides/white-sneakers"
+    },
+    {
+      "id": "tr3",
+      "title": "Boots That Go the Distance",
+      "description": "Chelsea, knee-high, combat — our editors wore 18 pairs for a full season to find the ones that hold up.",
+      "image": "/airo-assets/images/fashion/trending/boots-guide",
+      "tag": "Seasonal Pick",
+      "href": "/guides/best-accessories"
+    },
+    {
+      "id": "tr4",
+      "title": "Summer Dresses Under $100",
+      "description": "Breezy, flattering, and actually affordable. The best casual dresses our editors found this season.",
+      "image": "/airo-assets/images/fashion/trending/summer-dresses",
+      "tag": "Budget Finds",
+      "href": "/guides/summer-dresses"
+    }
+  ],
+  "blackOwnedBrands": [
+    {
+      "id": "bob1",
+      "name": "Hanifa",
+      "founder": "Anifa Mvuemba",
+      "specialty": "Sculptural dresses & eveningwear",
+      "priceRange": "$180–$650",
+      "description": "Congolese-American designer Anifa Mvuemba creates body-celebrating silhouettes that have dressed everyone from Beyoncé to Michelle Obama.",
+      "href": "https://hanifa.co"
+    },
+    {
+      "id": "bob2",
+      "name": "Carly Jean Los Angeles",
+      "founder": "Carly Jean",
+      "specialty": "Casual & resort wear",
+      "priceRange": "$45–$180",
+      "description": "Inclusive sizing, vibrant prints, and a California-cool aesthetic. One of the most size-diverse fashion brands we've reviewed.",
+      "href": "https://carlyjeanlosangeles.com"
+    },
+    {
+      "id": "bob3",
+      "name": "Pyer Moss",
+      "founder": "Kerby Jean-Raymond",
+      "specialty": "Luxury ready-to-wear",
+      "priceRange": "$250–$1,200",
+      "description": "Culturally rich, politically engaged, and technically masterful. One of the most important American fashion voices working today.",
+      "href": "https://pyermoss.com"
+    },
+    {
+      "id": "bob4",
+      "name": "Cushnie",
+      "founder": "Carly Cushnie",
+      "specialty": "Luxury eveningwear & suiting",
+      "priceRange": "$400–$2,000",
+      "description": "Sleek, powerful, and unapologetically feminine. Cushnie's tailoring is among the best in American luxury fashion.",
+      "href": "https://cushnie.com"
+    },
+    {
+      "id": "bob5",
+      "name": "Fe Noel",
+      "founder": "Felisha Noel",
+      "specialty": "Resort & vacation wear",
+      "priceRange": "$120–$450",
+      "description": "Caribbean-inspired prints and silhouettes that celebrate joy, color, and the beauty of Black womanhood.",
+      "href": "https://fenoel.com"
+    },
+    {
+      "id": "bob6",
+      "name": "Tia Adeola",
+      "founder": "Tia Adeola",
+      "specialty": "Romantic & sculptural fashion",
+      "priceRange": "$200–$800",
+      "description": "Nigerian-American designer known for her ruffled, romantic aesthetic and meticulous craftsmanship. A rising star in New York fashion.",
+      "href": "https://tiaadeola.com"
+    }
+  ],
+  "handbags": {
+    "sectionTitle": "Best Handbags",
+    "sectionSubtitle": "From investment-grade leather to everyday totes — every bag our editors have tested, ranked, and genuinely loved.",
+    "buyingGuide": {
+      "title": "How to Choose a Handbag That Lasts",
+      "description": "Hardware, stitching, leather grade, and resale value — our editors break down exactly what to look for before you spend.",
+      "href": "/guides/best-luxury-handbags",
+      "cta": "Read the Full Guide"
+    },
+    "seasonalCallout": {
+      "label": "Seasonal Pick",
+      "headline": "The Structured Bag Moment Is Here",
+      "body": "Slouchy is out. Clean lines, architectural silhouettes, and quality leather are dominating every fashion week street style shot right now.",
+      "href": "/guides/best-luxury-handbags"
+    },
+    "budgetTiers": [
+      { "id": "hbt1", "label": "Under $100", "description": "Stylish everyday bags that won't break the bank", "href": "#handbags" },
+      { "id": "hbt2", "label": "Under $300", "description": "Mid-range quality that punches above its price", "href": "#handbags" },
+      { "id": "hbt3", "label": "Investment Pieces", "description": "Bags that hold their value and age beautifully", "href": "/guides/best-luxury-handbags" }
+    ],
+    "products": [
+      {
+        "id": "hb1",
+        "name": "Polène Numéro Un Mini",
+        "brand": "Polène",
+        "brandType": "Luxury",
+        "price": "$295",
+        "verdict": "Best Overall",
+        "rating": 4.9,
+        "reviewCount": 1243,
+        "description": "Parisian minimalism at its finest. Buttery leather, architectural silhouette, and a price that undercuts the big houses without sacrificing quality.",
+        "pros": "Exceptional leather quality · Timeless silhouette · Reasonable price for quality",
+        "href": "/reviews/polene-numero-un-mini",
+        "image": "/airo-assets/images/fashion/cards/handbag-polene"
+      },
+      {
+        "id": "hb2",
+        "name": "Loewe Puzzle Bag",
+        "brand": "Loewe",
+        "brandType": "Luxury",
+        "price": "$2,350",
+        "verdict": "Best Statement Bag",
+        "rating": 4.8,
+        "reviewCount": 987,
+        "description": "Architectural, distinctive, and made from the finest Spanish leather. The bag that signals you know exactly what you're doing.",
+        "pros": "Unique design · Exceptional craftsmanship · Strong resale value",
+        "href": "/reviews/loewe-puzzle-bag",
+        "image": "/airo-assets/images/fashion/cards/handbag-loewe"
+      },
+      {
+        "id": "hb3",
+        "name": "Madewell Transport Tote",
+        "brand": "Madewell",
+        "brandType": "Affordable Luxury",
+        "price": "$168",
+        "verdict": "Best Everyday Tote",
+        "rating": 4.8,
+        "reviewCount": 6543,
+        "description": "Full-grain leather that ages beautifully, a roomy interior, and a price that makes it genuinely accessible. Our most-recommended everyday bag.",
+        "pros": "Ages beautifully · Spacious interior · Great value",
+        "href": "/reviews/madewell-transport-tote",
+        "image": "/airo-assets/images/fashion/cards/handbag-madewell"
+      },
+      {
+        "id": "hb4",
+        "name": "Cuyana Classic Zip Tote",
+        "brand": "Cuyana",
+        "brandType": "Affordable Luxury",
+        "price": "$245",
+        "verdict": "Best Work Bag",
+        "rating": 4.7,
+        "reviewCount": 2109,
+        "description": "Clean lines, a secure zip closure, and leather that looks better with every use. The bag our editors take to every meeting.",
+        "pros": "Professional look · Secure closure · Durable leather",
+        "href": "/reviews/cuyana-classic-zip-tote",
+        "image": "/airo-assets/images/fashion/cards/handbag-cuyana"
+      }
+    ]
+  },
+  "shoes": {
+    "sectionTitle": "Best Shoes",
+    "sectionSubtitle": "Heels, sneakers, boots, and flats — tested for comfort, durability, and style across every price point.",
+    "buyingGuide": {
+      "title": "The Complete Guide to Buying Shoes That Last",
+      "description": "Sole construction, leather grades, sizing quirks, and the brands that consistently deliver — everything you need before you buy.",
+      "href": "/guides/white-sneakers",
+      "cta": "Read the Shoe Guide"
+    },
+    "seasonalCallout": {
+      "label": "Right Now",
+      "headline": "Ballet Flats Are Back — and Better Than Ever",
+      "body": "The quiet luxury movement has fully embraced the ballet flat. Our editors tested 16 pairs to find the ones with real arch support and leather that doesn't crease.",
+      "href": "/guides/white-sneakers"
+    },
+    "budgetTiers": [
+      { "id": "sbt1", "label": "Under $100", "description": "Comfortable, stylish, and built to last", "href": "#shoes" },
+      { "id": "sbt2", "label": "Under $300", "description": "Quality construction at a reasonable price", "href": "#shoes" },
+      { "id": "sbt3", "label": "Investment Heels", "description": "The shoes worth saving up for", "href": "/guides/white-sneakers" }
+    ],
+    "products": [
+      {
+        "id": "sh1",
+        "name": "Manolo Blahnik Hangisi Pumps",
+        "brand": "Manolo Blahnik",
+        "brandType": "Luxury",
+        "price": "$965",
+        "verdict": "Best Investment Heel",
+        "rating": 4.8,
+        "reviewCount": 876,
+        "description": "The heel that launched a thousand wishlists. Genuinely comfortable for a stiletto, impeccably crafted, and a style that never dates.",
+        "pros": "Surprisingly comfortable · Timeless design · Exceptional craftsmanship",
+        "href": "/reviews/manolo-blahnik-hangisi",
+        "image": "/airo-assets/images/fashion/cards/shoes-manolo"
+      },
+      {
+        "id": "sh2",
+        "name": "New Balance 574",
+        "brand": "New Balance",
+        "brandType": "Affordable Luxury",
+        "price": "$89",
+        "verdict": "Best Everyday Sneaker",
+        "rating": 4.8,
+        "reviewCount": 12043,
+        "description": "The sneaker that quietly became the most-worn shoe in our editors' closets. Comfortable from day one, pairs with everything, and holds up for years.",
+        "pros": "Immediate comfort · Versatile styling · Exceptional durability",
+        "href": "/reviews/new-balance-574",
+        "image": "/airo-assets/images/fashion/cards/shoes-nb574"
+      },
+      {
+        "id": "sh3",
+        "name": "Sam Edelman Penny Loafer",
+        "brand": "Sam Edelman",
+        "brandType": "Affordable Luxury",
+        "price": "$110",
+        "verdict": "Best Affordable Flat",
+        "rating": 4.7,
+        "reviewCount": 9821,
+        "description": "The loafer that proves you don't need to spend $500 for a polished flat. Comfortable, well-made, and available in a genuinely wide range of colors.",
+        "pros": "Comfortable from day one · Wide color range · Great value",
+        "href": "/reviews/sam-edelman-penny-loafer",
+        "image": "/airo-assets/images/fashion/cards/shoes-sam-edelman"
+      },
+      {
+        "id": "sh4",
+        "name": "Golden Goose Superstar",
+        "brand": "Golden Goose",
+        "brandType": "Luxury",
+        "price": "$530",
+        "verdict": "Best Luxury Sneaker",
+        "rating": 4.6,
+        "reviewCount": 4312,
+        "description": "Deliberately distressed, Italian-made, and inexplicably addictive. Our editors debated this one — and then kept reaching for it.",
+        "pros": "Italian craftsmanship · Unique aesthetic · Comfortable leather",
+        "href": "/reviews/golden-goose-superstar",
+        "image": "/airo-assets/images/fashion/cards/shoes-golden-goose"
+      }
+    ]
+  },
+  "dresses": {
+    "sectionTitle": "Best Dresses",
+    "sectionSubtitle": "Casual, occasion, and investment dresses — reviewed for fit, fabric quality, and how they actually look on real bodies.",
+    "buyingGuide": {
+      "title": "How to Find a Dress That Actually Fits",
+      "description": "Fabric weight, cut, sizing consistency, and the brands that get it right across size ranges — our editors' complete guide.",
+      "href": "/guides/best-dresses",
+      "cta": "Read the Dress Guide"
+    },
+    "seasonalCallout": {
+      "label": "Summer Picks",
+      "headline": "The Best Summer Dresses Under $100",
+      "body": "Breezy, flattering, and actually affordable. Our editors wore 22 dresses through a full summer to find the ones worth buying.",
+      "href": "/guides/summer-dresses"
+    },
+    "budgetTiers": [
+      { "id": "dbt1", "label": "Under $100", "description": "Casual and summer dresses that look expensive", "href": "#dresses" },
+      { "id": "dbt2", "label": "Under $300", "description": "Elevated everyday and occasion dresses", "href": "#dresses" },
+      { "id": "dbt3", "label": "Investment Dresses", "description": "Pieces worth wearing for decades", "href": "/guides/best-dresses" }
+    ],
+    "products": [
+      {
+        "id": "dr1",
+        "name": "Reformation Slip Dress",
+        "brand": "Reformation",
+        "brandType": "Sustainable",
+        "price": "$218",
+        "verdict": "Best Everyday Dress",
+        "rating": 4.7,
+        "reviewCount": 3210,
+        "description": "Sustainably made, effortlessly flattering, and available in an unusually wide size range. The dress our editors reach for most.",
+        "pros": "Sustainable materials · Flattering cut · Wide size range",
+        "href": "/reviews/reformation-slip-dress",
+        "image": "/airo-assets/images/fashion/cards/dress-reformation"
+      },
+      {
+        "id": "dr2",
+        "name": "Hanifa Amara Dress",
+        "brand": "Hanifa",
+        "brandType": "Black-Owned",
+        "price": "$380",
+        "verdict": "Best Occasion Dress",
+        "rating": 4.9,
+        "reviewCount": 1876,
+        "description": "Congolese-American designer Anifa Mvuemba's body-celebrating silhouettes are unlike anything else on the market. Worth every penny for a special occasion.",
+        "pros": "Stunning silhouette · Exceptional quality · Unique design",
+        "href": "/reviews/hanifa-amara-dress",
+        "image": "/airo-assets/images/fashion/cards/dress-hanifa"
+      },
+      {
+        "id": "dr3",
+        "name": "Quince Washable Silk Dress",
+        "brand": "Quince",
+        "brandType": "Affordable Luxury",
+        "price": "$79",
+        "verdict": "Best Under $100",
+        "rating": 4.6,
+        "reviewCount": 7432,
+        "description": "Real silk, machine washable, and under $80. Our editors were skeptical — and then bought three colors. The best value dress we've ever reviewed.",
+        "pros": "Real silk · Machine washable · Incredible value",
+        "href": "/reviews/quince-washable-silk-dress",
+        "image": "/airo-assets/images/fashion/cards/dress-quince"
+      },
+      {
+        "id": "dr4",
+        "name": "Ulla Johnson Puff-Sleeve Midi",
+        "brand": "Ulla Johnson",
+        "brandType": "Luxury",
+        "price": "$495",
+        "verdict": "Best Investment Dress",
+        "rating": 4.8,
+        "reviewCount": 654,
+        "description": "Romantic, artisanal, and made to last. Ulla Johnson's dresses are the kind you keep for twenty years and wear to everything.",
+        "pros": "Artisanal quality · Timeless romantic style · Exceptional fabric",
+        "href": "/reviews/ulla-johnson-puff-sleeve",
+        "image": "/airo-assets/images/fashion/cards/dress-ulla-johnson"
+      }
+    ]
+  },
+  "jewelry": {
+    "sectionTitle": "Best Jewelry",
+    "sectionSubtitle": "Fine jewelry, gold-filled, and sterling silver — tested for tarnish resistance, durability, and whether they're actually worth the price.",
+    "buyingGuide": {
+      "title": "Fine Jewelry vs. Gold-Filled: What's Actually Worth Buying",
+      "description": "Our editors break down the difference between solid gold, gold-filled, gold-plated, and vermeil — and which brands deliver real quality at each tier.",
+      "href": "/guides/affordable-fine-jewelry",
+      "cta": "Read the Jewelry Guide"
+    },
+    "seasonalCallout": {
+      "label": "Editor's Obsession",
+      "headline": "Layered Necklaces Are the Move Right Now",
+      "body": "The stacked necklace trend isn't going anywhere. Our editors tested 30+ chains to find the ones that don't tangle, tarnish, or turn your neck green.",
+      "href": "/guides/affordable-fine-jewelry"
+    },
+    "budgetTiers": [
+      { "id": "jbt1", "label": "Under $100", "description": "Gold-filled and sterling silver that actually lasts", "href": "#jewelry" },
+      { "id": "jbt2", "label": "Under $300", "description": "Affordable fine jewelry worth investing in", "href": "#jewelry" },
+      { "id": "jbt3", "label": "Fine Jewelry", "description": "Solid gold and diamond pieces for keeps", "href": "/guides/affordable-fine-jewelry" }
+    ],
+    "products": [
+      {
+        "id": "jw1",
+        "name": "Mejuri Bold Chain Necklace",
+        "brand": "Mejuri",
+        "brandType": "Affordable Luxury",
+        "price": "$128",
+        "verdict": "Best Everyday Necklace",
+        "rating": 4.8,
+        "reviewCount": 5432,
+        "description": "Solid 14k gold-filled, tarnish-resistant, and priced so you can actually wear it every day without anxiety. A genuine alternative to fine jewelry.",
+        "pros": "Tarnish-resistant · Everyday wearability · Great value",
+        "href": "/reviews/mejuri-bold-chain",
+        "image": "/airo-assets/images/fashion/cards/jewelry-mejuri"
+      },
+      {
+        "id": "jw2",
+        "name": "Catbird Threadbare Ring",
+        "brand": "Catbird",
+        "brandType": "Affordable Luxury",
+        "price": "$88",
+        "verdict": "Best Stacking Ring",
+        "rating": 4.7,
+        "reviewCount": 3201,
+        "description": "Delicate, beautifully made, and perfect for stacking. Catbird's rings are the ones our editors wear every single day without taking off.",
+        "pros": "Delicate and stackable · Solid 14k gold · Comfortable fit",
+        "href": "/reviews/catbird-threadbare-ring",
+        "image": "/airo-assets/images/fashion/cards/jewelry-catbird"
+      },
+      {
+        "id": "jw3",
+        "name": "Cartier Love Bracelet",
+        "brand": "Cartier",
+        "brandType": "Luxury",
+        "price": "$6,900",
+        "verdict": "Best Investment Piece",
+        "rating": 4.9,
+        "reviewCount": 1087,
+        "description": "The bracelet that has been on every wrist worth noticing for fifty years. Holds its value better than almost any other jewelry purchase you can make.",
+        "pros": "Exceptional resale value · Iconic design · Lifetime craftsmanship",
+        "href": "/reviews/cartier-love-bracelet",
+        "image": "/airo-assets/images/fashion/cards/jewelry-cartier"
+      },
+      {
+        "id": "jw4",
+        "name": "Gorjana Power Gemstone Bracelet",
+        "brand": "Gorjana",
+        "brandType": "Affordable Luxury",
+        "price": "$48",
+        "verdict": "Best Under $50",
+        "rating": 4.6,
+        "reviewCount": 8901,
+        "description": "Gold-filled, tarnish-resistant, and genuinely beautiful. The bracelet our editors recommend to anyone who wants to start building a jewelry collection.",
+        "pros": "Under $50 · Tarnish-resistant · Beautiful everyday piece",
+        "href": "/reviews/gorjana-power-gemstone",
+        "image": "/airo-assets/images/fashion/cards/jewelry-gorjana"
+      }
+    ]
+  },
+  "watches": {
+    "sectionTitle": "Best Watches",
+    "sectionSubtitle": "Luxury timepieces, affordable automatics, and smart watches — reviewed for movement quality, wearability, and long-term value.",
+    "buyingGuide": {
+      "title": "Women's Watches: Investment Pieces vs. Everyday Wearers",
+      "description": "Movement types, case sizes, bracelet vs. strap, and the brands that hold their value — everything you need to know before buying a watch.",
+      "href": "/guides/best-accessories",
+      "cta": "Read the Watch Guide"
+    },
+    "seasonalCallout": {
+      "label": "Investment Watch",
+      "headline": "The Case for Buying a Watch Instead of a Bag",
+      "body": "A well-chosen watch appreciates in value, works with every outfit, and lasts a lifetime. Our editors make the case — and pick the best entry points.",
+      "href": "/guides/best-accessories"
+    },
+    "budgetTiers": [
+      { "id": "wbt1", "label": "Under $300", "description": "Quality quartz and entry-level automatics", "href": "#watches" },
+      { "id": "wbt2", "label": "Under $1,000", "description": "Swiss-made quality at an accessible price", "href": "#watches" },
+      { "id": "wbt3", "label": "Investment Watches", "description": "Timepieces that hold and grow in value", "href": "/guides/best-accessories" }
+    ],
+    "products": [
+      {
+        "id": "wt1",
+        "name": "Cartier Tank Française",
+        "brand": "Cartier",
+        "brandType": "Luxury",
+        "price": "$3,950",
+        "verdict": "Best Luxury Watch",
+        "rating": 4.9,
+        "reviewCount": 654,
+        "description": "A century-old design that still sets the standard. Wears beautifully on every wrist size, holds value exceptionally well, and is worth every penny.",
+        "pros": "Exceptional resale value · Timeless design · Comfortable on all wrist sizes",
+        "href": "/reviews/cartier-tank-francaise",
+        "image": "/airo-assets/images/fashion/cards/watch-cartier"
+      },
+      {
+        "id": "wt2",
+        "name": "Tissot PRX Powermatic 80",
+        "brand": "Tissot",
+        "brandType": "Affordable Luxury",
+        "price": "$625",
+        "verdict": "Best Mid-Range Watch",
+        "rating": 4.8,
+        "reviewCount": 2341,
+        "description": "Swiss-made automatic movement, integrated bracelet, and a design that punches well above its price. The best watch under $1,000 we've reviewed.",
+        "pros": "Swiss automatic movement · Integrated bracelet · Exceptional value",
+        "href": "/reviews/tissot-prx-powermatic",
+        "image": "/airo-assets/images/fashion/cards/watch-tissot"
+      },
+      {
+        "id": "wt3",
+        "name": "Seiko Presage Cocktail Time",
+        "brand": "Seiko",
+        "brandType": "Affordable Luxury",
+        "price": "$295",
+        "verdict": "Best Under $300",
+        "rating": 4.7,
+        "reviewCount": 4521,
+        "description": "Japanese automatic movement, stunning dial, and a price that makes it genuinely accessible. The watch that converts people to mechanical timepieces.",
+        "pros": "Automatic movement · Beautiful dial · Great entry-level price",
+        "href": "/reviews/seiko-presage-cocktail",
+        "image": "/airo-assets/images/fashion/cards/watch-seiko"
+      },
+      {
+        "id": "wt4",
+        "name": "Apple Watch Series 10",
+        "brand": "Apple",
+        "brandType": "Affordable Luxury",
+        "price": "$399",
+        "verdict": "Best Smart Watch",
+        "rating": 4.8,
+        "reviewCount": 18432,
+        "description": "The smartwatch that finally looks good enough to wear to dinner. Thinner, lighter, and more capable than ever — and the health tracking is genuinely useful.",
+        "pros": "Best-in-class health tracking · Thinnest design yet · Seamless ecosystem",
+        "href": "/reviews/apple-watch-series-10",
+        "image": "/airo-assets/images/fashion/cards/watch-apple"
+      }
+    ]
+  },
+  "accessories": {
+    "sectionTitle": "Best Accessories",
+    "sectionSubtitle": "Sunglasses, scarves, belts, and the finishing touches that complete every outfit — reviewed for quality, versatility, and value.",
+    "buyingGuide": {
+      "title": "The Accessories That Elevate Any Outfit",
+      "description": "Our editors' guide to building an accessories wardrobe — the pieces that work hardest, last longest, and make the biggest visual impact.",
+      "href": "/guides/best-accessories",
+      "cta": "Read the Accessories Guide"
+    },
+    "seasonalCallout": {
+      "label": "Summer Essential",
+      "headline": "The Best Sunglasses for Every Face Shape",
+      "body": "We tested 28 pairs across every price point to find the ones with real UV protection, flattering frames, and lenses that don't distort color.",
+      "href": "/guides/best-accessories"
+    },
+    "budgetTiers": [
+      { "id": "abt1", "label": "Under $50", "description": "Stylish accessories that look far more expensive", "href": "#accessories" },
+      { "id": "abt2", "label": "Under $150", "description": "Quality pieces worth adding to your rotation", "href": "#accessories" },
+      { "id": "abt3", "label": "Investment Accessories", "description": "The scarves and belts you'll own for life", "href": "/guides/best-accessories" }
+    ],
+    "products": [
+      {
+        "id": "ac1",
+        "name": "Hermès Twilly Scarf",
+        "brand": "Hermès",
+        "brandType": "Luxury",
+        "price": "$195",
+        "verdict": "Best Luxury Scarf",
+        "rating": 4.9,
+        "reviewCount": 2341,
+        "description": "The most versatile piece of fabric you will ever own. Wear it in your hair, on your bag, around your neck, or on your wrist. Worth every penny.",
+        "pros": "Endlessly versatile · Iconic design · Exceptional silk quality",
+        "href": "/reviews/hermes-twilly",
+        "image": "/airo-assets/images/fashion/cards/accessories-hermes"
+      },
+      {
+        "id": "ac2",
+        "name": "Quay High Key Mini Sunglasses",
+        "brand": "Quay",
+        "brandType": "Affordable Luxury",
+        "price": "$55",
+        "verdict": "Best Affordable Sunglasses",
+        "rating": 4.7,
+        "reviewCount": 8901,
+        "description": "UV400 protection, flattering on most face shapes, and a price that means you can actually wear them without anxiety. Our most-recommended sunglasses.",
+        "pros": "UV400 protection · Flattering shape · Great value",
+        "href": "/reviews/quay-high-key-mini",
+        "image": "/airo-assets/images/fashion/cards/accessories-quay"
+      },
+      {
+        "id": "ac3",
+        "name": "Toteme Monogram Scarf",
+        "brand": "Toteme",
+        "brandType": "Luxury",
+        "price": "$290",
+        "verdict": "Best Everyday Scarf",
+        "rating": 4.8,
+        "reviewCount": 1209,
+        "description": "Oversized, incredibly soft, and the kind of piece that makes every outfit look intentional. Our editors' most-reached-for cold-weather accessory.",
+        "pros": "Incredibly soft · Oversized and versatile · Elevated minimal aesthetic",
+        "href": "/reviews/toteme-monogram-scarf",
+        "image": "/airo-assets/images/fashion/cards/accessories-toteme"
+      },
+      {
+        "id": "ac4",
+        "name": "Loewe Anagram Belt",
+        "brand": "Loewe",
+        "brandType": "Luxury",
+        "price": "$350",
+        "verdict": "Best Investment Belt",
+        "rating": 4.8,
+        "reviewCount": 876,
+        "description": "Full-grain leather, a distinctive logo buckle, and the kind of construction that means you'll still be wearing this in twenty years.",
+        "pros": "Full-grain leather · Distinctive design · Built to last decades",
+        "href": "/reviews/loewe-anagram-belt",
+        "image": "/airo-assets/images/fashion/cards/accessories-loewe-belt"
+      }
+    ]
+  },
+  "affordablePicks": [
+    {
+      "id": "ap1",
+      "name": "Quay High Key Mini Sunglasses",
+      "brand": "Quay",
+      "category": "Accessories",
+      "rating": 4.7,
+      "reviewCount": 8901,
+      "price": "$55",
+      "verdict": "Best Affordable Sunglasses",
+      "href": "/reviews/quay-high-key-mini",
+      "image": "/airo-assets/images/fashion/affordable/sunglasses"
+    },
+    {
+      "id": "ap2",
+      "name": "New Balance 574 Sneakers",
+      "brand": "New Balance",
+      "category": "Shoes",
+      "rating": 4.8,
+      "reviewCount": 12043,
+      "price": "$89",
+      "verdict": "Best Everyday Sneaker",
+      "href": "/reviews/new-balance-574",
+      "image": "/airo-assets/images/fashion/affordable/sneakers"
+    },
+    {
+      "id": "ap3",
+      "name": "Madewell Transport Tote",
+      "brand": "Madewell",
+      "category": "Handbags",
+      "rating": 4.8,
+      "reviewCount": 6543,
+      "price": "$168",
+      "verdict": "Best Everyday Tote",
+      "href": "/reviews/madewell-transport-tote",
+      "image": "/airo-assets/images/fashion/affordable/tote"
+    }
+  ]
+}

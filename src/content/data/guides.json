@@ -1,0 +1,326 @@
+[
+  {
+    "id": "best-ps5-games-2026",
+    "slug": "best-ps5-games-2026",
+    "categorySlug": "ps-games",
+    "categoryName": "PlayStation Games",
+    "title": "Best PS5 Games of 2026",
+    "subtitle": "The essential PS5 games worth buying right now — exclusives, multiplatform hits, and hidden gems.",
+    "heroImage": "/airo-assets/images/gaming/ps-games-hero",
+    "updatedDate": "August 2026",
+    "readTime": "10 min read",
+    "intro": "The PS5 library has matured into one of the strongest in PlayStation history. Whether you're picking up a console for the first time or looking for your next obsession, these are the games our editors keep coming back to — tested across dozens of hours of play.",
+    "picks": [
+      {
+        "id": "p1",
+        "rank": 1,
+        "verdict": "Best PS5 Exclusive",
+        "name": "God of War Ragnarök",
+        "price": "Check on Amazon",
+        "rating": 4.9,
+        "summary": "The benchmark for PS5 exclusives. Stunning visuals, a story that genuinely lands, and combat that rewards mastery. If you own a PS5, this is non-negotiable.",
+        "href": "https://amzn.to/4g9ZNXf",
+        "image": "/airo-assets/images/gaming/games-ps5-exclusives"
+      },
+      {
+        "id": "p2",
+        "rank": 2,
+        "verdict": "Best Open World",
+        "name": "Elden Ring",
+        "price": "Check on Amazon",
+        "rating": 4.8,
+        "summary": "FromSoftware's masterpiece. Brutal, beautiful, and endlessly rewarding. The open world design changed what we expect from the genre.",
+        "href": "https://amzn.to/4g9ZNXf",
+        "image": "/airo-assets/images/gaming/games-ps5-exclusives"
+      },
+      {
+        "id": "p3",
+        "rank": 3,
+        "verdict": "Best Value Pick",
+        "name": "Astro's Playroom",
+        "price": "Included with PS5",
+        "rating": 4.7,
+        "summary": "Pre-installed on every PS5 and the best showcase for DualSense haptics. A love letter to PlayStation history that's genuinely fun for all ages.",
+        "href": "https://amzn.to/4g9ZNXf",
+        "image": "/airo-assets/images/gaming/games-ps5-exclusives"
+      }
+    ],
+    "comparisonRows": [
+      { "id": "cr1", "feature": "Genre", "values": ["Action RPG", "Action RPG", "Platformer"] },
+      { "id": "cr2", "feature": "PS5 Exclusive", "values": ["Yes", "No", "Yes"] },
+      { "id": "cr3", "feature": "Difficulty", "values": ["Moderate", "Hard", "Easy"] },
+      { "id": "cr4", "feature": "Story Focus", "values": ["High", "Moderate", "Moderate"] },
+      { "id": "cr5", "feature": "Multiplayer", "values": ["No", "Co-op", "No"] }
+    ]
+  },
+  {
+    "id": "best-xbox-games-2026",
+    "slug": "best-xbox-games-2026",
+    "categorySlug": "xbox-games",
+    "categoryName": "Xbox Games",
+    "title": "Best Xbox Series X|S Games of 2026",
+    "subtitle": "The must-play Xbox titles — exclusives, Game Pass highlights, and the best multiplatform games.",
+    "heroImage": "/airo-assets/images/gaming/xbox-games-hero",
+    "updatedDate": "August 2026",
+    "readTime": "10 min read",
+    "intro": "Xbox Game Pass has changed how we think about building a game library, but some titles are worth owning outright. These are the Xbox games our editors rate highest — tested on both Series X and Series S.",
+    "picks": [
+      {
+        "id": "p1",
+        "rank": 1,
+        "verdict": "Best Xbox Exclusive",
+        "name": "Forza Horizon 5",
+        "price": "Check on Amazon",
+        "rating": 4.9,
+        "summary": "The best racing game on any platform. Mexico is a stunning open world, the car roster is enormous, and the driving model is accessible without being shallow.",
+        "href": "https://amzn.to/4g9ZNXf",
+        "image": "/airo-assets/images/gaming/games-xbox-titles"
+      },
+      {
+        "id": "p2",
+        "rank": 2,
+        "verdict": "Best Multiplayer",
+        "name": "Halo Infinite",
+        "price": "Check on Amazon",
+        "rating": 4.6,
+        "summary": "The multiplayer is free-to-play and among the best arena shooters available. The campaign is a solid return to form for the franchise.",
+        "href": "https://amzn.to/4g9ZNXf",
+        "image": "/airo-assets/images/gaming/games-xbox-titles"
+      },
+      {
+        "id": "p3",
+        "rank": 3,
+        "verdict": "Best RPG",
+        "name": "Starfield",
+        "price": "Check on Amazon",
+        "rating": 4.4,
+        "summary": "Bethesda's space RPG is enormous in scope. Exploration, ship building, and character progression give hundreds of hours of content for RPG fans.",
+        "href": "https://amzn.to/4g9ZNXf",
+        "image": "/airo-assets/images/gaming/games-xbox-titles"
+      }
+    ],
+    "comparisonRows": [
+      { "id": "cr1", "feature": "Genre", "values": ["Racing", "FPS", "RPG"] },
+      { "id": "cr2", "feature": "Xbox Exclusive", "values": ["Yes", "Yes", "Yes"] },
+      { "id": "cr3", "feature": "Game Pass", "values": ["Yes", "Yes", "Yes"] },
+      { "id": "cr4", "feature": "Multiplayer", "values": ["Online", "Online", "No"] },
+      { "id": "cr5", "feature": "Series S Optimised", "values": ["Yes", "Yes", "Yes"] }
+    ]
+  },
+  {
+    "id": "best-gaming-headsets-2026",
+    "slug": "best-gaming-headsets-2026",
+    "categorySlug": "headsets",
+    "categoryName": "Gaming Headsets",
+    "title": "Best Gaming Headsets of 2026",
+    "subtitle": "PS5, Xbox, and PC — the headsets worth buying at every budget.",
+    "heroImage": "/airo-assets/images/gaming/headset",
+    "updatedDate": "August 2026",
+    "readTime": "11 min read",
+    "intro": "A great gaming headset can transform your experience — spatial audio, clear comms, and all-day comfort make a real difference. We tested headsets across PS5, Xbox Series X, and PC to find the best options at every price point.",
+    "picks": [
+      {
+        "id": "p1",
+        "rank": 1,
+        "verdict": "Best for PS5",
+        "name": "PlayStation PULSE 3D Wireless",
+        "price": "Check on Amazon",
+        "rating": 4.7,
+        "summary": "Designed specifically for PS5's Tempest 3D Audio. Wireless, comfortable for long sessions, and the best value headset for PlayStation owners.",
+        "href": "https://amzn.to/4g9ZNXf",
+        "image": "/airo-assets/images/gaming/headset-pulse-3d"
+      },
+      {
+        "id": "p2",
+        "rank": 2,
+        "verdict": "Best Premium Wireless",
+        "name": "SteelSeries Arctis Nova Pro Wireless",
+        "price": "Check on Amazon",
+        "rating": 4.8,
+        "summary": "Multi-system wireless, hot-swappable battery, and exceptional audio quality. The best headset if you play on both PlayStation and Xbox.",
+        "href": "https://amzn.to/4g9ZNXf",
+        "image": "/airo-assets/images/gaming/headset-premium-wireless"
+      },
+      {
+        "id": "p3",
+        "rank": 3,
+        "verdict": "Best Budget Wireless",
+        "name": "Turtle Beach Stealth 600 Gen 3",
+        "price": "Check on Amazon",
+        "rating": 4.5,
+        "summary": "Wireless comfort at a budget price. Compatible with both PS5 and Xbox, with solid audio and a 48-hour battery life that beats headsets costing twice as much.",
+        "href": "https://amzn.to/4g9ZNXf",
+        "image": "/airo-assets/images/gaming/headset-budget-wireless"
+      }
+    ],
+    "comparisonRows": [
+      { "id": "cr1", "feature": "Connection", "values": ["Wireless", "Wireless", "Wireless"] },
+      { "id": "cr2", "feature": "PS5 Compatible", "values": ["Yes", "Yes", "Yes"] },
+      { "id": "cr3", "feature": "Xbox Compatible", "values": ["No", "Yes", "Yes"] },
+      { "id": "cr4", "feature": "Battery Life", "values": ["12 hrs", "22 hrs", "48 hrs"] },
+      { "id": "cr5", "feature": "3D Audio", "values": ["Tempest 3D", "Yes", "Yes"] }
+    ]
+  },
+  {
+    "id": "ps5-vs-xbox-series-x",
+    "slug": "ps5-vs-xbox-series-x",
+    "categorySlug": "ps5-consoles",
+    "categoryName": "Consoles",
+    "title": "PS5 vs Xbox Series X — Which Should You Buy?",
+    "subtitle": "An honest, side-by-side comparison to help you decide which console is right for you.",
+    "heroImage": "/airo-assets/images/gaming/ps5-console",
+    "updatedDate": "August 2026",
+    "readTime": "12 min read",
+    "intro": "The PS5 and Xbox Series X are both exceptional consoles — but they're not identical. The right choice depends on which exclusives matter to you, whether you want Game Pass, and how you prefer to buy games. Here's our honest breakdown after hundreds of hours on both platforms.",
+    "picks": [
+      {
+        "id": "p1",
+        "rank": 1,
+        "verdict": "Best for Exclusives",
+        "name": "PlayStation 5",
+        "price": "Check on Amazon",
+        "rating": 4.9,
+        "summary": "The stronger exclusive lineup — God of War, Spider-Man, Horizon, and more. If first-party games drive your purchase decision, PS5 is the clear winner.",
+        "href": "https://amzn.to/4g9ZNXf",
+        "image": "/airo-assets/images/gaming/ps5-console"
+      },
+      {
+        "id": "p2",
+        "rank": 2,
+        "verdict": "Best for Value",
+        "name": "Xbox Series X",
+        "price": "Check on Amazon",
+        "rating": 4.8,
+        "summary": "Game Pass Ultimate gives you hundreds of games for a monthly fee. If you play a wide variety of titles and want the best value over time, Xbox wins on economics.",
+        "href": "https://amzn.to/4g9ZNXf",
+        "image": "/airo-assets/images/gaming/xbox-console"
+      },
+      {
+        "id": "p3",
+        "rank": 3,
+        "verdict": "Best Budget Option",
+        "name": "Xbox Series S",
+        "price": "Check on Amazon",
+        "rating": 4.5,
+        "summary": "The most affordable next-gen console. Digital-only and 1440p rather than 4K, but full access to Game Pass and all Xbox Series X|S games. The best entry point into next-gen gaming.",
+        "href": "https://amzn.to/4g9ZNXf",
+        "image": "/airo-assets/images/gaming/xbox-series-s"
+      }
+    ],
+    "comparisonRows": [
+      { "id": "cr1", "feature": "Max Resolution", "values": ["4K", "4K", "1440p"] },
+      { "id": "cr2", "feature": "Disc Drive", "values": ["Optional", "Yes", "No"] },
+      { "id": "cr3", "feature": "Game Pass", "values": ["No", "Yes", "Yes"] },
+      { "id": "cr4", "feature": "Exclusive Library", "values": ["Excellent", "Good", "Good"] },
+      { "id": "cr5", "feature": "Storage", "values": ["825GB SSD", "1TB SSD", "512GB SSD"] }
+    ]
+  },
+  {
+    "id": "best-ps5-controllers-2026",
+    "slug": "best-ps5-controllers-2026",
+    "categorySlug": "ps-controllers",
+    "categoryName": "PlayStation Controllers",
+    "title": "Best PS5 Controllers of 2026",
+    "subtitle": "DualSense, DualSense Edge, and alternatives — which controller is right for you?",
+    "heroImage": "/airo-assets/images/gaming/dualsense-controller",
+    "updatedDate": "August 2026",
+    "readTime": "9 min read",
+    "intro": "The DualSense is one of the best controllers ever made — but it's not the only option. Whether you want the standard experience, a pro controller for competitive play, or a backup for multiplayer, here's what we recommend.",
+    "picks": [
+      {
+        "id": "p1",
+        "rank": 1,
+        "verdict": "Best Standard Controller",
+        "name": "DualSense Wireless Controller",
+        "price": "Check on Amazon",
+        "rating": 4.9,
+        "summary": "Haptic feedback and adaptive triggers that genuinely change how games feel. The best standard controller on any platform. Buy it in your favourite colour.",
+        "href": "https://amzn.to/4g9ZNXf",
+        "image": "/airo-assets/images/gaming/dualsense-controller"
+      },
+      {
+        "id": "p2",
+        "rank": 2,
+        "verdict": "Best Pro Controller",
+        "name": "DualSense Edge",
+        "price": "Check on Amazon",
+        "rating": 4.7,
+        "summary": "Swappable back buttons, adjustable trigger travel, and remappable controls. The pro controller for serious PS5 players — expensive, but worth it if you play competitively.",
+        "href": "https://amzn.to/4g9ZNXf",
+        "image": "/airo-assets/images/gaming/dualsense-edge"
+      },
+      {
+        "id": "p3",
+        "rank": 3,
+        "verdict": "Best Budget Backup",
+        "name": "DualShock 4 (PS4)",
+        "price": "Check on eBay",
+        "rating": 4.4,
+        "summary": "Compatible with PS5 for PS4 games and many apps. A cost-effective second controller for couch co-op — widely available used on eBay.",
+        "href": "https://ebay.us/ACfa3x",
+        "image": "/airo-assets/images/gaming/dualsense-controller"
+      }
+    ],
+    "comparisonRows": [
+      { "id": "cr1", "feature": "Haptic Feedback", "values": ["Yes", "Yes", "No"] },
+      { "id": "cr2", "feature": "Adaptive Triggers", "values": ["Yes", "Yes", "No"] },
+      { "id": "cr3", "feature": "Back Buttons", "values": ["No", "Yes", "No"] },
+      { "id": "cr4", "feature": "PS5 Native", "values": ["Yes", "Yes", "Partial"] },
+      { "id": "cr5", "feature": "Battery Life", "values": ["~12 hrs", "~12 hrs", "~8 hrs"] }
+    ]
+  },
+  {
+    "id": "best-ps5-ssd-upgrades-2026",
+    "slug": "best-ps5-ssd-upgrades-2026",
+    "categorySlug": "storage",
+    "categoryName": "Storage & SSD",
+    "title": "Best PS5 SSD Upgrades of 2026",
+    "subtitle": "Expand your PS5 storage with the right NVMe SSD — tested for speed, compatibility, and value.",
+    "heroImage": "/airo-assets/images/gaming/ssd-nvme",
+    "updatedDate": "August 2026",
+    "readTime": "9 min read",
+    "intro": "PS5 games are large — some exceed 100GB — and the built-in 825GB fills up fast. Fortunately, Sony's M.2 expansion slot makes upgrading straightforward. We tested the most popular NVMe SSDs for PS5 compatibility, real-world load times, and value.",
+    "picks": [
+      {
+        "id": "p1",
+        "rank": 1,
+        "verdict": "Best Overall SSD",
+        "name": "WD Black SN850X 2TB",
+        "price": "Check on Amazon",
+        "rating": 4.9,
+        "summary": "Sony's officially recommended SSD. Blazing read speeds, a heatsink included, and 2TB gives you room for your entire library. The easiest recommendation for PS5 storage upgrades.",
+        "href": "https://amzn.to/4g9ZNXf",
+        "image": "/airo-assets/images/gaming/ssd-wd-black"
+      },
+      {
+        "id": "p2",
+        "rank": 2,
+        "verdict": "Best Value SSD",
+        "name": "Seagate FireCuda 530 1TB",
+        "price": "Check on Amazon",
+        "rating": 4.7,
+        "summary": "Excellent PS5 performance at a lower price than the WD Black. The 1TB version is the sweet spot for most players — enough for 10–15 large games.",
+        "href": "https://amzn.to/4g9ZNXf",
+        "image": "/airo-assets/images/gaming/ssd-nvme"
+      },
+      {
+        "id": "p3",
+        "rank": 3,
+        "verdict": "Best Xbox Expansion",
+        "name": "Seagate Storage Expansion Card",
+        "price": "Check on Amazon",
+        "rating": 4.6,
+        "summary": "The official Xbox Series X|S expansion card. Plug-and-play, no installation required, and matches the internal SSD speed exactly. The only way to expand Xbox storage without compromise.",
+        "href": "https://amzn.to/4g9ZNXf",
+        "image": "/airo-assets/images/gaming/xbox-expansion-card"
+      }
+    ],
+    "comparisonRows": [
+      { "id": "cr1", "feature": "Capacity", "values": ["2TB", "1TB", "1TB"] },
+      { "id": "cr2", "feature": "PS5 Compatible", "values": ["Yes", "Yes", "No"] },
+      { "id": "cr3", "feature": "Xbox Compatible", "values": ["No", "No", "Yes"] },
+      { "id": "cr4", "feature": "Heatsink Included", "values": ["Yes", "No", "N/A"] },
+      { "id": "cr5", "feature": "Installation", "values": ["M.2 slot", "M.2 slot", "Plug-in card"] }
+    ]
+  }
+]

@@ -1,0 +1,246 @@
+{
+  "hero": {
+    "eyebrow": "PS5 & Xbox Gaming Deals — Consoles, Games, Controllers & Headsets",
+    "headline": "Find Better.",
+    "headlineAccent": "Game Smarter.",
+    "subhead": "Expert picks, honest reviews, and the best affiliate deals on PS5, PS5 Pro, Xbox Series X, Xbox Series S, games, controllers, headsets, and accessories.",
+    "ctaLabel": "Browse Gaming Deals",
+    "ctaHref": "/#deals",
+    "secondaryCtaLabel": "View Buying Guides",
+    "secondaryCtaHref": "/guides",
+    "badges": [
+      {
+        "id": "b1",
+        "text": "Editorially independent"
+      },
+      {
+        "id": "b2",
+        "text": "Affiliate links disclosed"
+      },
+      {
+        "id": "b3",
+        "text": "Every budget covered"
+      }
+    ]
+  },
+  "featuredDeals": {
+    "sectionTitle": "Featured Gaming Deals",
+    "sectionSubtitle": "Hand-picked deals from our affiliate partners — updated regularly. Affiliate links always disclosed.",
+    "deals": [
+      {
+        "id": "d1",
+        "badge": "Best Value",
+        "badgeColor": "cyan",
+        "name": "PS5 Console",
+        "description": "Next-gen PlayStation gaming with lightning-fast SSD, DualSense haptic feedback, and a massive game library.",
+        "href": "/category/ps5-consoles",
+        "image": "/airo-assets/images/gaming/ps5-console"
+      },
+      {
+        "id": "d2",
+        "badge": "Top Rated",
+        "badgeColor": "purple",
+        "name": "Xbox Series X",
+        "description": "Microsoft's most powerful console ever. True 4K gaming, Xbox Game Pass, and backward compatibility with thousands of titles.",
+        "href": "/category/xbox-series",
+        "image": "/airo-assets/images/gaming/xbox-console"
+      },
+      {
+        "id": "d3",
+        "badge": "Editor's Pick",
+        "badgeColor": "cyan",
+        "name": "Gaming Headsets",
+        "description": "Immersive 3D audio, noise cancellation, and all-day comfort — compatible with both PlayStation and Xbox.",
+        "href": "/category/headsets",
+        "image": "/airo-assets/images/gaming/headset"
+      }
+    ]
+  },
+  "playstation": {
+    "sectionTitle": "PlayStation",
+    "sectionSubtitle": "PS5, PS5 Pro, PS4, and everything PlayStation — consoles, games, controllers, and accessories.",
+    "items": [
+      {
+        "id": "ps1",
+        "name": "PS5 & PS5 Pro",
+        "tagline": "Next-gen gaming, redefined",
+        "href": "/category/ps5-consoles",
+        "image": "/airo-assets/images/gaming/ps5-console"
+      },
+      {
+        "id": "ps2",
+        "name": "PS4 & PS4 Pro",
+        "tagline": "Thousands of great games, great value",
+        "href": "/category/ps4",
+        "image": "/airo-assets/images/gaming/ps4-console"
+      },
+      {
+        "id": "ps3",
+        "name": "PlayStation Controllers",
+        "tagline": "DualSense, DualShock, and more",
+        "href": "/category/ps-controllers",
+        "image": "/airo-assets/images/gaming/dualsense-controller"
+      }
+    ]
+  },
+  "xbox": {
+    "sectionTitle": "Xbox",
+    "sectionSubtitle": "Xbox Series X, Series S, and everything Xbox — consoles, Game Pass, controllers, and accessories.",
+    "items": [
+      {
+        "id": "xb1",
+        "name": "Xbox Series X",
+        "tagline": "The most powerful Xbox ever",
+        "href": "/category/xbox-series",
+        "image": "/airo-assets/images/gaming/xbox-console"
+      },
+      {
+        "id": "xb2",
+        "name": "Xbox Series S",
+        "tagline": "Next-gen at a budget-friendly price",
+        "href": "/category/xbox-series",
+        "image": "/airo-assets/images/gaming/xbox-series-s"
+      },
+      {
+        "id": "xb3",
+        "name": "Xbox Controllers",
+        "tagline": "Wireless controllers and accessories",
+        "href": "/category/xbox-controllers",
+        "image": "/airo-assets/images/gaming/xbox-controller"
+      }
+    ]
+  },
+  "popularGames": {
+    "sectionTitle": "Popular Games",
+    "sectionSubtitle": "New releases, trending titles, and all-time classics — for PlayStation and Xbox.",
+    "games": [
+      {
+        "id": "gm1",
+        "genre": "Action RPG",
+        "platform": "PS5 / Xbox",
+        "title": "Best Open-World RPGs Right Now",
+        "productCount": 8,
+        "href": "/category/ps-games",
+        "image": "/airo-assets/images/gaming/games"
+      },
+      {
+        "id": "gm2",
+        "genre": "Shooter",
+        "platform": "PS5 / Xbox",
+        "title": "Top FPS Games for Console Gamers",
+        "productCount": 7,
+        "href": "/category/xbox-games",
+        "image": "/airo-assets/images/gaming/games-xbox-titles"
+      },
+      {
+        "id": "gm3",
+        "genre": "Sports",
+        "platform": "PS5 / Xbox",
+        "title": "Best Sports Games on PS5 & Xbox",
+        "productCount": 6,
+        "href": "/category/ps-games",
+        "image": "/airo-assets/images/gaming/games-multiplatform"
+      },
+      {
+        "id": "gm4",
+        "genre": "Exclusives",
+        "platform": "PS5 & Xbox",
+        "title": "Must-Play Exclusives on Both Platforms",
+        "productCount": 9,
+        "href": "/category/xbox-games",
+        "image": "/airo-assets/images/gaming/games-new-releases"
+      }
+    ]
+  },
+  "accessories": {
+    "sectionTitle": "Gaming Accessories",
+    "sectionSubtitle": "Controllers, headsets, storage, charging docks, and more — for PlayStation and Xbox.",
+    "items": [
+      {
+        "id": "a1",
+        "name": "Headsets",
+        "href": "/category/headsets",
+        "image": "/airo-assets/images/gaming/headset"
+      },
+      {
+        "id": "a2",
+        "name": "Controllers",
+        "href": "/category",
+        "image": "/airo-assets/images/gaming/dualsense-controller"
+      },
+      {
+        "id": "a3",
+        "name": "Storage & SSD",
+        "href": "/category/storage",
+        "image": "/airo-assets/images/gaming/ssd-nvme"
+      },
+      {
+        "id": "a4",
+        "name": "Charging Docks",
+        "href": "/category/accessories",
+        "image": "/airo-assets/images/gaming/accessories"
+      }
+    ]
+  },
+  "earnSection": {
+    "headline": "Earn Rewards While You Game",
+    "subtext": "These are separate earning opportunities — not gaming product recommendations. Freecash and other rewards platforms let you earn real cash or gift cards by completing offers and playing games. Always read the terms before signing up.",
+    "ctaLabel": "Explore Earning Opportunities",
+    "ctaHref": "/guides",
+    "programs": [
+      {
+        "id": "ep1",
+        "name": "Freecash",
+        "description": "Complete offers, play games, and earn real cash or gift cards. One of the most trusted rewards platforms for gamers.",
+        "badge": "Rewards Platform",
+        "href": "https://freecash.com/r/2PZCJG",
+        "image": "/airo-assets/images/gaming/freecash"
+      },
+      {
+        "id": "ep2",
+        "name": "Affiliate Referrals",
+        "description": "Share your favourite gaming deals with friends. Earn commissions when they buy through your links.",
+        "badge": "Passive Income",
+        "href": "/guides",
+        "image": "/airo-assets/images/gaming/deals-banner"
+      },
+      {
+        "id": "ep3",
+        "name": "Gaming Rewards Programs",
+        "description": "PlayStation Stars, Microsoft Rewards, and other loyalty programs that reward you for gaming you already do.",
+        "badge": "Free to Join",
+        "href": "/guides",
+        "image": "/airo-assets/images/gaming/games"
+      }
+    ]
+  },
+  "trust": {
+    "sectionTitle": "Why Gamers Trust NevaFind",
+    "pillars": [
+      {
+        "id": "t1",
+        "numeral": "01",
+        "title": "Researched for Gamers",
+        "description": "We compare gaming products, features, and available offers to help shoppers find options worth checking out."
+      },
+      {
+        "id": "t2",
+        "numeral": "02",
+        "title": "PlayStation & Xbox Covered",
+        "description": "We cover both major platforms equally — PS5, PS5 Pro, PS4, Xbox Series X, Xbox Series S, and older systems where relevant."
+      },
+      {
+        "id": "t3",
+        "numeral": "03",
+        "title": "Clear, Honest Verdicts",
+        "description": "Every recommendation comes with a plain-language verdict — who it's best for, what it does well, and where it falls short. No vague praise."
+      }
+    ]
+  },
+  "newsletter": {
+    "headline": "Get the best gaming deals in your inbox.",
+    "subtext": "New reviews, buying guides, and PlayStation & Xbox deals — delivered weekly. No spam, ever.",
+    "placeholder": "Your email address",
+    "buttonText": "Subscribe"
+  }
+}

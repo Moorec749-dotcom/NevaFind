@@ -1,0 +1,4010 @@
+{
+  "categories/gifts": {
+    "requestedSize": {
+      "width": 600,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "warm,vivid",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2172401628",
+    "searchQuery": "gift boxes wrapped presents elegant celebration",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1341891337",
+      "https://img1.wsimg.com/isteam/getty/878692438"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T17:51:25.725Z",
+    "lastUpdated": "2026-07-30T17:51:25.725Z",
+    "gettyId": "2172401628",
+    "alternativeGettyIds": [
+      "1341891337",
+      "878692438"
+    ]
+  },
+  "featured/pick-kitchen-tool": {
+    "requestedSize": {
+      "width": 400,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "moods": "warm,natural",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1411605828",
+    "searchQuery": "premium kitchen appliance coffee maker minimal clean",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2240644813",
+      "https://img1.wsimg.com/isteam/getty/1470867525"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T17:51:27.163Z",
+    "lastUpdated": "2026-07-30T17:51:27.163Z",
+    "gettyId": "1411605828",
+    "alternativeGettyIds": [
+      "2240644813",
+      "1470867525"
+    ]
+  },
+  "categories/fashion": {
+    "requestedSize": {
+      "width": 600,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "bold,natural",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2233371475",
+    "searchQuery": "fashion clothing style minimal wardrobe editorial",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/96162024",
+      "https://img1.wsimg.com/isteam/getty/1390700735"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T17:51:27.665Z",
+    "lastUpdated": "2026-07-30T17:51:27.665Z",
+    "gettyId": "2233371475",
+    "alternativeGettyIds": [
+      "96162024",
+      "1390700735"
+    ]
+  },
+  "categories/kitchen": {
+    "requestedSize": {
+      "width": 600,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "warm,natural",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2220564905",
+    "searchQuery": "kitchen cookware tools modern clean countertop",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2251117219",
+      "https://img1.wsimg.com/isteam/getty/1484897255"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T17:51:29.177Z",
+    "lastUpdated": "2026-07-30T17:51:29.177Z",
+    "gettyId": "2220564905",
+    "alternativeGettyIds": [
+      "2251117219",
+      "1484897255"
+    ]
+  },
+  "categories/beauty": {
+    "requestedSize": {
+      "width": 600,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "warm,natural",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1419645743",
+    "searchQuery": "beauty skincare products flatlay minimal elegant",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2285638899",
+      "https://img1.wsimg.com/isteam/getty/2283298181"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T17:51:29.621Z",
+    "lastUpdated": "2026-07-30T17:51:29.621Z",
+    "gettyId": "1419645743",
+    "alternativeGettyIds": [
+      "2285638899",
+      "2283298181"
+    ]
+  },
+  "categories/pets": {
+    "requestedSize": {
+      "width": 600,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "warm,natural",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1410822465",
+    "searchQuery": "happy dog cat pet products accessories lifestyle",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2206426411",
+      "https://img1.wsimg.com/isteam/getty/1468540478"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T17:51:31.056Z",
+    "lastUpdated": "2026-07-30T17:51:31.056Z",
+    "gettyId": "1410822465",
+    "alternativeGettyIds": [
+      "2206426411",
+      "1468540478"
+    ]
+  },
+  "categories/travel": {
+    "requestedSize": {
+      "width": 600,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "natural,bold",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1587648397",
+    "searchQuery": "travel gear luggage adventure minimal packing",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2282014347",
+      "https://img1.wsimg.com/isteam/getty/872828084"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T17:51:31.854Z",
+    "lastUpdated": "2026-07-30T17:51:31.854Z",
+    "gettyId": "1587648397",
+    "alternativeGettyIds": [
+      "2282014347",
+      "872828084"
+    ]
+  },
+  "featured/pick-skincare": {
+    "requestedSize": {
+      "width": 400,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "moods": "warm,natural",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1399520873",
+    "searchQuery": "luxury skincare serum bottle minimal clean product",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1489973269",
+      "https://img1.wsimg.com/isteam/getty/1567129983"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T17:51:32.873Z",
+    "lastUpdated": "2026-07-30T17:51:32.873Z",
+    "gettyId": "1399520873",
+    "alternativeGettyIds": [
+      "1489973269",
+      "1567129983"
+    ]
+  },
+  "featured/editors-pick-main": {
+    "requestedSize": {
+      "width": 700,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "warm,natural",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2197436258",
+    "searchQuery": "premium product lifestyle shot clean minimal white background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2285595470",
+      "https://img1.wsimg.com/isteam/getty/2258567638"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T17:51:34.115Z",
+    "lastUpdated": "2026-07-30T17:51:34.115Z",
+    "gettyId": "2197436258",
+    "alternativeGettyIds": [
+      "2285595470",
+      "2258567638"
+    ]
+  },
+  "categories/electronics": {
+    "requestedSize": {
+      "width": 600,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "cool,bold",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2161306738",
+    "searchQuery": "modern electronics gadgets tech devices clean minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1400570369",
+      "https://img1.wsimg.com/isteam/getty/1124348139"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T17:51:38.113Z",
+    "lastUpdated": "2026-07-30T17:51:38.113Z",
+    "gettyId": "2161306738",
+    "alternativeGettyIds": [
+      "1400570369",
+      "1124348139"
+    ]
+  },
+  "featured/pick-headphones": {
+    "requestedSize": {
+      "width": 400,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "moods": "cool,bold",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2259039079",
+    "searchQuery": "wireless headphones premium audio product shot",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2221866613",
+      "https://img1.wsimg.com/isteam/getty/1198424468"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T17:51:41.007Z",
+    "lastUpdated": "2026-07-30T17:51:41.007Z",
+    "gettyId": "2259039079",
+    "alternativeGettyIds": [
+      "2221866613",
+      "1198424468"
+    ]
+  },
+  "categories/home-decor": {
+    "requestedSize": {
+      "width": 600,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "warm,natural",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2185177891",
+    "searchQuery": "modern home decor interior living room cozy",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2263482642",
+      "https://img1.wsimg.com/isteam/getty/2218285499"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T17:51:41.278Z",
+    "lastUpdated": "2026-07-30T17:51:41.278Z",
+    "gettyId": "2185177891",
+    "alternativeGettyIds": [
+      "2263482642",
+      "2218285499"
+    ]
+  },
+  "pages/home/hero": {
+    "requestedSize": {
+      "width": 1440,
+      "height": 700,
+      "fit": "cover"
+    },
+    "orientations": "horizontal,panoramic_horizontal",
+    "moods": "dramatic,bold",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "one",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1563337321",
+    "searchQuery": "gamer playing video games dark room neon blue cyan glow immersive gaming setup",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1410763977",
+      "https://img1.wsimg.com/isteam/getty/2207205770",
+      "https://img1.wsimg.com/isteam/getty/1456900395",
+      "https://img1.wsimg.com/isteam/getty/1166990655"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T17:51:42.962Z",
+    "lastUpdated": "2026-08-14T16:52:21.719Z",
+    "gettyId": "1563337321",
+    "alternativeGettyIds": [
+      "1410763977",
+      "2207205770",
+      "1456900395",
+      "1166990655"
+    ]
+  },
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a289da1e-6d3e-45be-87f1-cae80f14fc80/session/d0fd9ee9-8045-40e6-ba33-028b48899566/horizontal-transparent-1fee03d5-5189-4fda-9db5-55c55b99213d/logo-logo.png",
+    "searchQuery": "A clean, confident wordmark logo for NevaFind — a product discovery and review w",
+    "alternatives": [],
+    "solidUrlMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a289da1e-6d3e-45be-87f1-cae80f14fc80/session/d0fd9ee9-8045-40e6-ba33-028b48899566/horizontal-transparent-1fee03d5-5189-4fda-9db5-55c55b99213d/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a289da1e-6d3e-45be-87f1-cae80f14fc80/session/d0fd9ee9-8045-40e6-ba33-028b48899566/horizontal-original-1fee03d5-5189-4fda-9db5-55c55b99213d/logo-logo.png"
+    },
+    "mockupUrlMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a289da1e-6d3e-45be-87f1-cae80f14fc80/session/d0fd9ee9-8045-40e6-ba33-028b48899566/horizontal-transparent-1fee03d5-5189-4fda-9db5-55c55b99213d/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a289da1e-6d3e-45be-87f1-cae80f14fc80/session/d0fd9ee9-8045-40e6-ba33-028b48899566/horizontal-transparent-1fee03d5-5189-4fda-9db5-55c55b99213d/logo-logo.png"
+    },
+    "landscapeMockupUrlMap": {},
+    "logoSourceMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a289da1e-6d3e-45be-87f1-cae80f14fc80/session/d0fd9ee9-8045-40e6-ba33-028b48899566/horizontal-transparent-1fee03d5-5189-4fda-9db5-55c55b99213d/logo-logo.png": {
+        "sessionId": "d0fd9ee9-8045-40e6-ba33-028b48899566",
+        "logoId": "1fee03d5-5189-4fda-9db5-55c55b99213d",
+        "groupId": "5377b679-066c-4db1-8e01-93664e1ff239"
+      }
+    },
+    "productMockupsMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a289da1e-6d3e-45be-87f1-cae80f14fc80/session/d0fd9ee9-8045-40e6-ba33-028b48899566/horizontal-transparent-1fee03d5-5189-4fda-9db5-55c55b99213d/logo-logo.png": [
+        {
+          "type": "mug",
+          "label": "Mug",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a289da1e-6d3e-45be-87f1-cae80f14fc80/session/d0fd9ee9-8045-40e6-ba33-028b48899566/horizontal-mockup-mug-1fee03d5-5189-4fda-9db5-55c55b99213d/logo-logo.png"
+        },
+        {
+          "type": "card",
+          "label": "Business Card",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a289da1e-6d3e-45be-87f1-cae80f14fc80/session/d0fd9ee9-8045-40e6-ba33-028b48899566/horizontal-mockup-card-1fee03d5-5189-4fda-9db5-55c55b99213d/logo-logo.png"
+        },
+        {
+          "type": "tshirt",
+          "label": "T-Shirt",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a289da1e-6d3e-45be-87f1-cae80f14fc80/session/d0fd9ee9-8045-40e6-ba33-028b48899566/horizontal-mockup-tshirt-1fee03d5-5189-4fda-9db5-55c55b99213d/logo-logo.png"
+        },
+        {
+          "type": "box",
+          "label": "Packaging",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a289da1e-6d3e-45be-87f1-cae80f14fc80/session/d0fd9ee9-8045-40e6-ba33-028b48899566/horizontal-mockup-box-1fee03d5-5189-4fda-9db5-55c55b99213d/logo-logo.png"
+        }
+      ]
+    },
+    "productMockups": [
+      {
+        "type": "mug",
+        "label": "Mug",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a289da1e-6d3e-45be-87f1-cae80f14fc80/session/d0fd9ee9-8045-40e6-ba33-028b48899566/horizontal-mockup-mug-1fee03d5-5189-4fda-9db5-55c55b99213d/logo-logo.png"
+      },
+      {
+        "type": "card",
+        "label": "Business Card",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a289da1e-6d3e-45be-87f1-cae80f14fc80/session/d0fd9ee9-8045-40e6-ba33-028b48899566/horizontal-mockup-card-1fee03d5-5189-4fda-9db5-55c55b99213d/logo-logo.png"
+      },
+      {
+        "type": "tshirt",
+        "label": "T-Shirt",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a289da1e-6d3e-45be-87f1-cae80f14fc80/session/d0fd9ee9-8045-40e6-ba33-028b48899566/horizontal-mockup-tshirt-1fee03d5-5189-4fda-9db5-55c55b99213d/logo-logo.png"
+      },
+      {
+        "type": "box",
+        "label": "Packaging",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a289da1e-6d3e-45be-87f1-cae80f14fc80/session/d0fd9ee9-8045-40e6-ba33-028b48899566/horizontal-mockup-box-1fee03d5-5189-4fda-9db5-55c55b99213d/logo-logo.png"
+      }
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T17:52:25.720Z",
+    "lastUpdated": "2026-07-30T17:53:22.593Z",
+    "surfaceMode": "light",
+    "generatedForSurfaceColor": "#FAFAF8",
+    "lightSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a289da1e-6d3e-45be-87f1-cae80f14fc80/session/d0fd9ee9-8045-40e6-ba33-028b48899566/horizontal-transparent-1fee03d5-5189-4fda-9db5-55c55b99213d/logo-logo.png",
+    "logoGroupId": "5377b679-066c-4db1-8e01-93664e1ff239"
+  },
+  "logo/favicon": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a289da1e-6d3e-45be-87f1-cae80f14fc80/session/5539cdff-80e2-401c-b5b0-79bf80cf44c1/favicon-transparent-1fbf0c9b-07e6-49d4-9ab0-7dd430647aed/logo-logo.png",
+    "searchQuery": "favicon",
+    "alternatives": [],
+    "logoSourceMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a289da1e-6d3e-45be-87f1-cae80f14fc80/session/5539cdff-80e2-401c-b5b0-79bf80cf44c1/favicon-transparent-1fbf0c9b-07e6-49d4-9ab0-7dd430647aed/logo-logo.png": {
+        "sessionId": "5539cdff-80e2-401c-b5b0-79bf80cf44c1",
+        "logoId": "1fbf0c9b-07e6-49d4-9ab0-7dd430647aed",
+        "groupId": "5377b679-066c-4db1-8e01-93664e1ff239"
+      }
+    },
+    "logoGroupId": "5377b679-066c-4db1-8e01-93664e1ff239",
+    "userModified": false,
+    "createdAt": "2026-07-30T17:52:59.666Z",
+    "lastUpdated": "2026-07-30T17:53:22.787Z",
+    "surfaceMode": "light",
+    "generatedForSurfaceColor": "#FAFAF8",
+    "lightSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/a289da1e-6d3e-45be-87f1-cae80f14fc80/session/5539cdff-80e2-401c-b5b0-79bf80cf44c1/favicon-transparent-1fbf0c9b-07e6-49d4-9ab0-7dd430647aed/logo-logo.png"
+  },
+  "products/home/mattress": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1472439241",
+    "searchQuery": "premium mattress bedroom minimal clean white",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1468540022",
+      "https://img1.wsimg.com/isteam/getty/1248992387"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:01:40.170Z",
+    "lastUpdated": "2026-07-30T18:01:40.170Z",
+    "gettyId": "1472439241",
+    "alternativeGettyIds": [
+      "1468540022",
+      "1248992387"
+    ]
+  },
+  "products/home/robot-vacuum": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2150863951",
+    "searchQuery": "robot vacuum cleaner modern home floor",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2239484417",
+      "https://img1.wsimg.com/isteam/getty/2197620861"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:01:41.206Z",
+    "lastUpdated": "2026-07-30T18:01:41.206Z",
+    "gettyId": "2150863951",
+    "alternativeGettyIds": [
+      "2239484417",
+      "2197620861"
+    ]
+  },
+  "products/home/air-purifier": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2169994629",
+    "searchQuery": "air purifier modern home living room minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2255315962",
+      "https://img1.wsimg.com/isteam/getty/2270338992"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:01:42.643Z",
+    "lastUpdated": "2026-07-30T18:01:42.643Z",
+    "gettyId": "2169994629",
+    "alternativeGettyIds": [
+      "2255315962",
+      "2270338992"
+    ]
+  },
+  "products/home/mattress-luxury": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2269877403",
+    "searchQuery": "luxury hotel bed white linen elegant bedroom",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1472439241",
+      "https://img1.wsimg.com/isteam/getty/2225069161"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:01:44.401Z",
+    "lastUpdated": "2026-07-30T18:01:44.401Z",
+    "gettyId": "2269877403",
+    "alternativeGettyIds": [
+      "1472439241",
+      "2225069161"
+    ]
+  },
+  "products/home/thermostat": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2224116080",
+    "searchQuery": "smart home thermostat wall device modern",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2263827355",
+      "https://img1.wsimg.com/isteam/getty/2230358414"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:01:44.823Z",
+    "lastUpdated": "2026-07-30T18:01:44.823Z",
+    "gettyId": "2224116080",
+    "alternativeGettyIds": [
+      "2263827355",
+      "2230358414"
+    ]
+  },
+  "products/home/vacuum": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2190833167",
+    "searchQuery": "cordless vacuum cleaner product shot minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2279842669",
+      "https://img1.wsimg.com/isteam/getty/2251156217"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:01:45.890Z",
+    "lastUpdated": "2026-07-30T18:01:45.890Z",
+    "gettyId": "2190833167",
+    "alternativeGettyIds": [
+      "2279842669",
+      "2251156217"
+    ]
+  },
+  "products/beauty/luxury-cream": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2233589975",
+    "searchQuery": "luxury face cream elegant glass jar beauty",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2253826719",
+      "https://img1.wsimg.com/isteam/getty/2103144886"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:01:57.990Z",
+    "lastUpdated": "2026-07-30T18:01:57.990Z",
+    "gettyId": "2233589975",
+    "alternativeGettyIds": [
+      "2253826719",
+      "2103144886"
+    ]
+  },
+  "products/beauty/serum": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2196084933",
+    "searchQuery": "vitamin C serum skincare bottle minimal clean product",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2234481317",
+      "https://img1.wsimg.com/isteam/getty/2167511513"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:01:59.412Z",
+    "lastUpdated": "2026-07-30T18:01:59.412Z",
+    "gettyId": "2196084933",
+    "alternativeGettyIds": [
+      "2234481317",
+      "2167511513"
+    ]
+  },
+  "products/beauty/moisturizer": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1419645744",
+    "searchQuery": "face moisturizer cream jar skincare product minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2233314803",
+      "https://img1.wsimg.com/isteam/getty/1443490238"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:02:00.163Z",
+    "lastUpdated": "2026-07-30T18:02:00.163Z",
+    "gettyId": "1419645744",
+    "alternativeGettyIds": [
+      "2233314803",
+      "1443490238"
+    ]
+  },
+  "products/beauty/sunscreen": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1286464172",
+    "searchQuery": "sunscreen SPF product bottle minimal clean beauty",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2279033598",
+      "https://img1.wsimg.com/isteam/getty/2262619618"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:02:01.719Z",
+    "lastUpdated": "2026-07-30T18:02:01.719Z",
+    "gettyId": "1286464172",
+    "alternativeGettyIds": [
+      "2279033598",
+      "2262619618"
+    ]
+  },
+  "products/beauty/exfoliant": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2215396283",
+    "searchQuery": "skincare exfoliant toner bottle beauty product",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1419645743",
+      "https://img1.wsimg.com/isteam/getty/2185905599"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:02:03.081Z",
+    "lastUpdated": "2026-07-30T18:02:03.081Z",
+    "gettyId": "2215396283",
+    "alternativeGettyIds": [
+      "1419645743",
+      "2185905599"
+    ]
+  },
+  "products/beauty/budget-cream": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1354745045",
+    "searchQuery": "drugstore moisturizer cream tube skincare affordable",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1333194325",
+      "https://img1.wsimg.com/isteam/getty/2189417842"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:02:04.671Z",
+    "lastUpdated": "2026-07-30T18:02:04.671Z",
+    "gettyId": "1354745045",
+    "alternativeGettyIds": [
+      "1333194325",
+      "2189417842"
+    ]
+  },
+  "products/electronics/headphones": {
+    "orientations": "horizontal",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1472172574",
+    "searchQuery": "premium over-ear headphones product shot minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2234080312",
+      "https://img1.wsimg.com/isteam/getty/1277057798"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:02:15.343Z",
+    "lastUpdated": "2026-07-30T18:02:15.343Z",
+    "gettyId": "1472172574",
+    "alternativeGettyIds": [
+      "2234080312",
+      "1277057798"
+    ]
+  },
+  "products/electronics/tv": {
+    "orientations": "horizontal",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1440854098",
+    "searchQuery": "large OLED television modern living room minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1332099020",
+      "https://img1.wsimg.com/isteam/getty/1330399892"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:02:17.817Z",
+    "lastUpdated": "2026-07-30T18:02:17.817Z",
+    "gettyId": "1440854098",
+    "alternativeGettyIds": [
+      "1332099020",
+      "1330399892"
+    ]
+  },
+  "products/electronics/charger": {
+    "orientations": "horizontal",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1279690539",
+    "searchQuery": "portable power bank charger product minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2271957762",
+      "https://img1.wsimg.com/isteam/getty/2242266954"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:02:18.158Z",
+    "lastUpdated": "2026-07-30T18:02:18.158Z",
+    "gettyId": "1279690539",
+    "alternativeGettyIds": [
+      "2271957762",
+      "2242266954"
+    ]
+  },
+  "products/electronics/earbuds": {
+    "requestedSize": {
+      "width": 600,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2195337547",
+    "searchQuery": "Beats Studio Buds black wireless earbuds charging case",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1291392736",
+      "https://img1.wsimg.com/isteam/getty/2262607788"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:02:20.093Z",
+    "lastUpdated": "2026-08-01T21:07:28.912Z",
+    "gettyId": "2195337547",
+    "alternativeGettyIds": [
+      "1291392736",
+      "2262607788"
+    ]
+  },
+  "products/electronics/laptop": {
+    "orientations": "horizontal",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1387035333",
+    "searchQuery": "slim laptop computer open minimal clean desk",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1475047923",
+      "https://img1.wsimg.com/isteam/getty/641413230"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:02:24.117Z",
+    "lastUpdated": "2026-07-30T18:02:24.117Z",
+    "gettyId": "1387035333",
+    "alternativeGettyIds": [
+      "1475047923",
+      "641413230"
+    ]
+  },
+  "products/electronics/tablet": {
+    "orientations": "horizontal",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1347838731",
+    "searchQuery": "tablet device screen minimal product shot",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1931774904",
+      "https://img1.wsimg.com/isteam/getty/1502567399"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:02:25.383Z",
+    "lastUpdated": "2026-07-30T18:02:25.383Z",
+    "gettyId": "1347838731",
+    "alternativeGettyIds": [
+      "1931774904",
+      "1502567399"
+    ]
+  },
+  "products/kitchen/instant-pot": {
+    "orientations": "horizontal",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1294846311",
+    "searchQuery": "electric pressure cooker instant pot kitchen appliance",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2240984355",
+      "https://img1.wsimg.com/isteam/getty/1303246795"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:02:36.258Z",
+    "lastUpdated": "2026-07-30T18:02:36.258Z",
+    "gettyId": "1294846311",
+    "alternativeGettyIds": [
+      "2240984355",
+      "1303246795"
+    ]
+  },
+  "products/kitchen/blender": {
+    "orientations": "horizontal",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2192667528",
+    "searchQuery": "high performance blender kitchen countertop minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1404441001",
+      "https://img1.wsimg.com/isteam/getty/2210733625"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:02:37.635Z",
+    "lastUpdated": "2026-07-30T18:02:37.635Z",
+    "gettyId": "2192667528",
+    "alternativeGettyIds": [
+      "1404441001",
+      "2210733625"
+    ]
+  },
+  "products/kitchen/cookware": {
+    "orientations": "horizontal",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2266684313",
+    "searchQuery": "stainless steel cookware set pots pans minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1499519239",
+      "https://img1.wsimg.com/isteam/getty/1352660423"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:02:38.394Z",
+    "lastUpdated": "2026-07-30T18:02:38.394Z",
+    "gettyId": "2266684313",
+    "alternativeGettyIds": [
+      "1499519239",
+      "1352660423"
+    ]
+  },
+  "products/kitchen/espresso": {
+    "orientations": "horizontal",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1566843938",
+    "searchQuery": "espresso machine coffee maker countertop minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2268468279",
+      "https://img1.wsimg.com/isteam/getty/2182825454"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:02:39.205Z",
+    "lastUpdated": "2026-07-30T18:02:39.205Z",
+    "gettyId": "1566843938",
+    "alternativeGettyIds": [
+      "2268468279",
+      "2182825454"
+    ]
+  },
+  "products/kitchen/food-processor": {
+    "orientations": "horizontal",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2279567009",
+    "searchQuery": "food processor kitchen appliance countertop minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2192667528",
+      "https://img1.wsimg.com/isteam/getty/2271495702"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:02:40.795Z",
+    "lastUpdated": "2026-07-30T18:02:40.795Z",
+    "gettyId": "2279567009",
+    "alternativeGettyIds": [
+      "2192667528",
+      "2271495702"
+    ]
+  },
+  "products/kitchen/stand-mixer": {
+    "orientations": "horizontal",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1450128475",
+    "searchQuery": "stand mixer kitchen appliance baking minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1131814971",
+      "https://img1.wsimg.com/isteam/getty/1278523455"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T18:02:42.210Z",
+    "lastUpdated": "2026-07-30T18:02:42.210Z",
+    "gettyId": "1450128475",
+    "alternativeGettyIds": [
+      "1131814971",
+      "1278523455"
+    ]
+  },
+  "fashion/products/shoes-heels": {
+    "orientations": "square",
+    "moods": "bold",
+    "numberOfPeople": "one",
+    "ethnicity": "east_asian",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1454693324",
+    "searchQuery": "Asian woman wearing designer heels shoes fashion editorial elegant upscale",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1403976132",
+      "https://img1.wsimg.com/isteam/getty/2153936552",
+      "https://img1.wsimg.com/isteam/getty/1448076538",
+      "https://img1.wsimg.com/isteam/getty/176868401",
+      "https://img1.wsimg.com/isteam/getty/1282686357",
+      "https://img1.wsimg.com/isteam/getty/453994635",
+      "https://img1.wsimg.com/isteam/getty/119414579"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T19:06:59.955Z",
+    "lastUpdated": "2026-07-30T20:29:36.178Z",
+    "gettyId": "1454693324",
+    "alternativeGettyIds": [
+      "1403976132",
+      "2153936552",
+      "1448076538",
+      "176868401",
+      "1282686357",
+      "453994635",
+      "119414579"
+    ]
+  },
+  "fashion/products/dress-luxury": {
+    "orientations": "square",
+    "moods": "bold",
+    "numberOfPeople": "one",
+    "ethnicity": "black",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2252222538",
+    "searchQuery": "Black woman wearing elegant luxury evening dress fashion editorial upscale",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1168588590",
+      "https://img1.wsimg.com/isteam/getty/2225094494",
+      "https://img1.wsimg.com/isteam/getty/1209002520",
+      "https://img1.wsimg.com/isteam/getty/1658734468",
+      "https://img1.wsimg.com/isteam/getty/1298072544",
+      "https://img1.wsimg.com/isteam/getty/156322907",
+      "https://img1.wsimg.com/isteam/getty/912600652"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T19:07:00.262Z",
+    "lastUpdated": "2026-07-30T20:29:32.125Z",
+    "gettyId": "2252222538",
+    "alternativeGettyIds": [
+      "1168588590",
+      "2225094494",
+      "1209002520",
+      "1658734468",
+      "1298072544",
+      "156322907",
+      "912600652"
+    ]
+  },
+  "fashion/products/handbag-luxury": {
+    "orientations": "square",
+    "moods": "bold",
+    "numberOfPeople": "one",
+    "ethnicity": "black",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2225094494",
+    "searchQuery": "Black woman holding luxury designer handbag fashion editorial upscale magazine portrait",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1168588590",
+      "https://img1.wsimg.com/isteam/getty/2252222538",
+      "https://img1.wsimg.com/isteam/getty/1658734468",
+      "https://img1.wsimg.com/isteam/getty/156322907",
+      "https://img1.wsimg.com/isteam/getty/1173263827",
+      "https://img1.wsimg.com/isteam/getty/179299692",
+      "https://img1.wsimg.com/isteam/getty/175395095"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T19:07:00.523Z",
+    "lastUpdated": "2026-07-30T20:29:50.508Z",
+    "gettyId": "2225094494",
+    "alternativeGettyIds": [
+      "1168588590",
+      "2252222538",
+      "1658734468",
+      "156322907",
+      "1173263827",
+      "179299692",
+      "175395095"
+    ]
+  },
+  "fashion/hero": {
+    "orientations": "vertical",
+    "moods": "bold,vivid",
+    "numberOfPeople": "one",
+    "ethnicity": "black",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1937066547",
+    "searchQuery": "Black woman editorial fashion luxury handbag designer outfit upscale magazine",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2189555981",
+      "https://img1.wsimg.com/isteam/getty/991952878",
+      "https://img1.wsimg.com/isteam/getty/2027533556",
+      "https://img1.wsimg.com/isteam/getty/1322550222",
+      "https://img1.wsimg.com/isteam/getty/1396693485",
+      "https://img1.wsimg.com/isteam/getty/1456391082",
+      "https://img1.wsimg.com/isteam/getty/1475826558"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T19:07:00.795Z",
+    "lastUpdated": "2026-07-30T20:29:20.058Z",
+    "gettyId": "1937066547",
+    "alternativeGettyIds": [
+      "2189555981",
+      "991952878",
+      "2027533556",
+      "1322550222",
+      "1396693485",
+      "1456391082",
+      "1475826558"
+    ]
+  },
+  "fashion/products/watch": {
+    "orientations": "square",
+    "moods": "bold",
+    "numberOfPeople": "one",
+    "ethnicity": "east_asian",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1415060126",
+    "searchQuery": "Asian woman wearing elegant gold watch wrist fashion editorial minimal upscale",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/539000547",
+      "https://img1.wsimg.com/isteam/getty/183811055",
+      "https://img1.wsimg.com/isteam/getty/185295217",
+      "https://img1.wsimg.com/isteam/getty/502155477",
+      "https://img1.wsimg.com/isteam/getty/183800615"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T19:07:09.346Z",
+    "lastUpdated": "2026-07-30T20:30:08.087Z",
+    "gettyId": "1415060126",
+    "alternativeGettyIds": [
+      "539000547",
+      "183811055",
+      "185295217",
+      "502155477",
+      "183800615"
+    ]
+  },
+  "fashion/products/handbag-affordable": {
+    "orientations": "square",
+    "moods": "warm,vivid",
+    "numberOfPeople": "one",
+    "ethnicity": "hispanic_latinx",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2187192075",
+    "searchQuery": "Latina woman carrying stylish tote bag fashion editorial modern outfit",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1026611490",
+      "https://img1.wsimg.com/isteam/getty/1214782175",
+      "https://img1.wsimg.com/isteam/getty/1365610561",
+      "https://img1.wsimg.com/isteam/getty/1286547701",
+      "https://img1.wsimg.com/isteam/getty/1162190052",
+      "https://img1.wsimg.com/isteam/getty/1173639318",
+      "https://img1.wsimg.com/isteam/getty/999821418"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T19:07:09.883Z",
+    "lastUpdated": "2026-07-30T20:29:52.168Z",
+    "gettyId": "2187192075",
+    "alternativeGettyIds": [
+      "1026611490",
+      "1214782175",
+      "1365610561",
+      "1286547701",
+      "1162190052",
+      "1173639318",
+      "999821418"
+    ]
+  },
+  "fashion/products/accessories": {
+    "orientations": "square",
+    "moods": "warm,bold",
+    "numberOfPeople": "one",
+    "ethnicity": "middle_eastern",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1180178836",
+    "searchQuery": "Middle Eastern woman wearing silk scarf accessories fashion editorial elegant upscale",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/820726870",
+      "https://img1.wsimg.com/isteam/getty/108225699",
+      "https://img1.wsimg.com/isteam/getty/1075066008",
+      "https://img1.wsimg.com/isteam/getty/1195008886",
+      "https://img1.wsimg.com/isteam/getty/1212139598",
+      "https://img1.wsimg.com/isteam/getty/1209189162",
+      "https://img1.wsimg.com/isteam/getty/639041790"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T19:07:11.882Z",
+    "lastUpdated": "2026-07-30T20:30:12.098Z",
+    "gettyId": "1180178836",
+    "alternativeGettyIds": [
+      "820726870",
+      "108225699",
+      "1075066008",
+      "1195008886",
+      "1212139598",
+      "1209189162",
+      "639041790"
+    ]
+  },
+  "fashion/products/jewelry": {
+    "orientations": "square",
+    "moods": "bold,warm",
+    "numberOfPeople": "one",
+    "ethnicity": "black",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1355125015",
+    "searchQuery": "Black woman wearing fine gold jewelry necklace earrings elegant fashion editorial",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1209002550",
+      "https://img1.wsimg.com/isteam/getty/2204305898",
+      "https://img1.wsimg.com/isteam/getty/2154733520",
+      "https://img1.wsimg.com/isteam/getty/1342629977",
+      "https://img1.wsimg.com/isteam/getty/1352296137",
+      "https://img1.wsimg.com/isteam/getty/1450790017",
+      "https://img1.wsimg.com/isteam/getty/1412696425"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T19:07:12.899Z",
+    "lastUpdated": "2026-07-30T20:29:57.867Z",
+    "gettyId": "1355125015",
+    "alternativeGettyIds": [
+      "1209002550",
+      "2204305898",
+      "2154733520",
+      "1342629977",
+      "1352296137",
+      "1450790017",
+      "1412696425"
+    ]
+  },
+  "fashion/products/dress-casual": {
+    "orientations": "square",
+    "moods": "warm,vivid",
+    "numberOfPeople": "one",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2111549717",
+    "searchQuery": "plus size curvy woman wearing summer dress fashion lifestyle editorial confident",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-07-30T19:07:20.470Z",
+    "lastUpdated": "2026-07-30T20:29:33.540Z",
+    "gettyId": "2111549717"
+  },
+  "fashion/collections/luxury": {
+    "orientations": "square",
+    "moods": "bold",
+    "numberOfPeople": "one",
+    "ethnicity": "black",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1168588590",
+    "searchQuery": "Black woman stylish luxury handbag editorial fashion portrait upscale",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2252222538",
+      "https://img1.wsimg.com/isteam/getty/2225094494",
+      "https://img1.wsimg.com/isteam/getty/1658734468",
+      "https://img1.wsimg.com/isteam/getty/156322907",
+      "https://img1.wsimg.com/isteam/getty/1173263827",
+      "https://img1.wsimg.com/isteam/getty/179299692",
+      "https://img1.wsimg.com/isteam/getty/175395095"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T19:07:21.949Z",
+    "lastUpdated": "2026-07-30T20:29:17.809Z",
+    "gettyId": "1168588590",
+    "alternativeGettyIds": [
+      "2252222538",
+      "2225094494",
+      "1658734468",
+      "156322907",
+      "1173263827",
+      "179299692",
+      "175395095"
+    ]
+  },
+  "fashion/collections/affordable": {
+    "orientations": "square",
+    "moods": "warm,vivid",
+    "numberOfPeople": "one",
+    "ethnicity": "hispanic_latinx",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2199581223",
+    "searchQuery": "Latina woman chic affordable fashion outfit editorial modern stylish",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-07-30T19:07:22.278Z",
+    "lastUpdated": "2026-07-30T20:29:19.597Z",
+    "gettyId": "2199581223"
+  },
+  "fashion/products/shoes-sneakers": {
+    "orientations": "square",
+    "moods": "vivid",
+    "numberOfPeople": "one",
+    "ethnicity": "south_asian",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1194333785",
+    "searchQuery": "South Asian woman wearing stylish sneakers casual fashion editorial modern",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1660593487",
+      "https://img1.wsimg.com/isteam/getty/1616335644"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T19:07:22.678Z",
+    "lastUpdated": "2026-07-30T20:29:56.524Z",
+    "gettyId": "1194333785",
+    "alternativeGettyIds": [
+      "1660593487",
+      "1616335644"
+    ]
+  },
+  "fashion/trending/street-style": {
+    "orientations": "horizontal",
+    "moods": "bold,vivid",
+    "numberOfPeople": "one",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2238423791",
+    "searchQuery": "plus size curvy woman stylish editorial fashion outfit confident magazine",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1394267236",
+      "https://img1.wsimg.com/isteam/getty/2250918602",
+      "https://img1.wsimg.com/isteam/getty/2159630410",
+      "https://img1.wsimg.com/isteam/getty/1441847276",
+      "https://img1.wsimg.com/isteam/getty/2064305700",
+      "https://img1.wsimg.com/isteam/getty/1138485308",
+      "https://img1.wsimg.com/isteam/getty/1347977192"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T19:07:32.709Z",
+    "lastUpdated": "2026-07-30T20:29:38.188Z",
+    "gettyId": "2238423791",
+    "alternativeGettyIds": [
+      "1394267236",
+      "2250918602",
+      "2159630410",
+      "1441847276",
+      "2064305700",
+      "1138485308",
+      "1347977192"
+    ]
+  },
+  "fashion/collections/black-owned": {
+    "orientations": "square",
+    "moods": "bold,vivid",
+    "numberOfPeople": "one",
+    "ethnicity": "black",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1357723179",
+    "searchQuery": "Black woman fashion designer editorial elegant style upscale magazine portrait",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1336310671",
+      "https://img1.wsimg.com/isteam/getty/1168588590",
+      "https://img1.wsimg.com/isteam/getty/2252222538",
+      "https://img1.wsimg.com/isteam/getty/2194877754",
+      "https://img1.wsimg.com/isteam/getty/895996684",
+      "https://img1.wsimg.com/isteam/getty/109718437",
+      "https://img1.wsimg.com/isteam/getty/2195534339"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T19:07:34.463Z",
+    "lastUpdated": "2026-07-30T20:29:22.237Z",
+    "gettyId": "1357723179",
+    "alternativeGettyIds": [
+      "1336310671",
+      "1168588590",
+      "2252222538",
+      "2194877754",
+      "895996684",
+      "109718437",
+      "2195534339"
+    ]
+  },
+  "fashion/products/boots": {
+    "orientations": "square",
+    "moods": "bold",
+    "numberOfPeople": "one",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/873472412",
+    "searchQuery": "woman wearing stylish ankle boots fashion editorial street style outfit",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2233769359",
+      "https://img1.wsimg.com/isteam/getty/2167401923",
+      "https://img1.wsimg.com/isteam/getty/1305643240",
+      "https://img1.wsimg.com/isteam/getty/1300518010",
+      "https://img1.wsimg.com/isteam/getty/172436312",
+      "https://img1.wsimg.com/isteam/getty/1278386950",
+      "https://img1.wsimg.com/isteam/getty/685002492"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T19:07:35.037Z",
+    "lastUpdated": "2026-07-30T20:30:25.602Z",
+    "gettyId": "873472412",
+    "alternativeGettyIds": [
+      "2233769359",
+      "2167401923",
+      "1305643240",
+      "1300518010",
+      "172436312",
+      "1278386950",
+      "685002492"
+    ]
+  },
+  "fashion/cards/handbag-madewell": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2191668141",
+    "searchQuery": "leather tote bag everyday work bag product shot clean minimal full grain",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/182816268",
+      "https://img1.wsimg.com/isteam/getty/1271470326",
+      "https://img1.wsimg.com/isteam/getty/878093420",
+      "https://img1.wsimg.com/isteam/getty/1337648137"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:41:59.634Z",
+    "lastUpdated": "2026-07-31T15:28:12.724Z",
+    "gettyId": "2191668141",
+    "alternativeGettyIds": [
+      "182816268",
+      "1271470326",
+      "878093420",
+      "1337648137"
+    ]
+  },
+  "fashion/cards/shoes-manolo": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2170986277",
+    "searchQuery": "luxury stiletto heel pump shoe product shot elegant close up minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1302283546",
+      "https://img1.wsimg.com/isteam/getty/2262347020",
+      "https://img1.wsimg.com/isteam/getty/2216400425",
+      "https://img1.wsimg.com/isteam/getty/2278095794"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:00.371Z",
+    "lastUpdated": "2026-07-31T15:27:59.296Z",
+    "gettyId": "2170986277",
+    "alternativeGettyIds": [
+      "1302283546",
+      "2262347020",
+      "2216400425",
+      "2278095794"
+    ]
+  },
+  "fashion/cards/jewelry-catbird": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2217398657",
+    "searchQuery": "delicate stacking rings gold jewelry product shot close up minimal clean",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1371246447",
+      "https://img1.wsimg.com/isteam/getty/2223962738",
+      "https://img1.wsimg.com/isteam/getty/2234501216",
+      "https://img1.wsimg.com/isteam/getty/2154402531"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:02.283Z",
+    "lastUpdated": "2026-07-31T15:28:13.948Z",
+    "gettyId": "2217398657",
+    "alternativeGettyIds": [
+      "1371246447",
+      "2223962738",
+      "2234501216",
+      "2154402531"
+    ]
+  },
+  "fashion/cards/handbag-polene": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1163216254",
+    "searchQuery": "structured leather handbag Parisian minimalist product shot clean background architectural silhouette",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1954587120",
+      "https://img1.wsimg.com/isteam/getty/1374546719",
+      "https://img1.wsimg.com/isteam/getty/870626016",
+      "https://img1.wsimg.com/isteam/getty/1989867107"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:02.566Z",
+    "lastUpdated": "2026-07-31T15:27:54.974Z",
+    "gettyId": "1163216254",
+    "alternativeGettyIds": [
+      "1954587120",
+      "1374546719",
+      "870626016",
+      "1989867107"
+    ]
+  },
+  "fashion/cards/watch-seiko": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2222635765",
+    "searchQuery": "automatic dress watch beautiful dial product shot close up minimal clean",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1331135724",
+      "https://img1.wsimg.com/isteam/getty/2193892008",
+      "https://img1.wsimg.com/isteam/getty/2190890614",
+      "https://img1.wsimg.com/isteam/getty/1084853074"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:04.248Z",
+    "lastUpdated": "2026-07-31T15:28:44.785Z",
+    "gettyId": "2222635765",
+    "alternativeGettyIds": [
+      "1331135724",
+      "2193892008",
+      "2190890614",
+      "1084853074"
+    ]
+  },
+  "fashion/cards/accessories-loewe-belt": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2173489561",
+    "searchQuery": "leather belt luxury product shot flat lay minimal clean full grain logo buckle",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2227522776",
+      "https://img1.wsimg.com/isteam/getty/1568318774",
+      "https://img1.wsimg.com/isteam/getty/2190428346",
+      "https://img1.wsimg.com/isteam/getty/1450664314"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:04.908Z",
+    "lastUpdated": "2026-07-31T15:29:28.165Z",
+    "gettyId": "2173489561",
+    "alternativeGettyIds": [
+      "2227522776",
+      "1568318774",
+      "2190428346",
+      "1450664314"
+    ]
+  },
+  "fashion/cards/shoes-sam-edelman": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1337648137",
+    "searchQuery": "penny loafer flat shoe product shot close up leather minimal clean background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2269641320",
+      "https://img1.wsimg.com/isteam/getty/1166981220",
+      "https://img1.wsimg.com/isteam/getty/1287019337",
+      "https://img1.wsimg.com/isteam/getty/1993497242"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:07.318Z",
+    "lastUpdated": "2026-07-31T15:27:37.752Z",
+    "gettyId": "1337648137",
+    "alternativeGettyIds": [
+      "2269641320",
+      "1166981220",
+      "1287019337",
+      "1993497242"
+    ]
+  },
+  "fashion/cards/dress-hanifa": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "numberOfPeople": "one",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1500600889",
+    "searchQuery": "sculptural occasion dress full body editorial Black woman body-celebrating silhouette fashion",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1351316488",
+      "https://img1.wsimg.com/isteam/getty/1386889003",
+      "https://img1.wsimg.com/isteam/getty/869576868",
+      "https://img1.wsimg.com/isteam/getty/468052998"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:11.669Z",
+    "lastUpdated": "2026-07-31T15:29:22.782Z",
+    "gettyId": "1500600889",
+    "alternativeGettyIds": [
+      "1351316488",
+      "1386889003",
+      "869576868",
+      "468052998"
+    ]
+  },
+  "fashion/cards/handbag-cuyana": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2158071843",
+    "searchQuery": "zip tote work bag leather professional clean minimal product shot",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2263438196",
+      "https://img1.wsimg.com/isteam/getty/1217192779",
+      "https://img1.wsimg.com/isteam/getty/656986488",
+      "https://img1.wsimg.com/isteam/getty/1146866137"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:13.892Z",
+    "lastUpdated": "2026-07-31T15:28:17.245Z",
+    "gettyId": "2158071843",
+    "alternativeGettyIds": [
+      "2263438196",
+      "1217192779",
+      "656986488",
+      "1146866137"
+    ]
+  },
+  "fashion/cards/shoes-nb574": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1470968600",
+    "searchQuery": "white sneakers running shoes product shot on feet street style close up",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2149774640",
+      "https://img1.wsimg.com/isteam/getty/1186874953",
+      "https://img1.wsimg.com/isteam/getty/1148822167",
+      "https://img1.wsimg.com/isteam/getty/2248736339"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:15.718Z",
+    "lastUpdated": "2026-07-31T15:27:57.431Z",
+    "gettyId": "1470968600",
+    "alternativeGettyIds": [
+      "2149774640",
+      "1186874953",
+      "1148822167",
+      "2248736339"
+    ]
+  },
+  "fashion/cards/accessories-hermes": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2198727159",
+    "searchQuery": "silk scarf luxury accessory product shot flat lay colorful pattern minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2255941612",
+      "https://img1.wsimg.com/isteam/getty/2212859240",
+      "https://img1.wsimg.com/isteam/getty/621981082",
+      "https://img1.wsimg.com/isteam/getty/1083868870"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:17.455Z",
+    "lastUpdated": "2026-07-31T15:29:02.913Z",
+    "gettyId": "2198727159",
+    "alternativeGettyIds": [
+      "2255941612",
+      "2212859240",
+      "621981082",
+      "1083868870"
+    ]
+  },
+  "fashion/cards/handbag-loewe": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1330879822",
+    "searchQuery": "designer statement handbag luxury leather geometric puzzle bag product shot editorial",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2282917152",
+      "https://img1.wsimg.com/isteam/getty/2179153588",
+      "https://img1.wsimg.com/isteam/getty/2220583384",
+      "https://img1.wsimg.com/isteam/getty/2172216819"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:19.478Z",
+    "lastUpdated": "2026-07-31T15:28:00.731Z",
+    "gettyId": "1330879822",
+    "alternativeGettyIds": [
+      "2282917152",
+      "2179153588",
+      "2220583384",
+      "2172216819"
+    ]
+  },
+  "fashion/cards/jewelry-gorjana": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1335871343",
+    "searchQuery": "gemstone bracelet gold filled jewelry product shot close up minimal clean",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2252352905",
+      "https://img1.wsimg.com/isteam/getty/1426608171",
+      "https://img1.wsimg.com/isteam/getty/2154636465",
+      "https://img1.wsimg.com/isteam/getty/1482343131"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:21.200Z",
+    "lastUpdated": "2026-07-31T15:28:31.615Z",
+    "gettyId": "1335871343",
+    "alternativeGettyIds": [
+      "2252352905",
+      "1426608171",
+      "2154636465",
+      "1482343131"
+    ]
+  },
+  "fashion/cards/jewelry-cartier": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2135985025",
+    "searchQuery": "luxury gold bangle bracelet fine jewelry product shot close up white background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1415560667",
+      "https://img1.wsimg.com/isteam/getty/1499055632",
+      "https://img1.wsimg.com/isteam/getty/1984866111",
+      "https://img1.wsimg.com/isteam/getty/1217203469"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:22.793Z",
+    "lastUpdated": "2026-07-31T15:28:43.274Z",
+    "gettyId": "2135985025",
+    "alternativeGettyIds": [
+      "1415560667",
+      "1499055632",
+      "1984866111",
+      "1217203469"
+    ]
+  },
+  "fashion/cards/dress-ulla-johnson": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "numberOfPeople": "one",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2170496089",
+    "searchQuery": "romantic puff sleeve midi dress full body editorial artisanal fashion woman",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2272153195",
+      "https://img1.wsimg.com/isteam/getty/2267345232",
+      "https://img1.wsimg.com/isteam/getty/2185782142",
+      "https://img1.wsimg.com/isteam/getty/1470775736"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:25.104Z",
+    "lastUpdated": "2026-07-31T15:29:35.223Z",
+    "gettyId": "2170496089",
+    "alternativeGettyIds": [
+      "2272153195",
+      "2267345232",
+      "2185782142",
+      "1470775736"
+    ]
+  },
+  "fashion/cards/dress-quince": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "numberOfPeople": "one",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1406232261",
+    "searchQuery": "washable silk dress full body plus size woman summer casual affordable fashion editorial",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2064304585",
+      "https://img1.wsimg.com/isteam/getty/2179976790",
+      "https://img1.wsimg.com/isteam/getty/2276163243",
+      "https://img1.wsimg.com/isteam/getty/2233716137"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:27.187Z",
+    "lastUpdated": "2026-07-31T15:29:24.630Z",
+    "gettyId": "1406232261",
+    "alternativeGettyIds": [
+      "2064304585",
+      "2179976790",
+      "2276163243",
+      "2233716137"
+    ]
+  },
+  "fashion/cards/dress-reformation": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2058155322",
+    "searchQuery": "silk slip dress product shot full length minimal clean editorial sustainable fashion",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2189933925",
+      "https://img1.wsimg.com/isteam/getty/2187102245",
+      "https://img1.wsimg.com/isteam/getty/1327773975",
+      "https://img1.wsimg.com/isteam/getty/2159065844"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:27.959Z",
+    "lastUpdated": "2026-07-31T15:29:26.588Z",
+    "gettyId": "2058155322",
+    "alternativeGettyIds": [
+      "2189933925",
+      "2187102245",
+      "1327773975",
+      "2159065844"
+    ]
+  },
+  "fashion/cards/shoes-golden-goose": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2285608090",
+    "searchQuery": "Golden Goose distressed luxury sneakers product close up detail shot white leather",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2272160140",
+      "https://img1.wsimg.com/isteam/getty/2234982182",
+      "https://img1.wsimg.com/isteam/getty/1357684923",
+      "https://img1.wsimg.com/isteam/getty/2265971154"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:31.280Z",
+    "lastUpdated": "2026-07-31T15:27:39.013Z",
+    "gettyId": "2285608090",
+    "alternativeGettyIds": [
+      "2272160140",
+      "2234982182",
+      "1357684923",
+      "2265971154"
+    ]
+  },
+  "fashion/cards/jewelry-mejuri": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2235042679",
+    "searchQuery": "gold chain necklace jewelry product shot close up minimal clean white background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/182386558",
+      "https://img1.wsimg.com/isteam/getty/1920986543",
+      "https://img1.wsimg.com/isteam/getty/2187015404",
+      "https://img1.wsimg.com/isteam/getty/1969366502"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:32.772Z",
+    "lastUpdated": "2026-07-31T15:28:15.815Z",
+    "gettyId": "2235042679",
+    "alternativeGettyIds": [
+      "182386558",
+      "1920986543",
+      "2187015404",
+      "1969366502"
+    ]
+  },
+  "fashion/cards/accessories-toteme": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2250135744",
+    "searchQuery": "oversized cashmere wool scarf product shot flat lay minimal cozy luxury",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/175592507",
+      "https://img1.wsimg.com/isteam/getty/2233286266",
+      "https://img1.wsimg.com/isteam/getty/2198001208",
+      "https://img1.wsimg.com/isteam/getty/2175044061"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:34.519Z",
+    "lastUpdated": "2026-07-31T15:29:05.776Z",
+    "gettyId": "2250135744",
+    "alternativeGettyIds": [
+      "175592507",
+      "2233286266",
+      "2198001208",
+      "2175044061"
+    ]
+  },
+  "fashion/cards/watch-tissot": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1331135724",
+    "searchQuery": "Swiss automatic watch integrated bracelet product shot close up minimal clean",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2222635765",
+      "https://img1.wsimg.com/isteam/getty/2219846913",
+      "https://img1.wsimg.com/isteam/getty/2169542074",
+      "https://img1.wsimg.com/isteam/getty/2233246527"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:35.547Z",
+    "lastUpdated": "2026-07-31T15:28:30.071Z",
+    "gettyId": "1331135724",
+    "alternativeGettyIds": [
+      "2222635765",
+      "2219846913",
+      "2169542074",
+      "2233246527"
+    ]
+  },
+  "fashion/cards/accessories-quay": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1470937784",
+    "searchQuery": "sunglasses product shot flat lay minimal clean white background UV protection",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/473612602",
+      "https://img1.wsimg.com/isteam/getty/1277221744",
+      "https://img1.wsimg.com/isteam/getty/1049281458",
+      "https://img1.wsimg.com/isteam/getty/2202326804"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:42:36.330Z",
+    "lastUpdated": "2026-07-31T15:29:08.380Z",
+    "gettyId": "1470937784",
+    "alternativeGettyIds": [
+      "473612602",
+      "1277221744",
+      "1049281458",
+      "2202326804"
+    ]
+  },
+  "fashion/trending/summer-dresses": {
+    "orientations": "horizontal",
+    "moods": "warm,vivid",
+    "numberOfPeople": "one",
+    "ethnicity": "black",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2191215721",
+    "searchQuery": "Black woman wearing breezy summer dress outdoor editorial fashion bright portrait",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2267654369",
+      "https://img1.wsimg.com/isteam/getty/1483025655",
+      "https://img1.wsimg.com/isteam/getty/1355786649",
+      "https://img1.wsimg.com/isteam/getty/1627954457",
+      "https://img1.wsimg.com/isteam/getty/921797558"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:43:06.852Z",
+    "lastUpdated": "2026-07-30T20:43:06.852Z",
+    "gettyId": "2191215721",
+    "alternativeGettyIds": [
+      "2267654369",
+      "1483025655",
+      "1355786649",
+      "1627954457",
+      "921797558"
+    ]
+  },
+  "fashion/trending/sneakers-guide": {
+    "orientations": "horizontal",
+    "moods": "vivid,warm",
+    "numberOfPeople": "one",
+    "ethnicity": "east_asian",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2277535371",
+    "searchQuery": "Asian woman wearing white sneakers casual fashion editorial bright outdoor street style",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2232557485",
+      "https://img1.wsimg.com/isteam/getty/2163934018",
+      "https://img1.wsimg.com/isteam/getty/185093249",
+      "https://img1.wsimg.com/isteam/getty/2163934269"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:43:08.195Z",
+    "lastUpdated": "2026-07-30T20:43:08.195Z",
+    "gettyId": "2277535371",
+    "alternativeGettyIds": [
+      "2232557485",
+      "2163934018",
+      "185093249",
+      "2163934269"
+    ]
+  },
+  "fashion/trending/quiet-luxury": {
+    "orientations": "horizontal",
+    "moods": "bold",
+    "numberOfPeople": "one",
+    "ethnicity": "black",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2256090507",
+    "searchQuery": "woman quiet luxury minimal chic outfit editorial fashion bright magazine street style",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1388989307",
+      "https://img1.wsimg.com/isteam/getty/2158065965",
+      "https://img1.wsimg.com/isteam/getty/2159156046",
+      "https://img1.wsimg.com/isteam/getty/1323568730",
+      "https://img1.wsimg.com/isteam/getty/1325210326"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:43:10.032Z",
+    "lastUpdated": "2026-07-30T20:43:10.032Z",
+    "gettyId": "2256090507",
+    "alternativeGettyIds": [
+      "1388989307",
+      "2158065965",
+      "2159156046",
+      "1323568730",
+      "1325210326"
+    ]
+  },
+  "fashion/featured/dress-reformation": {
+    "orientations": "square",
+    "moods": "warm,vivid",
+    "numberOfPeople": "one",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/864679244",
+    "searchQuery": "plus size woman wearing elegant slip dress editorial fashion bright portrait upscale",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:43:12.182Z",
+    "lastUpdated": "2026-07-30T20:43:12.182Z",
+    "gettyId": "864679244"
+  },
+  "fashion/affordable/sneakers": {
+    "orientations": "square",
+    "moods": "bold,vivid",
+    "numberOfPeople": "one",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/686860318",
+    "searchQuery": "plus size woman wearing casual sneakers street style editorial fashion bright confident",
+    "alternatives": [],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:43:12.494Z",
+    "lastUpdated": "2026-07-30T20:43:12.494Z",
+    "gettyId": "686860318"
+  },
+  "fashion/cards/watch-apple": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1462659190",
+    "searchQuery": "smartwatch wearable technology product shot clean minimal white background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/939659044",
+      "https://img1.wsimg.com/isteam/getty/905552610",
+      "https://img1.wsimg.com/isteam/getty/1135935216",
+      "https://img1.wsimg.com/isteam/getty/938673210"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:43:13.995Z",
+    "lastUpdated": "2026-07-31T15:29:09.876Z",
+    "gettyId": "1462659190",
+    "alternativeGettyIds": [
+      "939659044",
+      "905552610",
+      "1135935216",
+      "938673210"
+    ]
+  },
+  "fashion/cards/watch-cartier": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2249008490",
+    "searchQuery": "luxury dress watch gold rectangular face product shot close up minimal elegant",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1331135724",
+      "https://img1.wsimg.com/isteam/getty/2193892008",
+      "https://img1.wsimg.com/isteam/getty/2154750169",
+      "https://img1.wsimg.com/isteam/getty/662261280"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:43:14.492Z",
+    "lastUpdated": "2026-07-31T15:28:46.363Z",
+    "gettyId": "2249008490",
+    "alternativeGettyIds": [
+      "1331135724",
+      "2193892008",
+      "2154750169",
+      "662261280"
+    ]
+  },
+  "fashion/featured/shoes-manolo": {
+    "orientations": "square",
+    "moods": "bold,vivid",
+    "numberOfPeople": "one",
+    "ethnicity": "hispanic_latinx",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/531476545",
+    "searchQuery": "Latina woman wearing designer heels editorial fashion portrait bright upscale magazine",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1183043067",
+      "https://img1.wsimg.com/isteam/getty/1536862175",
+      "https://img1.wsimg.com/isteam/getty/1378788974",
+      "https://img1.wsimg.com/isteam/getty/924766064",
+      "https://img1.wsimg.com/isteam/getty/184394424"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:43:14.764Z",
+    "lastUpdated": "2026-07-30T20:43:14.764Z",
+    "gettyId": "531476545",
+    "alternativeGettyIds": [
+      "1183043067",
+      "1536862175",
+      "1378788974",
+      "924766064",
+      "184394424"
+    ]
+  },
+  "fashion/featured/watch-cartier": {
+    "orientations": "square",
+    "moods": "bold",
+    "numberOfPeople": "one",
+    "ethnicity": "east_asian",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1345890869",
+    "searchQuery": "Asian woman wearing luxury watch wrist editorial fashion portrait upscale bright minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2258812232",
+      "https://img1.wsimg.com/isteam/getty/805011812",
+      "https://img1.wsimg.com/isteam/getty/1403976132",
+      "https://img1.wsimg.com/isteam/getty/1454693324",
+      "https://img1.wsimg.com/isteam/getty/2111212920"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:43:16.392Z",
+    "lastUpdated": "2026-07-30T20:43:16.392Z",
+    "gettyId": "1345890869",
+    "alternativeGettyIds": [
+      "2258812232",
+      "805011812",
+      "1403976132",
+      "1454693324",
+      "2111212920"
+    ]
+  },
+  "fashion/affordable/sunglasses": {
+    "orientations": "square",
+    "moods": "vivid,warm",
+    "numberOfPeople": "one",
+    "ethnicity": "hispanic_latinx",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1363707406",
+    "searchQuery": "Latina woman wearing sunglasses summer fashion editorial bright portrait outdoor confident",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2166139964",
+      "https://img1.wsimg.com/isteam/getty/472703806",
+      "https://img1.wsimg.com/isteam/getty/986878958",
+      "https://img1.wsimg.com/isteam/getty/531585037",
+      "https://img1.wsimg.com/isteam/getty/648564412"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:43:19.965Z",
+    "lastUpdated": "2026-07-30T20:43:19.965Z",
+    "gettyId": "1363707406",
+    "alternativeGettyIds": [
+      "2166139964",
+      "472703806",
+      "986878958",
+      "531585037",
+      "648564412"
+    ]
+  },
+  "fashion/featured/handbag-polene": {
+    "orientations": "square",
+    "moods": "bold",
+    "numberOfPeople": "one",
+    "ethnicity": "black",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2169699856",
+    "searchQuery": "Black woman with structured Parisian leather handbag editorial fashion upscale bright studio",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1012417324",
+      "https://img1.wsimg.com/isteam/getty/1254573248",
+      "https://img1.wsimg.com/isteam/getty/1371706201",
+      "https://img1.wsimg.com/isteam/getty/1008008558",
+      "https://img1.wsimg.com/isteam/getty/2272759315"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:43:22.129Z",
+    "lastUpdated": "2026-07-30T20:43:22.129Z",
+    "gettyId": "2169699856",
+    "alternativeGettyIds": [
+      "1012417324",
+      "1254573248",
+      "1371706201",
+      "1008008558",
+      "2272759315"
+    ]
+  },
+  "fashion/affordable/tote": {
+    "orientations": "square",
+    "moods": "warm,vivid",
+    "numberOfPeople": "one",
+    "ethnicity": "south_asian",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2129810768",
+    "searchQuery": "South Asian woman carrying leather tote bag everyday fashion editorial bright portrait",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1296154460",
+      "https://img1.wsimg.com/isteam/getty/177357626",
+      "https://img1.wsimg.com/isteam/getty/669938064",
+      "https://img1.wsimg.com/isteam/getty/1300634163",
+      "https://img1.wsimg.com/isteam/getty/1267326394"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:43:25.120Z",
+    "lastUpdated": "2026-07-30T20:43:25.120Z",
+    "gettyId": "2129810768",
+    "alternativeGettyIds": [
+      "1296154460",
+      "177357626",
+      "669938064",
+      "1300634163",
+      "1267326394"
+    ]
+  },
+  "fashion/featured/jewelry-mejuri": {
+    "orientations": "square",
+    "moods": "warm,vivid",
+    "numberOfPeople": "one",
+    "ethnicity": "south_asian",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1528157373",
+    "searchQuery": "South Asian woman wearing layered gold necklaces jewelry editorial fashion portrait bright",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1296154460",
+      "https://img1.wsimg.com/isteam/getty/1210478519",
+      "https://img1.wsimg.com/isteam/getty/144873909",
+      "https://img1.wsimg.com/isteam/getty/1704072135",
+      "https://img1.wsimg.com/isteam/getty/519361225"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:43:26.432Z",
+    "lastUpdated": "2026-07-30T20:43:26.432Z",
+    "gettyId": "1528157373",
+    "alternativeGettyIds": [
+      "1296154460",
+      "1210478519",
+      "144873909",
+      "1704072135",
+      "519361225"
+    ]
+  },
+  "fashion/featured/handbag-loewe": {
+    "orientations": "square",
+    "moods": "bold,dramatic",
+    "numberOfPeople": "one",
+    "ethnicity": "black",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2204305898",
+    "searchQuery": "Black woman wearing chic outfit with designer bag editorial fashion portrait upscale bright",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1355125015",
+      "https://img1.wsimg.com/isteam/getty/1492628321",
+      "https://img1.wsimg.com/isteam/getty/2225094494",
+      "https://img1.wsimg.com/isteam/getty/1688837343",
+      "https://img1.wsimg.com/isteam/getty/1315139977"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:43:26.873Z",
+    "lastUpdated": "2026-07-30T20:43:26.873Z",
+    "gettyId": "2204305898",
+    "alternativeGettyIds": [
+      "1355125015",
+      "1492628321",
+      "2225094494",
+      "1688837343",
+      "1315139977"
+    ]
+  },
+  "fashion/trending/boots-guide": {
+    "orientations": "horizontal",
+    "moods": "bold,vivid",
+    "numberOfPeople": "one",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2201760710",
+    "searchQuery": "curvy woman wearing ankle boots street style editorial fashion bright confident outdoor",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/641691754",
+      "https://img1.wsimg.com/isteam/getty/1365141128",
+      "https://img1.wsimg.com/isteam/getty/1310533179",
+      "https://img1.wsimg.com/isteam/getty/2204540707",
+      "https://img1.wsimg.com/isteam/getty/1263307689"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-30T20:43:27.740Z",
+    "lastUpdated": "2026-07-30T20:43:27.740Z",
+    "gettyId": "2201760710",
+    "alternativeGettyIds": [
+      "641691754",
+      "1365141128",
+      "1310533179",
+      "2204540707",
+      "1263307689"
+    ]
+  },
+  "products/pets/cat-litter-box": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2222431464",
+    "searchQuery": "cat litter box self-cleaning pet product minimal clean home",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2253809526",
+      "https://img1.wsimg.com/isteam/getty/1394754236",
+      "https://img1.wsimg.com/isteam/getty/1817334731",
+      "https://img1.wsimg.com/isteam/getty/1955083128"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T15:55:55.984Z",
+    "lastUpdated": "2026-07-31T15:55:55.984Z",
+    "gettyId": "2222431464",
+    "alternativeGettyIds": [
+      "2253809526",
+      "1394754236",
+      "1817334731",
+      "1955083128"
+    ]
+  },
+  "products/pets/litter-robot": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2252528622",
+    "searchQuery": "automatic self-cleaning cat litter box smart pet appliance product shot",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2222431464",
+      "https://img1.wsimg.com/isteam/getty/2234990197",
+      "https://img1.wsimg.com/isteam/getty/2164746605",
+      "https://img1.wsimg.com/isteam/getty/2274754539"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T15:55:57.665Z",
+    "lastUpdated": "2026-07-31T15:55:57.665Z",
+    "gettyId": "2252528622",
+    "alternativeGettyIds": [
+      "2222431464",
+      "2234990197",
+      "2164746605",
+      "2274754539"
+    ]
+  },
+  "products/travel/backpack": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2229570925",
+    "searchQuery": "travel backpack hiking daypack outdoor gear product shot clean minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/173583945",
+      "https://img1.wsimg.com/isteam/getty/1204907002",
+      "https://img1.wsimg.com/isteam/getty/463320545",
+      "https://img1.wsimg.com/isteam/getty/514376951"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T15:55:59.489Z",
+    "lastUpdated": "2026-07-31T15:55:59.489Z",
+    "gettyId": "2229570925",
+    "alternativeGettyIds": [
+      "173583945",
+      "1204907002",
+      "463320545",
+      "514376951"
+    ]
+  },
+  "products/travel/carry-on-suitcase": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2155498743",
+    "searchQuery": "hardshell carry-on suitcase luggage travel product shot clean minimal airport",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2145191621",
+      "https://img1.wsimg.com/isteam/getty/1383127901",
+      "https://img1.wsimg.com/isteam/getty/2225822593",
+      "https://img1.wsimg.com/isteam/getty/2204662043"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T15:56:01.052Z",
+    "lastUpdated": "2026-07-31T15:56:01.052Z",
+    "gettyId": "2155498743",
+    "alternativeGettyIds": [
+      "2145191621",
+      "1383127901",
+      "2225822593",
+      "2204662043"
+    ]
+  },
+  "products/pets/kong-toy": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2246059105",
+    "searchQuery": "dog chew toy rubber toy pet product shot clean minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2285872065",
+      "https://img1.wsimg.com/isteam/getty/2187096992",
+      "https://img1.wsimg.com/isteam/getty/2238720723",
+      "https://img1.wsimg.com/isteam/getty/2160557237"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T15:56:03.016Z",
+    "lastUpdated": "2026-07-31T15:56:03.016Z",
+    "gettyId": "2246059105",
+    "alternativeGettyIds": [
+      "2285872065",
+      "2187096992",
+      "2238720723",
+      "2160557237"
+    ]
+  },
+  "products/gifts/luxury-sheets": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1248992387",
+    "searchQuery": "luxury bed linen sheet set soft cotton bedroom elegant minimal product",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1146746190",
+      "https://img1.wsimg.com/isteam/getty/2255687477",
+      "https://img1.wsimg.com/isteam/getty/1474168298",
+      "https://img1.wsimg.com/isteam/getty/2167617423"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T15:56:04.595Z",
+    "lastUpdated": "2026-07-31T15:56:04.595Z",
+    "gettyId": "1248992387",
+    "alternativeGettyIds": [
+      "1146746190",
+      "2255687477",
+      "1474168298",
+      "2167617423"
+    ]
+  },
+  "products/gifts/patagonia-fleece": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1295773485",
+    "searchQuery": "fleece jacket outdoor apparel cozy warm product shot minimal clean",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2261234887",
+      "https://img1.wsimg.com/isteam/getty/2220599235",
+      "https://img1.wsimg.com/isteam/getty/2188742849",
+      "https://img1.wsimg.com/isteam/getty/2166170272"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T15:56:04.977Z",
+    "lastUpdated": "2026-07-31T15:56:04.977Z",
+    "gettyId": "1295773485",
+    "alternativeGettyIds": [
+      "2261234887",
+      "2220599235",
+      "2188742849",
+      "2166170272"
+    ]
+  },
+  "products/travel/packing-cubes": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1374876306",
+    "searchQuery": "packing cubes travel organizer luggage accessories product shot clean minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1580692548",
+      "https://img1.wsimg.com/isteam/getty/2276145004",
+      "https://img1.wsimg.com/isteam/getty/1011801690",
+      "https://img1.wsimg.com/isteam/getty/1587648397"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T15:56:06.994Z",
+    "lastUpdated": "2026-07-31T15:56:06.994Z",
+    "gettyId": "1374876306",
+    "alternativeGettyIds": [
+      "1580692548",
+      "2276145004",
+      "1011801690",
+      "1587648397"
+    ]
+  },
+  "products/pets/dog-camera": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2229037095",
+    "searchQuery": "pet camera dog monitoring device home technology product shot clean",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1695381131",
+      "https://img1.wsimg.com/isteam/getty/2263047089",
+      "https://img1.wsimg.com/isteam/getty/2186743631",
+      "https://img1.wsimg.com/isteam/getty/967903004"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T15:56:08.578Z",
+    "lastUpdated": "2026-07-31T15:56:08.578Z",
+    "gettyId": "2229037095",
+    "alternativeGettyIds": [
+      "1695381131",
+      "2263047089",
+      "2186743631",
+      "967903004"
+    ]
+  },
+  "products/pets/dry-dog-food": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2222775470",
+    "searchQuery": "premium dry dog food kibble bowl pet nutrition product shot",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2100105882",
+      "https://img1.wsimg.com/isteam/getty/1154057497",
+      "https://img1.wsimg.com/isteam/getty/1479134371",
+      "https://img1.wsimg.com/isteam/getty/1266762765"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T15:56:10.457Z",
+    "lastUpdated": "2026-07-31T15:56:10.457Z",
+    "gettyId": "2222775470",
+    "alternativeGettyIds": [
+      "2100105882",
+      "1154057497",
+      "1479134371",
+      "1266762765"
+    ]
+  },
+  "products/gifts/theragun-mini": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2266267232",
+    "searchQuery": "massage gun percussion therapy device wellness product shot clean minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2166109833",
+      "https://img1.wsimg.com/isteam/getty/2168705363",
+      "https://img1.wsimg.com/isteam/getty/2267185273",
+      "https://img1.wsimg.com/isteam/getty/2253739548"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T15:56:12.860Z",
+    "lastUpdated": "2026-07-31T15:56:12.860Z",
+    "gettyId": "2266267232",
+    "alternativeGettyIds": [
+      "2166109833",
+      "2168705363",
+      "2267185273",
+      "2253739548"
+    ]
+  },
+  "products/travel/travel-pillow": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2201176049",
+    "searchQuery": "travel neck pillow airplane comfort accessory product shot clean minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1587648397",
+      "https://img1.wsimg.com/isteam/getty/1273762761",
+      "https://img1.wsimg.com/isteam/getty/1441427881",
+      "https://img1.wsimg.com/isteam/getty/2254439269"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T15:56:16.111Z",
+    "lastUpdated": "2026-07-31T15:56:16.111Z",
+    "gettyId": "2201176049",
+    "alternativeGettyIds": [
+      "1587648397",
+      "1273762761",
+      "1441427881",
+      "2254439269"
+    ]
+  },
+  "products/pets/dog-harness": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2259559451",
+    "searchQuery": "dog harness outdoor adventure pet gear product shot clean minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2208750325",
+      "https://img1.wsimg.com/isteam/getty/1932239468",
+      "https://img1.wsimg.com/isteam/getty/2188056584",
+      "https://img1.wsimg.com/isteam/getty/1077966208"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T15:56:17.588Z",
+    "lastUpdated": "2026-07-31T15:56:17.588Z",
+    "gettyId": "2259559451",
+    "alternativeGettyIds": [
+      "2208750325",
+      "1932239468",
+      "2188056584",
+      "1077966208"
+    ]
+  },
+  "products/gifts/moleskine-notebook": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2231544624",
+    "searchQuery": "hardcover notebook journal stationery product shot minimal clean desk writing",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2245337149",
+      "https://img1.wsimg.com/isteam/getty/1395001469",
+      "https://img1.wsimg.com/isteam/getty/2103944430",
+      "https://img1.wsimg.com/isteam/getty/2243856983"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T15:56:19.034Z",
+    "lastUpdated": "2026-07-31T15:56:19.034Z",
+    "gettyId": "2231544624",
+    "alternativeGettyIds": [
+      "2245337149",
+      "1395001469",
+      "2103944430",
+      "2243856983"
+    ]
+  },
+  "products/gifts/ember-mug": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1374899962",
+    "searchQuery": "temperature control smart mug coffee cup product shot minimal clean desk",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2191457503",
+      "https://img1.wsimg.com/isteam/getty/1058305584",
+      "https://img1.wsimg.com/isteam/getty/1003385948",
+      "https://img1.wsimg.com/isteam/getty/2163859575"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T15:56:20.783Z",
+    "lastUpdated": "2026-07-31T15:56:20.783Z",
+    "gettyId": "1374899962",
+    "alternativeGettyIds": [
+      "2191457503",
+      "1058305584",
+      "1003385948",
+      "2163859575"
+    ]
+  },
+  "products/travel/noise-cancelling-headphones": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2235947315",
+    "searchQuery": "noise cancelling over-ear headphones travel flight product shot clean minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1439913304",
+      "https://img1.wsimg.com/isteam/getty/1184655578",
+      "https://img1.wsimg.com/isteam/getty/1170088114",
+      "https://img1.wsimg.com/isteam/getty/2181248556"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T15:56:32.948Z",
+    "lastUpdated": "2026-07-31T15:56:32.948Z",
+    "gettyId": "2235947315",
+    "alternativeGettyIds": [
+      "1439913304",
+      "1184655578",
+      "1170088114",
+      "2181248556"
+    ]
+  },
+  "products/travel/power-bank": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2209432110",
+    "searchQuery": "portable power bank battery charger travel essential product shot clean minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2242266954",
+      "https://img1.wsimg.com/isteam/getty/682416660",
+      "https://img1.wsimg.com/isteam/getty/1185243860",
+      "https://img1.wsimg.com/isteam/getty/2197208977"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T15:56:36.380Z",
+    "lastUpdated": "2026-07-31T15:56:36.380Z",
+    "gettyId": "2209432110",
+    "alternativeGettyIds": [
+      "2242266954",
+      "682416660",
+      "1185243860",
+      "2197208977"
+    ]
+  },
+  "products/gifts/vitamix-blender": {
+    "requestedSize": {
+      "width": 600,
+      "height": 450,
+      "fit": "cover"
+    },
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1504318631",
+    "searchQuery": "high performance blender kitchen gift premium product shot clean countertop",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2192667528",
+      "https://img1.wsimg.com/isteam/getty/104822092",
+      "https://img1.wsimg.com/isteam/getty/2096318026",
+      "https://img1.wsimg.com/isteam/getty/1221610087"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T15:56:38.073Z",
+    "lastUpdated": "2026-07-31T15:56:38.073Z",
+    "gettyId": "1504318631",
+    "alternativeGettyIds": [
+      "2192667528",
+      "104822092",
+      "2096318026",
+      "1221610087"
+    ]
+  },
+  "fashion/featured/shoes-sam-edelman": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2253442088",
+    "searchQuery": "Sam Edelman penny loafer flat shoe product shot close up leather affordable",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/520791228",
+      "https://img1.wsimg.com/isteam/getty/2220587156"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T16:17:44.114Z",
+    "lastUpdated": "2026-07-31T16:17:44.114Z",
+    "gettyId": "2253442088",
+    "alternativeGettyIds": [
+      "520791228",
+      "2220587156"
+    ]
+  },
+  "guides/headphones-budget-anker": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2221866613",
+    "searchQuery": "budget over-ear headphones affordable wireless product shot minimal clean white background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2259039079",
+      "https://img1.wsimg.com/isteam/getty/1198424468"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T16:17:45.281Z",
+    "lastUpdated": "2026-07-31T16:17:45.281Z",
+    "gettyId": "2221866613",
+    "alternativeGettyIds": [
+      "2259039079",
+      "1198424468"
+    ]
+  },
+  "fashion/featured/watch-tissot": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2197036494",
+    "searchQuery": "Swiss automatic watch integrated steel bracelet mid-range timepiece product shot clean minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1287151266",
+      "https://img1.wsimg.com/isteam/getty/1631723029"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T16:17:46.220Z",
+    "lastUpdated": "2026-07-31T16:17:46.220Z",
+    "gettyId": "2197036494",
+    "alternativeGettyIds": [
+      "1287151266",
+      "1631723029"
+    ]
+  },
+  "guides/espresso-delonghi": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2259039425",
+    "searchQuery": "fully automatic espresso machine one-touch coffee maker countertop product shot minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1222678814",
+      "https://img1.wsimg.com/isteam/getty/466434877"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T16:17:48.302Z",
+    "lastUpdated": "2026-07-31T16:17:48.302Z",
+    "gettyId": "2259039425",
+    "alternativeGettyIds": [
+      "1222678814",
+      "466434877"
+    ]
+  },
+  "guides/dress-hanifa-occasion": {
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2201700663",
+    "searchQuery": "sculptural occasion dress body-celebrating silhouette editorial fashion product shot full length",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1501961765",
+      "https://img1.wsimg.com/isteam/getty/80487372"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T16:17:50.293Z",
+    "lastUpdated": "2026-07-31T16:17:50.293Z",
+    "gettyId": "2201700663",
+    "alternativeGettyIds": [
+      "1501961765",
+      "80487372"
+    ]
+  },
+  "guides/dress-reformation-slip": {
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2189109184",
+    "searchQuery": "silk slip dress sustainable fashion product shot full length minimal clean",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2058155322",
+      "https://img1.wsimg.com/isteam/getty/965101320"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T16:17:51.201Z",
+    "lastUpdated": "2026-07-31T16:17:51.201Z",
+    "gettyId": "2189109184",
+    "alternativeGettyIds": [
+      "2058155322",
+      "965101320"
+    ]
+  },
+  "guides/shoes-loafer-flat": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/185011763",
+    "searchQuery": "penny loafer flat shoe leather product shot close up clean minimal affordable",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2259894165",
+      "https://img1.wsimg.com/isteam/getty/2274502208"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T16:17:53.238Z",
+    "lastUpdated": "2026-07-31T16:17:53.238Z",
+    "gettyId": "185011763",
+    "alternativeGettyIds": [
+      "2259894165",
+      "2274502208"
+    ]
+  },
+  "guides/espresso-gaggia": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/637926212",
+    "searchQuery": "semi-automatic espresso machine commercial grade home barista product shot minimal clean",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2286448079",
+      "https://img1.wsimg.com/isteam/getty/2257609021"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T16:17:53.997Z",
+    "lastUpdated": "2026-07-31T16:17:53.997Z",
+    "gettyId": "637926212",
+    "alternativeGettyIds": [
+      "2286448079",
+      "2257609021"
+    ]
+  },
+  "guides/jewelry-cartier-love": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2229952715",
+    "searchQuery": "luxury gold bangle bracelet fine jewelry investment piece product shot close up elegant",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1955626778",
+      "https://img1.wsimg.com/isteam/getty/2275973556"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T16:17:55.588Z",
+    "lastUpdated": "2026-07-31T16:17:55.588Z",
+    "gettyId": "2229952715",
+    "alternativeGettyIds": [
+      "1955626778",
+      "2275973556"
+    ]
+  },
+  "guides/accessories-loewe-belt": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2265815801",
+    "searchQuery": "luxury leather belt logo buckle product shot flat lay minimal clean investment accessory",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1194232919",
+      "https://img1.wsimg.com/isteam/getty/2275080207"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T16:17:57.476Z",
+    "lastUpdated": "2026-07-31T16:17:57.476Z",
+    "gettyId": "2265815801",
+    "alternativeGettyIds": [
+      "1194232919",
+      "2275080207"
+    ]
+  },
+  "guides/jewelry-gorjana-bracelet": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2253222991",
+    "searchQuery": "gold filled gemstone bracelet jewelry product shot close up minimal clean white background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1282534652",
+      "https://img1.wsimg.com/isteam/getty/503757090"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T16:17:58.998Z",
+    "lastUpdated": "2026-07-31T16:17:58.998Z",
+    "gettyId": "2253222991",
+    "alternativeGettyIds": [
+      "1282534652",
+      "503757090"
+    ]
+  },
+  "guides/accessories-sunglasses-quay": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2265315259",
+    "searchQuery": "sunglasses product shot flat lay minimal clean white background UV protection affordable",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1280846264",
+      "https://img1.wsimg.com/isteam/getty/2216334991"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T16:18:00.563Z",
+    "lastUpdated": "2026-07-31T16:18:00.563Z",
+    "gettyId": "2265315259",
+    "alternativeGettyIds": [
+      "1280846264",
+      "2216334991"
+    ]
+  },
+  "pages/og-image": {
+    "requestedSize": {
+      "width": 1200,
+      "height": 630,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "natural,warm",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2182798045",
+    "searchQuery": "product discovery shopping editorial minimal clean brand identity",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2248623883",
+      "https://img1.wsimg.com/isteam/getty/2224470484"
+    ],
+    "userModified": false,
+    "createdAt": "2026-07-31T22:42:04.928Z",
+    "lastUpdated": "2026-07-31T22:42:04.928Z",
+    "gettyId": "2182798045",
+    "alternativeGettyIds": [
+      "2248623883",
+      "2224470484"
+    ]
+  },
+  "gaming/headset": {
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    },
+    "orientations": "horizontal,square",
+    "moods": "bold",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2281679002",
+    "searchQuery": "white over-ear wireless gaming headset product shot clean minimal background audio",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1248402169",
+      "https://img1.wsimg.com/isteam/getty/2276743111",
+      "https://img1.wsimg.com/isteam/getty/2244739830",
+      "https://img1.wsimg.com/isteam/getty/2279243864"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T14:33:00.705Z",
+    "lastUpdated": "2026-08-14T16:51:52.264Z",
+    "gettyId": "2281679002",
+    "alternativeGettyIds": [
+      "1248402169",
+      "2276743111",
+      "2244739830",
+      "2279243864"
+    ]
+  },
+  "gaming/accessories": {
+    "requestedSize": {
+      "width": 600,
+      "height": 400,
+      "fit": "cover"
+    },
+    "moods": "dramatic",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1334503591",
+    "searchQuery": "gaming accessories SSD storage charging dock dark tech setup",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1454256401",
+      "https://img1.wsimg.com/isteam/getty/1497100067",
+      "https://img1.wsimg.com/isteam/getty/2183189954",
+      "https://img1.wsimg.com/isteam/getty/1345998170"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T14:33:03.153Z",
+    "lastUpdated": "2026-08-14T14:33:03.153Z",
+    "gettyId": "1334503591",
+    "alternativeGettyIds": [
+      "1454256401",
+      "1497100067",
+      "2183189954",
+      "1345998170"
+    ]
+  },
+  "gaming/deals-banner": {
+    "requestedSize": {
+      "width": 1200,
+      "height": 400,
+      "fit": "cover"
+    },
+    "moods": "dramatic,vivid",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1663143692",
+    "searchQuery": "gaming deals sale neon cyber dark technology abstract background banner",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2278156858",
+      "https://img1.wsimg.com/isteam/getty/2244325707",
+      "https://img1.wsimg.com/isteam/getty/2217131243",
+      "https://img1.wsimg.com/isteam/getty/2158557151"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T14:33:03.604Z",
+    "lastUpdated": "2026-08-14T14:42:16.338Z",
+    "gettyId": "1663143692",
+    "alternativeGettyIds": [
+      "2278156858",
+      "2244325707",
+      "2217131243",
+      "2158557151"
+    ]
+  },
+  "gaming/ps5-console": {
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "bold,dramatic",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2188060769",
+    "searchQuery": "white gaming console next generation hardware technology dark background product",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2183747496",
+      "https://img1.wsimg.com/isteam/getty/2244567891",
+      "https://img1.wsimg.com/isteam/getty/1386256565",
+      "https://img1.wsimg.com/isteam/getty/2227526051"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T14:33:15.010Z",
+    "lastUpdated": "2026-08-14T16:51:58.772Z",
+    "gettyId": "2188060769",
+    "alternativeGettyIds": [
+      "2183747496",
+      "2244567891",
+      "1386256565",
+      "2227526051"
+    ]
+  },
+  "gaming/games": {
+    "requestedSize": {
+      "width": 600,
+      "height": 400,
+      "fit": "cover"
+    },
+    "moods": "dramatic",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1560833158",
+    "searchQuery": "video games collection stack dark moody technology entertainment",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1334503591",
+      "https://img1.wsimg.com/isteam/getty/2186585249",
+      "https://img1.wsimg.com/isteam/getty/2263909139",
+      "https://img1.wsimg.com/isteam/getty/2173849891"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T14:33:16.170Z",
+    "lastUpdated": "2026-08-14T14:33:16.170Z",
+    "gettyId": "1560833158",
+    "alternativeGettyIds": [
+      "1334503591",
+      "2186585249",
+      "2263909139",
+      "2173849891"
+    ]
+  },
+  "gaming/controller": {
+    "requestedSize": {
+      "width": 600,
+      "height": 400,
+      "fit": "cover"
+    },
+    "moods": "dramatic",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2263909139",
+    "searchQuery": "video game controller dark background technology product",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2217582096",
+      "https://img1.wsimg.com/isteam/getty/1396079593",
+      "https://img1.wsimg.com/isteam/getty/2244741154",
+      "https://img1.wsimg.com/isteam/getty/2269321396"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T14:33:16.494Z",
+    "lastUpdated": "2026-08-14T14:33:16.494Z",
+    "gettyId": "2263909139",
+    "alternativeGettyIds": [
+      "2217582096",
+      "1396079593",
+      "2244741154",
+      "2269321396"
+    ]
+  },
+  "gaming/xbox-controller": {
+    "requestedSize": {
+      "width": 600,
+      "height": 400,
+      "fit": "cover"
+    },
+    "moods": "dramatic",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2244741154",
+    "searchQuery": "video game controller black dark background neon glow technology",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2263909139",
+      "https://img1.wsimg.com/isteam/getty/2146046501",
+      "https://img1.wsimg.com/isteam/getty/2217582096",
+      "https://img1.wsimg.com/isteam/getty/2203064593"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T14:42:14.856Z",
+    "lastUpdated": "2026-08-14T14:42:14.856Z",
+    "gettyId": "2244741154",
+    "alternativeGettyIds": [
+      "2263909139",
+      "2146046501",
+      "2217582096",
+      "2203064593"
+    ]
+  },
+  "gaming/xbox-console": {
+    "requestedSize": {
+      "width": 600,
+      "height": 400,
+      "fit": "cover"
+    },
+    "moods": "dramatic",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1412701857",
+    "searchQuery": "black gaming console technology product dark background modern",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1560833158",
+      "https://img1.wsimg.com/isteam/getty/2263909126",
+      "https://img1.wsimg.com/isteam/getty/2217582096",
+      "https://img1.wsimg.com/isteam/getty/2269321396"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T14:42:23.537Z",
+    "lastUpdated": "2026-08-14T14:42:23.537Z",
+    "gettyId": "1412701857",
+    "alternativeGettyIds": [
+      "1560833158",
+      "2263909126",
+      "2217582096",
+      "2269321396"
+    ]
+  },
+  "gaming/freecash": {
+    "requestedSize": {
+      "width": 800,
+      "height": 500,
+      "fit": "cover"
+    },
+    "moods": "bold,vivid",
+    "graphicalStyles": "photography",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1875342136",
+    "searchQuery": "person earning money online gaming rewards cash back digital lifestyle",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2252051571",
+      "https://img1.wsimg.com/isteam/getty/2197933910",
+      "https://img1.wsimg.com/isteam/getty/2218416895",
+      "https://img1.wsimg.com/isteam/getty/2177333116"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T14:42:24.357Z",
+    "lastUpdated": "2026-08-14T14:42:24.357Z",
+    "gettyId": "1875342136",
+    "alternativeGettyIds": [
+      "2252051571",
+      "2197933910",
+      "2218416895",
+      "2177333116"
+    ]
+  },
+  "gaming/games-multiplatform": {
+    "orientations": "horizontal,square",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1255788235",
+    "searchQuery": "video game cases stack multiplatform gaming collection dark background product",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2148520112",
+      "https://img1.wsimg.com/isteam/getty/1417094707",
+      "https://img1.wsimg.com/isteam/getty/163742444",
+      "https://img1.wsimg.com/isteam/getty/2251988613"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:15:39.797Z",
+    "lastUpdated": "2026-08-14T16:15:39.797Z",
+    "gettyId": "1255788235",
+    "alternativeGettyIds": [
+      "2148520112",
+      "1417094707",
+      "163742444",
+      "2251988613"
+    ]
+  },
+  "gaming/headset-premium-wireless": {
+    "orientations": "horizontal,square",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1447239769",
+    "searchQuery": "premium wireless gaming headset over-ear RGB dark background product shot audio",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2234080312",
+      "https://img1.wsimg.com/isteam/getty/2157247443",
+      "https://img1.wsimg.com/isteam/getty/2279258271",
+      "https://img1.wsimg.com/isteam/getty/1500613251"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:15:41.569Z",
+    "lastUpdated": "2026-08-14T16:15:41.569Z",
+    "gettyId": "1447239769",
+    "alternativeGettyIds": [
+      "2234080312",
+      "2157247443",
+      "2279258271",
+      "1500613251"
+    ]
+  },
+  "gaming/headset-budget-wireless": {
+    "orientations": "horizontal,square",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1438540726",
+    "searchQuery": "budget wireless gaming headset over-ear affordable product shot dark background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2194716432",
+      "https://img1.wsimg.com/isteam/getty/1310324896",
+      "https://img1.wsimg.com/isteam/getty/2279258271",
+      "https://img1.wsimg.com/isteam/getty/1490117627"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:15:43.419Z",
+    "lastUpdated": "2026-08-14T16:15:43.419Z",
+    "gettyId": "1438540726",
+    "alternativeGettyIds": [
+      "2194716432",
+      "1310324896",
+      "2279258271",
+      "1490117627"
+    ]
+  },
+  "gaming/ps4-bundle": {
+    "orientations": "horizontal,square",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1421601930",
+    "searchQuery": "gaming console bundle box games accessories gift set dark background product",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1560833158",
+      "https://img1.wsimg.com/isteam/getty/1051243646",
+      "https://img1.wsimg.com/isteam/getty/1345892926",
+      "https://img1.wsimg.com/isteam/getty/1181670545"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:15:44.902Z",
+    "lastUpdated": "2026-08-14T16:15:44.902Z",
+    "gettyId": "1421601930",
+    "alternativeGettyIds": [
+      "1560833158",
+      "1051243646",
+      "1345892926",
+      "1181670545"
+    ]
+  },
+  "gaming/hdmi-cable": {
+    "orientations": "horizontal,square",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2204318092",
+    "searchQuery": "HDMI 2.1 cable ultra high speed gaming 4K product shot dark background technology",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1319190778",
+      "https://img1.wsimg.com/isteam/getty/2261670968",
+      "https://img1.wsimg.com/isteam/getty/2196630264",
+      "https://img1.wsimg.com/isteam/getty/1987166117"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:15:47.232Z",
+    "lastUpdated": "2026-08-14T16:15:47.232Z",
+    "gettyId": "2204318092",
+    "alternativeGettyIds": [
+      "1319190778",
+      "2261670968",
+      "2196630264",
+      "1987166117"
+    ]
+  },
+  "gaming/ssd-nvme": {
+    "orientations": "horizontal,square",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1410783528",
+    "searchQuery": "NVMe M.2 SSD solid state drive product shot dark background technology storage",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2273302968",
+      "https://img1.wsimg.com/isteam/getty/2261405878",
+      "https://img1.wsimg.com/isteam/getty/2168576172",
+      "https://img1.wsimg.com/isteam/getty/1907667787"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:15:50.149Z",
+    "lastUpdated": "2026-08-14T16:15:50.149Z",
+    "gettyId": "1410783528",
+    "alternativeGettyIds": [
+      "2273302968",
+      "2261405878",
+      "2168576172",
+      "1907667787"
+    ]
+  },
+  "gaming/ssd-wd-black": {
+    "orientations": "horizontal,square",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2273302968",
+    "searchQuery": "WD Black NVMe SSD storage drive product shot dark background technology gaming",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1410783528",
+      "https://img1.wsimg.com/isteam/getty/2246153905",
+      "https://img1.wsimg.com/isteam/getty/2261405878",
+      "https://img1.wsimg.com/isteam/getty/1316118974"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:15:51.732Z",
+    "lastUpdated": "2026-08-14T16:15:51.732Z",
+    "gettyId": "2273302968",
+    "alternativeGettyIds": [
+      "1410783528",
+      "2246153905",
+      "2261405878",
+      "1316118974"
+    ]
+  },
+  "gaming/games-new-releases": {
+    "orientations": "horizontal,square",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2248801084",
+    "searchQuery": "new video game release launch day gaming excitement dark neon technology",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1393803584",
+      "https://img1.wsimg.com/isteam/getty/2202299238",
+      "https://img1.wsimg.com/isteam/getty/1483212303",
+      "https://img1.wsimg.com/isteam/getty/2251122331"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:15:52.658Z",
+    "lastUpdated": "2026-08-14T16:15:52.658Z",
+    "gettyId": "2248801084",
+    "alternativeGettyIds": [
+      "1393803584",
+      "2202299238",
+      "1483212303",
+      "2251122331"
+    ]
+  },
+  "gaming/capture-card": {
+    "orientations": "horizontal,square",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2261790583",
+    "searchQuery": "Elgato capture card streaming device product shot dark background gaming technology",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1447239769",
+      "https://img1.wsimg.com/isteam/getty/2258468977",
+      "https://img1.wsimg.com/isteam/getty/2250596517",
+      "https://img1.wsimg.com/isteam/getty/2275234175"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:15:55.504Z",
+    "lastUpdated": "2026-08-14T16:15:55.504Z",
+    "gettyId": "2261790583",
+    "alternativeGettyIds": [
+      "1447239769",
+      "2258468977",
+      "2250596517",
+      "2275234175"
+    ]
+  },
+  "gaming/external-hdd": {
+    "orientations": "horizontal,square",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2241906322",
+    "searchQuery": "external hard drive USB portable storage gaming dark background product shot",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2273302968",
+      "https://img1.wsimg.com/isteam/getty/1455440368",
+      "https://img1.wsimg.com/isteam/getty/1275697974",
+      "https://img1.wsimg.com/isteam/getty/1511990617"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:15:56.826Z",
+    "lastUpdated": "2026-08-14T16:15:56.826Z",
+    "gettyId": "2241906322",
+    "alternativeGettyIds": [
+      "2273302968",
+      "1455440368",
+      "1275697974",
+      "1511990617"
+    ]
+  },
+  "gaming/ps5-disc-edition": {
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "bold,dramatic",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2227526051",
+    "searchQuery": "white gaming console with disc drive next generation hardware product shot dark background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1421601930",
+      "https://img1.wsimg.com/isteam/getty/2282686759",
+      "https://img1.wsimg.com/isteam/getty/2188060769",
+      "https://img1.wsimg.com/isteam/getty/1289085833"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:16:23.361Z",
+    "lastUpdated": "2026-08-14T16:52:19.005Z",
+    "gettyId": "2227526051",
+    "alternativeGettyIds": [
+      "1421601930",
+      "2282686759",
+      "2188060769",
+      "1289085833"
+    ]
+  },
+  "gaming/dualsense-controller": {
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    },
+    "orientations": "horizontal,square",
+    "moods": "bold",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2276930803",
+    "searchQuery": "white wireless game controller modern ergonomic product shot dark background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1190866551",
+      "https://img1.wsimg.com/isteam/getty/2183694138",
+      "https://img1.wsimg.com/isteam/getty/1476305675",
+      "https://img1.wsimg.com/isteam/getty/2145997852"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:16:25.899Z",
+    "lastUpdated": "2026-08-14T16:51:54.506Z",
+    "gettyId": "2276930803",
+    "alternativeGettyIds": [
+      "1190866551",
+      "2183694138",
+      "1476305675",
+      "2145997852"
+    ]
+  },
+  "gaming/xbox-series-s": {
+    "orientations": "horizontal,square",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2282686759",
+    "searchQuery": "compact white gaming console small form factor technology product dark background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2227526051",
+      "https://img1.wsimg.com/isteam/getty/1134278860",
+      "https://img1.wsimg.com/isteam/getty/2175814559",
+      "https://img1.wsimg.com/isteam/getty/2188060820"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:16:28.288Z",
+    "lastUpdated": "2026-08-14T16:16:28.288Z",
+    "gettyId": "2282686759",
+    "alternativeGettyIds": [
+      "2227526051",
+      "1134278860",
+      "2175814559",
+      "2188060820"
+    ]
+  },
+  "gaming/headset-pulse-3d": {
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    },
+    "orientations": "horizontal,square",
+    "moods": "bold",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2212253515",
+    "searchQuery": "white wireless over-ear gaming headset clean product shot minimal background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1248402169",
+      "https://img1.wsimg.com/isteam/getty/2285449281",
+      "https://img1.wsimg.com/isteam/getty/2276743111",
+      "https://img1.wsimg.com/isteam/getty/2279243864"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:16:30.189Z",
+    "lastUpdated": "2026-08-14T16:52:14.472Z",
+    "gettyId": "2212253515",
+    "alternativeGettyIds": [
+      "1248402169",
+      "2285449281",
+      "2276743111",
+      "2279243864"
+    ]
+  },
+  "gaming/ps4-pro-console": {
+    "orientations": "horizontal,square",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2183747496",
+    "searchQuery": "gaming console 4K HDR performance hardware technology dark background product shot",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2227526051",
+      "https://img1.wsimg.com/isteam/getty/1289085833",
+      "https://img1.wsimg.com/isteam/getty/1137028540",
+      "https://img1.wsimg.com/isteam/getty/810165504"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:16:32.805Z",
+    "lastUpdated": "2026-08-14T16:16:32.805Z",
+    "gettyId": "2183747496",
+    "alternativeGettyIds": [
+      "2227526051",
+      "1289085833",
+      "1137028540",
+      "810165504"
+    ]
+  },
+  "gaming/xbox-elite-controller": {
+    "orientations": "horizontal,square",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1502200469",
+    "searchQuery": "black pro gaming controller premium adjustable thumbsticks dark background product",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1438540726",
+      "https://img1.wsimg.com/isteam/getty/2282686536",
+      "https://img1.wsimg.com/isteam/getty/1137028540",
+      "https://img1.wsimg.com/isteam/getty/1476305675"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:16:34.629Z",
+    "lastUpdated": "2026-08-14T16:16:34.629Z",
+    "gettyId": "1502200469",
+    "alternativeGettyIds": [
+      "1438540726",
+      "2282686536",
+      "1137028540",
+      "1476305675"
+    ]
+  },
+  "gaming/ps4-console": {
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "bold,dramatic",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1397047877",
+    "searchQuery": "black gaming console hardware technology product shot dark background sleek",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1476305675",
+      "https://img1.wsimg.com/isteam/getty/2145997852",
+      "https://img1.wsimg.com/isteam/getty/1971971327",
+      "https://img1.wsimg.com/isteam/getty/1450353232"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:16:36.870Z",
+    "lastUpdated": "2026-08-14T16:52:00.082Z",
+    "gettyId": "1397047877",
+    "alternativeGettyIds": [
+      "1476305675",
+      "2145997852",
+      "1971971327",
+      "1450353232"
+    ]
+  },
+  "gaming/dualsense-edge": {
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    },
+    "orientations": "horizontal,square",
+    "moods": "bold",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1360227749",
+    "searchQuery": "white pro gaming controller customizable buttons paddles product shot dark background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2276930803",
+      "https://img1.wsimg.com/isteam/getty/2227526003",
+      "https://img1.wsimg.com/isteam/getty/2232867506",
+      "https://img1.wsimg.com/isteam/getty/2187127793"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:16:38.591Z",
+    "lastUpdated": "2026-08-14T16:52:15.899Z",
+    "gettyId": "1360227749",
+    "alternativeGettyIds": [
+      "2276930803",
+      "2227526003",
+      "2232867506",
+      "2187127793"
+    ]
+  },
+  "gaming/xbox-play-charge": {
+    "orientations": "horizontal,square",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1386256565",
+    "searchQuery": "rechargeable battery pack gaming controller accessory product shot dark background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2227526051",
+      "https://img1.wsimg.com/isteam/getty/2194594977",
+      "https://img1.wsimg.com/isteam/getty/1466909059",
+      "https://img1.wsimg.com/isteam/getty/1453219510"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:16:40.489Z",
+    "lastUpdated": "2026-08-14T16:16:40.489Z",
+    "gettyId": "1386256565",
+    "alternativeGettyIds": [
+      "2227526051",
+      "2194594977",
+      "1466909059",
+      "1453219510"
+    ]
+  },
+  "gaming/ps5-pro-console": {
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "bold,dramatic",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2244567891",
+    "searchQuery": "premium white gaming console high performance hardware technology product shot dark background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1421601930",
+      "https://img1.wsimg.com/isteam/getty/2227526051",
+      "https://img1.wsimg.com/isteam/getty/2188060820",
+      "https://img1.wsimg.com/isteam/getty/1190866551"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:16:41.878Z",
+    "lastUpdated": "2026-08-14T16:52:23.579Z",
+    "gettyId": "2244567891",
+    "alternativeGettyIds": [
+      "1421601930",
+      "2227526051",
+      "2188060820",
+      "1190866551"
+    ]
+  },
+  "gaming/xbox-expansion-card": {
+    "orientations": "horizontal,square",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1308035581",
+    "searchQuery": "memory expansion card storage module gaming technology product shot dark background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2273302968",
+      "https://img1.wsimg.com/isteam/getty/2183747496",
+      "https://img1.wsimg.com/isteam/getty/2075786916",
+      "https://img1.wsimg.com/isteam/getty/2161302136"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:16:43.953Z",
+    "lastUpdated": "2026-08-14T16:16:43.953Z",
+    "gettyId": "1308035581",
+    "alternativeGettyIds": [
+      "2273302968",
+      "2183747496",
+      "2075786916",
+      "2161302136"
+    ]
+  },
+  "gaming/dualsense-charging-station": {
+    "orientations": "horizontal,square",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2279842668",
+    "searchQuery": "controller charging dock station gaming accessory product shot dark background technology",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1421601930",
+      "https://img1.wsimg.com/isteam/getty/2261688255",
+      "https://img1.wsimg.com/isteam/getty/2253969647",
+      "https://img1.wsimg.com/isteam/getty/2170794786"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:16:45.526Z",
+    "lastUpdated": "2026-08-14T16:16:45.526Z",
+    "gettyId": "2279842668",
+    "alternativeGettyIds": [
+      "1421601930",
+      "2261688255",
+      "2253969647",
+      "2170794786"
+    ]
+  },
+  "gaming/games-xbox-titles": {
+    "orientations": "horizontal,square",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/163742444",
+    "searchQuery": "video game cases stack gaming library collection dark background technology",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2273302968",
+      "https://img1.wsimg.com/isteam/getty/2148520112",
+      "https://img1.wsimg.com/isteam/getty/1476339994",
+      "https://img1.wsimg.com/isteam/getty/1353196417"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:16:47.356Z",
+    "lastUpdated": "2026-08-14T16:16:47.356Z",
+    "gettyId": "163742444",
+    "alternativeGettyIds": [
+      "2273302968",
+      "2148520112",
+      "1476339994",
+      "1353196417"
+    ]
+  },
+  "gaming/xbox-series-x-2tb": {
+    "orientations": "horizontal,square",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1403402026",
+    "searchQuery": "black tower gaming console large storage premium technology dark background product",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2273302968",
+      "https://img1.wsimg.com/isteam/getty/2190129789",
+      "https://img1.wsimg.com/isteam/getty/2034588849",
+      "https://img1.wsimg.com/isteam/getty/1365668244"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:16:49.461Z",
+    "lastUpdated": "2026-08-14T16:16:49.461Z",
+    "gettyId": "1403402026",
+    "alternativeGettyIds": [
+      "2273302968",
+      "2190129789",
+      "2034588849",
+      "1365668244"
+    ]
+  },
+  "gaming/games-ps5-exclusives": {
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "bold,dramatic",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1466351745",
+    "searchQuery": "video game cases collection stack dark moody gaming shelf display",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2273747715",
+      "https://img1.wsimg.com/isteam/getty/163742444",
+      "https://img1.wsimg.com/isteam/getty/2251351543",
+      "https://img1.wsimg.com/isteam/getty/2148520112"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:17:03.507Z",
+    "lastUpdated": "2026-08-14T16:51:56.465Z",
+    "gettyId": "1466351745",
+    "alternativeGettyIds": [
+      "2273747715",
+      "163742444",
+      "2251351543",
+      "2148520112"
+    ]
+  },
+  "gaming/xbox-games-hero": {
+    "requestedSize": {
+      "width": 1000,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "bold,dramatic",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2175696755",
+    "searchQuery": "video game cases collection purple neon dark gaming library moody technology",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1334503591",
+      "https://img1.wsimg.com/isteam/getty/2095939785",
+      "https://img1.wsimg.com/isteam/getty/1560835838",
+      "https://img1.wsimg.com/isteam/getty/2172005272"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:55:50.034Z",
+    "lastUpdated": "2026-08-14T16:55:50.034Z",
+    "gettyId": "2175696755",
+    "alternativeGettyIds": [
+      "1334503591",
+      "2095939785",
+      "1560835838",
+      "2172005272"
+    ]
+  },
+  "gaming/ps-games-hero": {
+    "requestedSize": {
+      "width": 1000,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "bold,dramatic",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "none",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2281841665",
+    "searchQuery": "video game cases collection blue neon glow dark gaming shelf display",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1475829550",
+      "https://img1.wsimg.com/isteam/getty/1179045696",
+      "https://img1.wsimg.com/isteam/getty/2269121028",
+      "https://img1.wsimg.com/isteam/getty/2263478144"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:55:52.313Z",
+    "lastUpdated": "2026-08-14T16:55:52.313Z",
+    "gettyId": "2281841665",
+    "alternativeGettyIds": [
+      "1475829550",
+      "1179045696",
+      "2269121028",
+      "2263478144"
+    ]
+  },
+  "gaming/xbox-games-lifestyle": {
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "bold,dramatic",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "one",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1393803584",
+    "searchQuery": "person playing video game black controller purple neon glow dark room gaming setup",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2262649132",
+      "https://img1.wsimg.com/isteam/getty/1460771160",
+      "https://img1.wsimg.com/isteam/getty/1355815989",
+      "https://img1.wsimg.com/isteam/getty/1295463713"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:55:54.711Z",
+    "lastUpdated": "2026-08-14T16:55:54.711Z",
+    "gettyId": "1393803584",
+    "alternativeGettyIds": [
+      "2262649132",
+      "1460771160",
+      "1355815989",
+      "1295463713"
+    ]
+  },
+  "gaming/ps-games-lifestyle": {
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "bold,dramatic",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "one",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2209572063",
+    "searchQuery": "person playing video game white controller neon blue glow dark room gaming",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2187767232",
+      "https://img1.wsimg.com/isteam/getty/1335393157",
+      "https://img1.wsimg.com/isteam/getty/1410770087",
+      "https://img1.wsimg.com/isteam/getty/1563337321"
+    ],
+    "userModified": false,
+    "createdAt": "2026-08-14T16:55:58.323Z",
+    "lastUpdated": "2026-08-14T16:55:58.323Z",
+    "gettyId": "2209572063",
+    "alternativeGettyIds": [
+      "2187767232",
+      "1335393157",
+      "1410770087",
+      "1563337321"
+    ]
+  }
+}

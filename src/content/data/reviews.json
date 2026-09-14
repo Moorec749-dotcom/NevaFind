@@ -1,0 +1,446 @@
+[
+  {
+    "id": "sony-wh1000xm5",
+    "slug": "sony-wh1000xm5",
+    "categorySlug": "electronics",
+    "categoryName": "Electronics",
+    "name": "Sony WH-1000XM5 Wireless Headphones",
+    "tagline": "The gold standard in noise cancellation — and then some.",
+    "verdict": "Best Overall",
+    "rating": 4.9,
+    "reviewCount": 4521,
+    "price": "$349",
+    "buyUrl": "https://ebay.us/OGwygQ",
+    "heroImage": "/airo-assets/images/products/electronics/headphones",
+    "updatedDate": "July 2026",
+    "summary": "After 40+ hours of testing across offices, flights, and city streets, the Sony WH-1000XM5 remains the benchmark for consumer noise-cancelling headphones. The ANC is class-leading, the sound signature is balanced and detailed, and the 30-hour battery life is genuinely impressive. If you want the best all-around wireless headphones under $400, this is it.",
+    "pros": [
+      {
+        "id": "pro1",
+        "text": "Industry-leading active noise cancellation"
+      },
+      {
+        "id": "pro2",
+        "text": "Balanced, detailed sound with wide soundstage"
+      },
+      {
+        "id": "pro3",
+        "text": "30-hour battery life with fast charging"
+      },
+      {
+        "id": "pro4",
+        "text": "Comfortable for all-day wear"
+      },
+      {
+        "id": "pro5",
+        "text": "Excellent call quality with multipoint Bluetooth"
+      }
+    ],
+    "cons": [
+      {
+        "id": "con1",
+        "text": "Premium price point"
+      },
+      {
+        "id": "con2",
+        "text": "Does not fold flat like the XM4"
+      },
+      {
+        "id": "con3",
+        "text": "Touch controls can be overly sensitive"
+      }
+    ],
+    "specs": [
+      {
+        "id": "s1",
+        "label": "Driver Size",
+        "value": "30mm"
+      },
+      {
+        "id": "s2",
+        "label": "Frequency Response",
+        "value": "4 Hz – 40,000 Hz"
+      },
+      {
+        "id": "s3",
+        "label": "Battery Life",
+        "value": "30 hours (ANC on)"
+      },
+      {
+        "id": "s4",
+        "label": "Charging",
+        "value": "USB-C, 3 min = 3 hrs"
+      },
+      {
+        "id": "s5",
+        "label": "Bluetooth",
+        "value": "5.2, multipoint"
+      },
+      {
+        "id": "s6",
+        "label": "Weight",
+        "value": "250g"
+      }
+    ],
+    "scores": [
+      {
+        "id": "sc1",
+        "label": "Sound Quality",
+        "score": 9.5
+      },
+      {
+        "id": "sc2",
+        "label": "Noise Cancellation",
+        "score": 9.8
+      },
+      {
+        "id": "sc3",
+        "label": "Comfort",
+        "score": 9.2
+      },
+      {
+        "id": "sc4",
+        "label": "Battery Life",
+        "score": 9.4
+      },
+      {
+        "id": "sc5",
+        "label": "Value",
+        "score": 8.8
+      }
+    ]
+  },
+  {
+    "id": "breville-barista-express",
+    "slug": "breville-barista-express",
+    "categorySlug": "kitchen",
+    "categoryName": "Kitchen",
+    "name": "Breville Barista Express Espresso Machine",
+    "tagline": "Café-quality espresso at home, without the barista.",
+    "verdict": "Best Espresso Machine",
+    "rating": 4.9,
+    "reviewCount": 3421,
+    "price": "$699",
+    "buyUrl": "https://www.breville.com",
+    "heroImage": "/airo-assets/images/products/kitchen/espresso",
+    "updatedDate": "July 2026",
+    "summary": "The Breville Barista Express is the rare all-in-one espresso machine that doesn't compromise. The integrated conical burr grinder delivers freshly ground coffee directly into the portafilter, the thermocoil heating system reaches optimal temperature in under 3 seconds, and the steam wand produces microfoam that rivals most café setups. It has a learning curve, but once dialed in, it's transformative.",
+    "pros": [
+      {
+        "id": "pro1",
+        "text": "Integrated conical burr grinder with dose control"
+      },
+      {
+        "id": "pro2",
+        "text": "Precise temperature control via thermocoil"
+      },
+      {
+        "id": "pro3",
+        "text": "Powerful steam wand for microfoam"
+      },
+      {
+        "id": "pro4",
+        "text": "Compact footprint for an all-in-one machine"
+      },
+      {
+        "id": "pro5",
+        "text": "Excellent build quality and longevity"
+      }
+    ],
+    "cons": [
+      {
+        "id": "con1",
+        "text": "Steep learning curve for beginners"
+      },
+      {
+        "id": "con2",
+        "text": "Requires regular cleaning and maintenance"
+      },
+      {
+        "id": "con3",
+        "text": "Water tank could be larger"
+      }
+    ],
+    "specs": [
+      {
+        "id": "s1",
+        "label": "Boiler Type",
+        "value": "Single thermocoil"
+      },
+      {
+        "id": "s2",
+        "label": "Pump Pressure",
+        "value": "15 bar (9 bar optimal)"
+      },
+      {
+        "id": "s3",
+        "label": "Grinder",
+        "value": "Conical burr, 16 settings"
+      },
+      {
+        "id": "s4",
+        "label": "Water Tank",
+        "value": "67 oz / 2L"
+      },
+      {
+        "id": "s5",
+        "label": "Dimensions",
+        "value": "13.2\" H × 12.5\" W × 15.7\" D"
+      },
+      {
+        "id": "s6",
+        "label": "Weight",
+        "value": "23 lbs"
+      }
+    ],
+    "scores": [
+      {
+        "id": "sc1",
+        "label": "Espresso Quality",
+        "score": 9.7
+      },
+      {
+        "id": "sc2",
+        "label": "Ease of Use",
+        "score": 7.8
+      },
+      {
+        "id": "sc3",
+        "label": "Build Quality",
+        "score": 9.5
+      },
+      {
+        "id": "sc4",
+        "label": "Grinder Performance",
+        "score": 9.2
+      },
+      {
+        "id": "sc5",
+        "label": "Value",
+        "score": 9
+      }
+    ]
+  },
+  {
+    "id": "skinceuticals-ce-ferulic",
+    "slug": "skinceuticals-ce-ferulic",
+    "categorySlug": "beauty",
+    "categoryName": "Beauty",
+    "name": "SkinCeuticals C E Ferulic Serum",
+    "tagline": "The vitamin C serum dermatologists actually recommend.",
+    "verdict": "Best Vitamin C Serum",
+    "rating": 4.9,
+    "reviewCount": 2341,
+    "price": "$182",
+    "buyUrl": "https://www.skinceuticals.com",
+    "heroImage": "/airo-assets/images/products/beauty/serum",
+    "updatedDate": "July 2026",
+    "summary": "SkinCeuticals C E Ferulic has been the benchmark vitamin C serum for over a decade — and for good reason. The patented combination of 15% L-ascorbic acid, 1% alpha tocopherol, and 0.5% ferulic acid delivers measurable improvements in skin brightness, firmness, and UV damage protection. It's expensive, but the clinical evidence behind it is unmatched in the category.",
+    "pros": [
+      {
+        "id": "pro1",
+        "text": "Clinically proven formula with 15% L-ascorbic acid"
+      },
+      {
+        "id": "pro2",
+        "text": "Ferulic acid doubles the efficacy of vitamins C and E"
+      },
+      {
+        "id": "pro3",
+        "text": "Visible brightening and firming within 4–6 weeks"
+      },
+      {
+        "id": "pro4",
+        "text": "Stable formula with long shelf life"
+      },
+      {
+        "id": "pro5",
+        "text": "Dermatologist-recommended and extensively studied"
+      }
+    ],
+    "cons": [
+      {
+        "id": "con1",
+        "text": "Very high price point ($182 for 1 oz)"
+      },
+      {
+        "id": "con2",
+        "text": "Distinctive hot-dog water scent"
+      },
+      {
+        "id": "con3",
+        "text": "Can cause irritation for sensitive skin types"
+      }
+    ],
+    "specs": [
+      {
+        "id": "s1",
+        "label": "Key Actives",
+        "value": "15% L-Ascorbic Acid, 1% Vitamin E, 0.5% Ferulic Acid"
+      },
+      {
+        "id": "s2",
+        "label": "pH",
+        "value": "2.5–3.0"
+      },
+      {
+        "id": "s3",
+        "label": "Size",
+        "value": "1 fl oz / 30 mL"
+      },
+      {
+        "id": "s4",
+        "label": "Skin Type",
+        "value": "Normal, dry, combination"
+      },
+      {
+        "id": "s5",
+        "label": "Texture",
+        "value": "Lightweight watery serum"
+      },
+      {
+        "id": "s6",
+        "label": "Fragrance",
+        "value": "Fragrance-free"
+      }
+    ],
+    "scores": [
+      {
+        "id": "sc1",
+        "label": "Efficacy",
+        "score": 9.8
+      },
+      {
+        "id": "sc2",
+        "label": "Texture & Feel",
+        "score": 8.5
+      },
+      {
+        "id": "sc3",
+        "label": "Ingredient Quality",
+        "score": 9.9
+      },
+      {
+        "id": "sc4",
+        "label": "Packaging",
+        "score": 8.8
+      },
+      {
+        "id": "sc5",
+        "label": "Value",
+        "score": 7.5
+      }
+    ]
+  },
+  {
+    "id": "casper-wave-hybrid",
+    "slug": "casper-wave-hybrid",
+    "categorySlug": "home",
+    "categoryName": "Home",
+    "name": "Casper Wave Hybrid Mattress",
+    "tagline": "Zoned support that actually adapts to how you sleep.",
+    "verdict": "Best Overall Mattress",
+    "rating": 4.9,
+    "reviewCount": 1243,
+    "price": "$1,695",
+    "buyUrl": "https://sovrn.co/pgjqp9m",
+    "heroImage": "/airo-assets/images/products/home/mattress",
+    "updatedDate": "July 2026",
+    "summary": "After sleeping on the Casper Wave Hybrid for 90 nights across multiple testers, it earns its premium price. The zoned ergonomic support system — softer under shoulders, firmer under hips — genuinely reduces pressure points and improves spinal alignment. The hybrid construction (foam + springs) delivers the bounce of an innerspring with the contouring of memory foam. Best for side and combination sleepers.",
+    "pros": [
+      {
+        "id": "pro1",
+        "text": "Zoned ergonomic support reduces pressure points"
+      },
+      {
+        "id": "pro2",
+        "text": "Hybrid construction balances bounce and contouring"
+      },
+      {
+        "id": "pro3",
+        "text": "Excellent motion isolation for couples"
+      },
+      {
+        "id": "pro4",
+        "text": "Breathable cover keeps sleep temperature neutral"
+      },
+      {
+        "id": "pro5",
+        "text": "100-night trial and 10-year warranty"
+      }
+    ],
+    "cons": [
+      {
+        "id": "con1",
+        "text": "Premium price — one of the most expensive in the category"
+      },
+      {
+        "id": "con2",
+        "text": "May be too soft for strict stomach sleepers"
+      },
+      {
+        "id": "con3",
+        "text": "Heavy and difficult to move"
+      }
+    ],
+    "specs": [
+      {
+        "id": "s1",
+        "label": "Construction",
+        "value": "Hybrid (foam + pocketed springs)"
+      },
+      {
+        "id": "s2",
+        "label": "Height",
+        "value": "13 inches"
+      },
+      {
+        "id": "s3",
+        "label": "Firmness",
+        "value": "Medium (5.5/10)"
+      },
+      {
+        "id": "s4",
+        "label": "Trial Period",
+        "value": "100 nights"
+      },
+      {
+        "id": "s5",
+        "label": "Warranty",
+        "value": "10 years"
+      },
+      {
+        "id": "s6",
+        "label": "Sizes",
+        "value": "Twin through Split King"
+      }
+    ],
+    "scores": [
+      {
+        "id": "sc1",
+        "label": "Comfort",
+        "score": 9.6
+      },
+      {
+        "id": "sc2",
+        "label": "Support",
+        "score": 9.4
+      },
+      {
+        "id": "sc3",
+        "label": "Motion Isolation",
+        "score": 9.2
+      },
+      {
+        "id": "sc4",
+        "label": "Temperature Regulation",
+        "score": 8.9
+      },
+      {
+        "id": "sc5",
+        "label": "Value",
+        "score": 8.5
+      }
+    ]
+  }
+]

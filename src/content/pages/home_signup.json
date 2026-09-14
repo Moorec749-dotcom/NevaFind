@@ -1,0 +1,25 @@
+{
+  "eyebrow": "Stay in the Loop",
+  "title": "Never Miss a Gaming Deal",
+  "subtitle": "Get notified when we drop new PS5 and Xbox deal roundups, buying guides, and exclusive picks — straight to your inbox.",
+  "placeholder": "Enter your email address",
+  "submitLabel": "Notify Me",
+  "sendingLabel": "Subscribing…",
+  "successTitle": "You're in!",
+  "successBody": "We'll send you the best gaming deals as soon as they drop.",
+  "disclaimer": "No spam. Unsubscribe any time.",
+  "perks": [
+    {
+      "id": "perk-deals",
+      "text": "Weekly deal roundups"
+    },
+    {
+      "id": "perk-guides",
+      "text": "New buying guides"
+    },
+    {
+      "id": "perk-picks",
+      "text": "Exclusive editor picks"
+    }
+  ]
+}

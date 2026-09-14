@@ -1,0 +1,51 @@
+{
+  "hero": {
+    "eyebrow": "PlayStation Games",
+    "headline": "PS5 & PS4 Games",
+    "headlineAccent": "Browse Every Title",
+    "subhead": "From PS5 exclusives to PS4 classics — find the games you want at the best prices on Amazon and eBay.",
+    "amazonHref": "https://amzn.to/4g9ZNXf",
+    "ebayHref": "https://ebay.us/ACfa3x"
+  },
+  "sections": [
+    {
+      "id": "ps5-games",
+      "title": "PS5 Games",
+      "description": "Next-gen titles built for the PS5 — including exclusives that take full advantage of the DualSense controller, 3D audio, and ultra-fast SSD loading.",
+      "amazonHref": "https://amzn.to/4g9ZNXf",
+      "ebayHref": "https://ebay.us/ACfa3x",
+      "amazonBullets": [
+        "PS5 exclusives",
+        "New releases",
+        "Action & adventure",
+        "Sports & racing"
+      ],
+      "ebayBullets": [
+        "New & used PS5 games",
+        "Bundle deals",
+        "Pre-owned titles",
+        "eBay Money Back Guarantee"
+      ]
+    },
+    {
+      "id": "ps4-games",
+      "title": "PS4 Games",
+      "description": "The PS4 library is one of the greatest in gaming history — thousands of titles available new and used at excellent prices.",
+      "amazonHref": "https://amzn.to/4g9ZNXf",
+      "ebayHref": "https://ebay.us/ACfa3x",
+      "amazonBullets": [
+        "PS4 exclusives",
+        "PS4 hits collection",
+        "New & sealed copies",
+        "Multi-platform titles"
+      ],
+      "ebayBullets": [
+        "New & used PS4 games",
+        "Bulk game lots",
+        "Pre-owned titles",
+        "eBay Money Back Guarantee"
+      ]
+    }
+  ],
+  "futureNote": "Individual game listings with live prices will be added when the eBay API integration is complete."
+}

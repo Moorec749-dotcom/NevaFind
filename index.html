@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function () {
+        try {
+          var u = new URL(location.href);
+          if (u.searchParams.has('airoShareToken')) {
+            u.searchParams.delete('airoShareToken');
+            history.replaceState(null, '', u.toString());
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <meta name="referrer" content="same-origin" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="google-site-verification" content="a-DkHy67yKa7MN_F-WVJqxgclHSCWwJh60o-qCG8L4U" />
+    <!--app-head-->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8531917043664906" crossorigin="anonymous"></script>
+    <script src="/airo-video-slots.js"></script>
+    <script src="/airo-logo-orientation.js"></script>
+  </head>
+  <body class="fs-unmask-airo-app-builder">
+    <div id="app" class="fs-unmask-airo-app-builder"><!--app-html--></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.19.0/firebase-app.js";
+  import { getDatabase, ref, runTransaction } from "https://www.gstatic.com/firebasejs/12.19.0/firebase-database.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyDTS1C1l40jaAtGix5PsdLjsoXqjYCHT-k",
+    authDomain: "nevafind-32357.firebaseapp.com",
+    databaseURL: "https://nevafind-32357-default-rtdb.firebaseio.com",
+    projectId: "nevafind-32357",
+    storageBucket: "nevafind-32357.firebasestorage.app",
+    messagingSenderId: "979959301094",
+    appId: "1:979959301094:web:1e516377fbf179d1fd8c27"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const database = getDatabase(app);
+  const visitsRef = ref(database, "traffic/visits");
+
+  if (!sessionStorage.getItem("nevafind_visit_counted")) {
+    runTransaction(visitsRef, (current) => {
+      return (current || 0) + 1;
+    }).then(() => {
+      sessionStorage.setItem("nevafind_visit_counted", "yes");
+    });
+  }
+</script>
+
+    <script src="/analytics.js"></script>
+  </body>
+</html>

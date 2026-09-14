@@ -1,0 +1,40 @@
+{
+  "hero": {
+    "eyebrow": "Get in Touch",
+    "title": "Contact",
+    "titleHighlight": "NevaFind",
+    "subtitle": "Questions about gaming deals, broken links, or just want to say hi? Drop us a message and we'll get back to you."
+  },
+  "infoCards": [
+    {
+      "id": "card-general",
+      "title": "General Questions",
+      "body": "Ask us anything about our gaming deal picks, how we choose products, or how the site works.",
+      "color": "primary"
+    },
+    {
+      "id": "card-links",
+      "title": "Broken Links",
+      "body": "Spotted a dead affiliate link or incorrect product info? Let us know and we'll fix it fast.",
+      "color": "accent"
+    },
+    {
+      "id": "card-partnerships",
+      "title": "Partnerships",
+      "body": "Interested in working with NevaFind? Reach out and tell us about your brand or product.",
+      "color": "primary"
+    }
+  ],
+  "form": {
+    "title": "Contact NevaFind",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "Tell us what's on your mind…",
+    "submitLabel": "Send Message",
+    "sendingLabel": "Sending…",
+    "successTitle": "Message Sent!",
+    "successBody": "Thanks for reaching out. We'll get back to you as soon as possible.",
+    "successReset": "Send another message",
+    "responseTime": "We typically respond within 1–2 business days."
+  }
+}

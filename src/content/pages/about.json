@@ -1,0 +1,134 @@
+{
+  "hero": {
+    "eyebrow": "Our Story",
+    "headline": "We Test So You Don't Have To",
+    "subheadline": "NevaFind is an independent review platform built on rigorous hands-on testing, transparent editorial standards, and a genuine commitment to helping you find the right product."
+  },
+  "mission": {
+    "heading": "Our Mission",
+    "body": [
+      {
+        "id": "m1",
+        "text": "NevaFind was founded on a simple belief: consumers deserve honest, thorough, and unbiased product reviews. In a world flooded with sponsored content and affiliate-driven rankings, we set out to do things differently."
+      },
+      {
+        "id": "m2",
+        "text": "Every product we review is purchased independently or accepted for review with no strings attached. Our writers and testers are never paid to recommend a product, and our editorial team operates completely separately from our commercial team."
+      },
+      {
+        "id": "m3",
+        "text": "We believe that great reviews save people time, money, and frustration — and that's exactly what we're here to deliver."
+      }
+    ]
+  },
+  "process": {
+    "heading": "How We Test",
+    "steps": [
+      {
+        "id": "s1",
+        "number": "01",
+        "title": "Independent Purchase",
+        "description": "We buy products at retail price or accept review units with a strict no-influence policy. No free products in exchange for positive coverage."
+      },
+      {
+        "id": "s2",
+        "number": "02",
+        "title": "Real-World Testing",
+        "description": "Our testers use every product in real-life conditions over days or weeks — not just a quick unboxing. We document performance, durability, and usability."
+      },
+      {
+        "id": "s3",
+        "number": "03",
+        "title": "Comparative Analysis",
+        "description": "We benchmark each product against its closest competitors so you can see exactly how it stacks up before you buy."
+      },
+      {
+        "id": "s4",
+        "number": "04",
+        "title": "Ongoing Updates",
+        "description": "Products change. We revisit our reviews regularly to reflect firmware updates, price changes, and long-term reliability findings."
+      }
+    ]
+  },
+  "standards": {
+    "heading": "Editorial Standards",
+    "items": [
+      {
+        "id": "e1",
+        "title": "No Pay-to-Play",
+        "description": "Brands cannot pay for placement, higher scores, or favorable coverage. Our rankings are determined solely by test results."
+      },
+      {
+        "id": "e2",
+        "title": "Full Transparency",
+        "description": "We disclose affiliate relationships clearly on every page. Affiliate income never influences our scores or recommendations."
+      },
+      {
+        "id": "e3",
+        "title": "Corrections Policy",
+        "description": "When we get something wrong, we correct it promptly and transparently — with a visible note on the article."
+      },
+      {
+        "id": "e4",
+        "title": "Expert Authorship",
+        "description": "Every review is written by a subject-matter expert with hands-on experience in the relevant product category."
+      }
+    ]
+  },
+  "editorial": {
+    "heading": "The NevaFind Editorial Team",
+    "intro": "NevaFind is an independent product discovery publication. We don't have a roster of celebrity editors or a large institutional staff — and we think that's a strength, not a weakness.",
+    "principles": [
+      {
+        "id": "ep1",
+        "title": "We test before we publish",
+        "description": "Every product that earns a recommendation has been evaluated through hands-on use — not press releases, spec sheets, or manufacturer claims."
+      },
+      {
+        "id": "ep2",
+        "title": "We disclose everything",
+        "description": "Affiliate relationships are disclosed on every page. Our commercial relationships never determine what gets recommended or how it's scored."
+      },
+      {
+        "id": "ep3",
+        "title": "We update our work",
+        "description": "A review published today may not reflect a product's performance in a year. We revisit our picks regularly and update them when the facts change."
+      },
+      {
+        "id": "ep4",
+        "title": "We correct our mistakes",
+        "description": "When we get something wrong, we fix it promptly and note the correction visibly on the article. No quiet edits."
+      }
+    ],
+    "closingHeading": "Want to contribute?",
+    "closingBody": "As NevaFind grows, we'll be adding real contributor profiles here — people who test products and stand behind their recommendations with their names. If you're a subject-matter expert interested in contributing, we'd like to hear from you."
+  },
+  "stats": [
+    {
+      "id": "stat1",
+      "value": "100%",
+      "label": "Independent"
+    },
+    {
+      "id": "stat2",
+      "value": "9",
+      "label": "Buying Guides"
+    },
+    {
+      "id": "stat3",
+      "value": "0",
+      "label": "Paid placements"
+    },
+    {
+      "id": "stat4",
+      "value": "Always",
+      "label": "Affiliate disclosed"
+    }
+  ],
+  "cta": {
+    "heading": "Ready to Find Your Next Favorite Product?",
+    "body": "Browse thousands of independent reviews across every category — from tech to home, fitness to beauty.",
+    "buttonLabel": "Explore Reviews",
+    "buttonHref": "/reviews"
+  }
+}

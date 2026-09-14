@@ -1,0 +1,365 @@
+{
+  "hero": {
+    "badge": "Best Value PS5",
+    "headline": "PlayStation 5",
+    "headlineAccent": "Digital Edition",
+    "description": "The full next-gen PlayStation experience — lightning-fast SSD, DualSense haptic feedback, and access to the entire PS5 game library — without the disc drive. Ideal for gamers who buy digitally and want the best value PS5.",
+    "priceNote": "Price varies by retailer. Check current offers:",
+    "amazonHref": "https://amzn.to/4g9ZNXf",
+    "ebayHref": "https://ebay.us/ACfa3x"
+  },
+  "disclosure": "Affiliate disclosure: NevaFind uses affiliate links. When you buy through our links we may earn a small commission — at no extra cost to you. We do not invent prices, ratings, or availability. Always check the retailer for current pricing.",
+  "whoIsItFor": {
+    "eyebrow": "Who is it for?",
+    "headline": "Best for digital-first gamers",
+    "goodFor": {
+      "heading": "Great choice if you…",
+      "items": [
+        {
+          "id": "g1",
+          "text": "Buy most or all of your games digitally from the PlayStation Store"
+        },
+        {
+          "id": "g2",
+          "text": "Want the lowest upfront cost for a PS5"
+        },
+        {
+          "id": "g3",
+          "text": "Prefer a slimmer, lighter console design"
+        },
+        {
+          "id": "g4",
+          "text": "Already subscribe to PlayStation Plus for free monthly games"
+        },
+        {
+          "id": "g5",
+          "text": "Don't own a large library of physical PS4 discs"
+        }
+      ]
+    },
+    "notFor": {
+      "heading": "Consider the Disc Edition if you…",
+      "items": [
+        {
+          "id": "n1",
+          "text": "Have a large collection of physical PS4 or PS5 game discs"
+        },
+        {
+          "id": "n2",
+          "text": "Want to buy second-hand physical games to save money"
+        },
+        {
+          "id": "n3",
+          "text": "Prefer to resell or trade games after finishing them"
+        },
+        {
+          "id": "n4",
+          "text": "Watch Blu-ray or DVD movies through your console"
+        },
+        {
+          "id": "n5",
+          "text": "Want the flexibility to buy physical or digital"
+        }
+      ]
+    }
+  },
+  "featuresSection": {
+    "eyebrow": "What's inside",
+    "headline": "Key features",
+    "items": [
+      {
+        "id": "f1",
+        "iconKey": "Zap",
+        "label": "Ultra-High Speed SSD",
+        "detail": "825GB custom SSD with 5.5 GB/s read speed — dramatically faster load times than PS4."
+      },
+      {
+        "id": "f2",
+        "iconKey": "Gamepad2",
+        "label": "DualSense Wireless Controller",
+        "detail": "Haptic feedback and adaptive triggers that let you feel the tension of a bowstring or the rumble of a car engine."
+      },
+      {
+        "id": "f3",
+        "iconKey": "Monitor",
+        "label": "4K & 120fps Gaming",
+        "detail": "Supports up to 4K resolution at 120fps on compatible displays, plus ray tracing for stunning visuals."
+      },
+      {
+        "id": "f4",
+        "iconKey": "Volume2",
+        "label": "Tempest 3D Audio",
+        "detail": "Immersive 3D audio engine that places sound precisely in the environment around you."
+      },
+      {
+        "id": "f5",
+        "iconKey": "Wifi",
+        "label": "Wi-Fi 6 & Bluetooth 5.1",
+        "detail": "Fast wireless connectivity for online gaming, streaming, and accessories."
+      },
+      {
+        "id": "f6",
+        "iconKey": "HardDrive",
+        "label": "Expandable Storage",
+        "detail": "Add a compatible M.2 NVMe SSD to expand your storage beyond the built-in 825GB."
+      }
+    ]
+  },
+  "specsSection": {
+    "eyebrow": "Technical details",
+    "headline": "Full specifications",
+    "items": [
+      {
+        "id": "s1",
+        "label": "CPU",
+        "value": "AMD Zen 2, 8-core / 16-thread, 3.5 GHz"
+      },
+      {
+        "id": "s2",
+        "label": "GPU",
+        "value": "AMD RDNA 2, 10.28 TFLOPS"
+      },
+      {
+        "id": "s3",
+        "label": "RAM",
+        "value": "16 GB GDDR6"
+      },
+      {
+        "id": "s4",
+        "label": "Storage",
+        "value": "825 GB Custom NVMe SSD"
+      },
+      {
+        "id": "s5",
+        "label": "Optical Drive",
+        "value": "None (digital only)"
+      },
+      {
+        "id": "s6",
+        "label": "Max Resolution",
+        "value": "8K (4K / 120fps supported)"
+      },
+      {
+        "id": "s7",
+        "label": "Frame Rate",
+        "value": "Up to 120fps"
+      },
+      {
+        "id": "s8",
+        "label": "Ray Tracing",
+        "value": "Yes"
+      },
+      {
+        "id": "s9",
+        "label": "USB",
+        "value": "1× USB-A (rear), 1× USB-A + 1× USB-C (front)"
+      },
+      {
+        "id": "s10",
+        "label": "Bluetooth",
+        "value": "5.1"
+      },
+      {
+        "id": "s11",
+        "label": "Wi-Fi",
+        "value": "802.11ax (Wi-Fi 6)"
+      },
+      {
+        "id": "s12",
+        "label": "HDMI",
+        "value": "HDMI 2.1"
+      }
+    ]
+  },
+  "comparisonSection": {
+    "eyebrow": "Which PS5 is right for you?",
+    "headline": "PS5 Digital Edition vs PS5 Disc Edition",
+    "subtext": "Both consoles have identical hardware performance. The only difference is the disc drive — and the price.",
+    "rows": [
+      {
+        "id": "c1",
+        "feature": "Disc Drive",
+        "digital": false,
+        "disc": true
+      },
+      {
+        "id": "c2",
+        "feature": "Play physical game discs",
+        "digital": false,
+        "disc": true
+      },
+      {
+        "id": "c3",
+        "feature": "Play Blu-ray / DVD movies",
+        "digital": false,
+        "disc": true
+      },
+      {
+        "id": "c4",
+        "feature": "Buy & play digital games",
+        "digital": true,
+        "disc": true
+      },
+      {
+        "id": "c5",
+        "feature": "PS5 game library access",
+        "digital": true,
+        "disc": true
+      },
+      {
+        "id": "c6",
+        "feature": "PS Now / PS Plus streaming",
+        "digital": true,
+        "disc": true
+      },
+      {
+        "id": "c7",
+        "feature": "DualSense controller included",
+        "digital": true,
+        "disc": true
+      },
+      {
+        "id": "c8",
+        "feature": "Tempest 3D Audio",
+        "digital": true,
+        "disc": true
+      },
+      {
+        "id": "c9",
+        "feature": "Expandable M.2 SSD slot",
+        "digital": true,
+        "disc": true
+      },
+      {
+        "id": "c10",
+        "feature": "Typically lower retail price",
+        "digital": true,
+        "disc": false
+      },
+      {
+        "id": "c11",
+        "feature": "Slimmer / lighter design",
+        "digital": true,
+        "disc": false
+      }
+    ]
+  },
+  "dealsSection": {
+    "eyebrow": "Where to buy",
+    "headline": "PS5 Digital Edition deals",
+    "subtext": "We do not list specific prices here because they change frequently. Click through to see the current price at each retailer.",
+    "amazon": {
+      "name": "Amazon",
+      "tagline": "Fast shipping, easy returns",
+      "points": [
+        {
+          "id": "a1",
+          "text": "Prime eligible (fast / free shipping)"
+        },
+        {
+          "id": "a2",
+          "text": "Sold by Amazon or authorised sellers"
+        },
+        {
+          "id": "a3",
+          "text": "Easy returns policy"
+        }
+      ]
+    },
+    "ebay": {
+      "name": "eBay",
+      "tagline": "New, used & bundle listings",
+      "points": [
+        {
+          "id": "e1",
+          "text": "New and used listings available"
+        },
+        {
+          "id": "e2",
+          "text": "Bundle deals with games & accessories"
+        },
+        {
+          "id": "e3",
+          "text": "eBay Money Back Guarantee"
+        }
+      ]
+    }
+  },
+  "gamesSection": {
+    "eyebrow": "What to play",
+    "headline": "Popular PS5 games",
+    "subtext": "All of these are available digitally on the PlayStation Store.",
+    "items": [
+      {
+        "id": "gm1",
+        "name": "Marvel's Spider-Man 2",
+        "genre": "Action / Adventure",
+        "note": "PS5 exclusive"
+      },
+      {
+        "id": "gm2",
+        "name": "God of War Ragnarök",
+        "genre": "Action / RPG",
+        "note": "PS5 & PS4"
+      },
+      {
+        "id": "gm3",
+        "name": "Demon's Souls",
+        "genre": "Action / RPG",
+        "note": "PS5 exclusive"
+      },
+      {
+        "id": "gm4",
+        "name": "Returnal",
+        "genre": "Roguelike Shooter",
+        "note": "PS5 exclusive"
+      },
+      {
+        "id": "gm5",
+        "name": "Horizon Forbidden West",
+        "genre": "Open World / RPG",
+        "note": "PS5 & PS4"
+      },
+      {
+        "id": "gm6",
+        "name": "Ratchet & Clank: Rift Apart",
+        "genre": "Platformer",
+        "note": "PS5 exclusive"
+      }
+    ]
+  },
+  "accessoriesSection": {
+    "eyebrow": "Complete your setup",
+    "headline": "Controllers, headsets & accessories",
+    "items": [
+      {
+        "id": "ac1",
+        "name": "Controllers",
+        "description": "Extra DualSense controllers for multiplayer or a spare.",
+        "href": "/category/controllers"
+      },
+      {
+        "id": "ac2",
+        "name": "Gaming Headsets",
+        "description": "Compatible headsets for PS5 — from budget to premium 3D audio.",
+        "href": "/category/headsets"
+      },
+      {
+        "id": "ac3",
+        "name": "Storage & SSD",
+        "description": "Expand your PS5 storage with a compatible M.2 NVMe SSD.",
+        "href": "/category/storage"
+      },
+      {
+        "id": "ac4",
+        "name": "Accessories",
+        "description": "Charging docks, media remotes, covers, and more.",
+        "href": "/category/accessories"
+      }
+    ]
+  },
+  "bottomCta": {
+    "headline": "Ready to check the price?",
+    "subtext": "Prices change frequently. Click through to see the current price at your preferred retailer."
+  }
+}
