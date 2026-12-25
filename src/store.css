@@ -423,3 +423,62 @@ footer.nf {
     font-size: 12px;
   }
 }
+
+/* NevaFind's original game-world artwork, with readable text on every screen. */
+.nf .hero {
+  min-height: clamp(430px, 43vw, 510px);
+  justify-content: center;
+  background-color: #150d24;
+  background-image:
+    radial-gradient(ellipse at center, #130a20dd 0%, #130a20a8 30%, #130a2020 65%, transparent 85%),
+    url('/gaming-world.webp');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border: 1px solid #a7825455;
+  padding: 56px 6%;
+}
+.nf .hero::before {
+  content: none;
+}
+.nf .hero > div {
+  text-align: center;
+  max-width: 570px;
+  margin: 0 auto;
+  text-shadow: 0 2px 8px #08040d;
+}
+.nf .hero p {
+  margin-left: auto;
+  margin-right: auto;
+}
+.nf .hero small {
+  color: #ffe2a0;
+}
+.nf .hero .action {
+  background: #f6d17e;
+  color: #211529;
+  text-shadow: none;
+  margin-right: 0;
+}
+.nf .hero .action:hover {
+  background: #ffe3a7;
+  color: #211529;
+}
+/* The decorative controller is replaced visually by the original character art. */
+.nf .hero .pad {
+  display: none;
+}
+@media (max-width: 740px) {
+  .nf .hero {
+    min-height: 0;
+    padding: clamp(148px, 45vw, 295px) 20px 30px;
+    background-image:
+      linear-gradient(to bottom, transparent 0%, #150d2455 25%, #150d24 49%),
+      url('/gaming-world.webp');
+    background-size: 100% 100%, 100% auto;
+    background-position: center top;
+  }
+  .nf .hero h1 {
+    font-size: clamp(35px, 10vw, 48px);
+  }
+}
