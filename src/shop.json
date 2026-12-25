@@ -1,0 +1,130 @@
+{
+  "items": [
+    {
+      "slug": "ps5-consoles",
+      "name": "PS5 & PS5 Pro",
+      "platform": "playstation",
+      "amazonHref": "https://amzn.to/4g9ZNXf",
+      "ebayHref": "https://ebay.us/ACfa3x"
+    },
+    {
+      "slug": "ps4",
+      "name": "PS4 & PS4 Pro",
+      "platform": "playstation",
+      "amazonHref": "https://amzn.to/4g9ZNXf",
+      "ebayHref": "https://ebay.us/ACfa3x"
+    },
+    {
+      "slug": "xbox-series",
+      "name": "Xbox Series X & Series S",
+      "platform": "xbox",
+      "amazonHref": "https://amzn.to/4g9ZNXf",
+      "ebayHref": "https://ebay.us/ACfa3x"
+    },
+    {
+      "slug": "ps-games",
+      "name": "PlayStation Games",
+      "platform": "playstation",
+      "amazonHref": "https://amzn.to/4g9ZNXf",
+      "ebayHref": "https://ebay.us/ACfa3x"
+    },
+    {
+      "slug": "xbox-games",
+      "name": "Xbox Games",
+      "platform": "xbox",
+      "amazonHref": "https://amzn.to/4g9ZNXf",
+      "ebayHref": "https://ebay.us/ACfa3x"
+    },
+    {
+      "slug": "ps-controllers",
+      "name": "PlayStation Controllers",
+      "platform": "playstation",
+      "amazonHref": "https://amzn.to/4g9ZNXf",
+      "ebayHref": "https://ebay.us/ACfa3x"
+    },
+    {
+      "slug": "xbox-controllers",
+      "name": "Xbox Controllers",
+      "platform": "xbox",
+      "amazonHref": "https://amzn.to/4g9ZNXf",
+      "ebayHref": "https://ebay.us/ACfa3x"
+    },
+    {
+      "slug": "headsets",
+      "name": "Gaming Headsets",
+      "platform": "both",
+      "amazonHref": "https://amzn.to/4g9ZNXf",
+      "ebayHref": "https://ebay.us/ACfa3x"
+    },
+    {
+      "slug": "storage",
+      "name": "Storage & SSD",
+      "platform": "both",
+      "amazonHref": "https://amzn.to/4g9ZNXf",
+      "ebayHref": "https://ebay.us/ACfa3x"
+    },
+    {
+      "slug": "accessories",
+      "name": "Gaming Accessories",
+      "platform": "both",
+      "amazonHref": "https://amzn.to/4g9ZNXf",
+      "ebayHref": "https://ebay.us/ACfa3x"
+    }
+  ],
+  "guides": [
+    {
+      "slug": "best-ps5-games-2026",
+      "categorySlug": "ps-games"
+    },
+    {
+      "slug": "best-xbox-games-2026",
+      "categorySlug": "xbox-games"
+    },
+    {
+      "slug": "best-gaming-headsets-2026",
+      "categorySlug": "headsets"
+    },
+    {
+      "slug": "ps5-vs-xbox-series-x",
+      "categorySlug": "ps5-consoles"
+    },
+    {
+      "slug": "best-ps5-controllers-2026",
+      "categorySlug": "ps-controllers"
+    },
+    {
+      "slug": "best-ps5-ssd-upgrades-2026",
+      "categorySlug": "storage"
+    }
+  ],
+  "reviews": [
+    {
+      "slug": "sony-wh1000xm5",
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "buyUrl": "https://ebay.us/OGwygQ"
+    },
+    {
+      "slug": "breville-barista-express",
+      "name": "Breville Barista Express Espresso Machine",
+      "buyUrl": "https://www.breville.com"
+    },
+    {
+      "slug": "skinceuticals-ce-ferulic",
+      "name": "SkinCeuticals C E Ferulic Serum",
+      "buyUrl": "https://www.skinceuticals.com"
+    },
+    {
+      "slug": "casper-wave-hybrid",
+      "name": "Casper Wave Hybrid Mattress",
+      "buyUrl": "https://sovrn.co/pgjqp9m"
+    }
+  ],
+  "fashion": [
+    "https://hanifa.co",
+    "https://carlyjeanlosangeles.com",
+    "https://pyermoss.com",
+    "https://cushnie.com",
+    "https://fenoel.com",
+    "https://tiaadeola.com"
+  ]
+}

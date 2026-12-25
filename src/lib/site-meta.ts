@@ -5,5 +5,5 @@ export interface SiteMeta {
 
 export const siteMeta: SiteMeta = {
 	name: "NevaFind",
-	summary: "NevaFind is an independent product review and discovery publication covering home, beauty, electronics, kitchen, fashion, pets, gifts, and travel.",
+	summary: "NevaFind helps shoppers compare modern and classic consoles, gaming PCs, games and accessories.",
 };
