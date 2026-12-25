@@ -25,15 +25,9 @@ export default function RootLayout({
       <GoogleAnalytics />
       <Helmet>
         <title>NevaFind — Find Better. Buy Smarter.</title>
-        <meta name="description" content="Honest reviews, expert comparisons, and curated picks across Home, Beauty, Electronics, Kitchen, Fashion, Pets, Gifts, and Travel." />
+        <meta name="description" content="Explore modern consoles, classic systems and PC gear, games and buying guides." />
         <meta property="og:site_name" content="NevaFind" />
-        <meta property="og:image" content="https://nevafind.com/airo-assets/images/pages/og-image" />
-        <meta property="og:image:type" content="image/png" />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:site" content="@NevaFind" />
-        <meta name="twitter:image" content="https://nevafind.com/airo-assets/images/pages/og-image" />
       </Helmet>
       <ScrollRestoration getKey={location => location.pathname} />
       <Header />
