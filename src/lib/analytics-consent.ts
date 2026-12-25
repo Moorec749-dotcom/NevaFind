@@ -1,6 +1,8 @@
-const CONSENT_KEY = 'c2_analytics_consent';
+/* global Event, CustomEvent */
+export const consentKey = "c2_analytics_consent";
 
 interface ConsentData {
+  purpose?: string;
   analytics: boolean;
   timestamp: number;
 }
@@ -18,27 +20,45 @@ function parseConsent(raw: string | null): ConsentData | null {
  * Returns true if the visitor has accepted analytics cookies.
  * Reads the stored consent set by CookieBanner.
  */
-export function getAnalyticsConsent(): boolean {
-  if (typeof localStorage === 'undefined') return false;
-  const consent = parseConsent(localStorage.getItem(CONSENT_KEY));
-  return consent?.analytics === true;
+export const purpose = "nevafind-ga4-v1";
+export const lifetime = 180 * 86400000;
+declare global {
+  interface Window {
+    nevaDeclined?: boolean;
+  }
+}
+export function choice(): boolean | null {
+  if (typeof window !== "undefined" && window.nevaDeclined) return false;
+  try {
+    const value = parseConsent(localStorage.getItem(consentKey));
+    if (
+      !value ||
+      !Number.isFinite(value.timestamp) ||
+      value.timestamp > Date.now()
+    )
+      return null;
+    const age = Date.now() - value.timestamp;
+    if (value.analytics === false && age < 365 * 86400000) return false;
+    return value.purpose === purpose &&
+      value.analytics === true &&
+      age < lifetime
+      ? true
+      : null;
+  } catch {
+    return null;
+  }
+}
+export function getAnalyticsConsent() {
+  return choice() === true;
 }
 
-/**
- * Registers a callback that fires whenever the visitor accepts or declines
- * the cookie banner. Returns a cleanup function to remove the listener.
- *
- * @example
- * const cleanup = onConsentChange((consented) => {
- *   if (consented) initMyTracker();
- * });
- * // Later: cleanup();
- */
-export function onConsentChange(callback: (consented: boolean) => void): () => void {
+export function onConsentChange(
+  callback: (consented: boolean) => void,
+): () => void {
   function handler(event: Event): void {
     const e = event as CustomEvent<{ consented: boolean }>;
     callback(e.detail.consented);
   }
-  window.addEventListener('cookie-consent-changed', handler);
-  return () => window.removeEventListener('cookie-consent-changed', handler);
+  window.addEventListener("cookie-consent-changed", handler);
+  return () => window.removeEventListener("cookie-consent-changed", handler);
 }
