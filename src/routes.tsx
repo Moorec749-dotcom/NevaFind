@@ -104,7 +104,7 @@ export const routes: RouteObject[] = [
   { path: "/systems/:slug", element: <Store /> },
   { path: "/games", element: <Store /> },
   { path: "/deals", element: <Store /> },
-  { path: "/rewards", element: <Store /> },
+  { path: "/merch", element: <Store /> },
   { path: "/privacy", element: <Store /> },
   { path: "/terms", element: <Store /> },
   { path: "/category/home-living", element: <Store /> },

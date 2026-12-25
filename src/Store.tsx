@@ -94,6 +94,10 @@ const pages: Record<string, string[]> = {
     "Games for your console",
     "U.S. game library · Check the exact platform and edition before ordering.",
   ],
+  "/merch": [
+    "NevaFind Gaming merch",
+    "Rep the game beyond the screen. Explore our signature T-shirt, front-and-back hoodie and cap in the official NevaFind shop.",
+  ],
   "/about": [
     "About NevaFind",
     "We organize console shopping by compatibility and use. Our guides are buying checklists. We don’t claim hands-on testing or track live prices.",
@@ -105,10 +109,6 @@ const pages: Record<string, string[]> = {
   "/privacy": [
     "Privacy",
     "Search filters run in your browser. The contact form sends your name, email and message to the site for replies. The site includes Google advertising. Optional analytics and a Firebase visit counter run after you accept. These services may process device or visit data. Partner sites may use cookies to attribute purchases. Use your browser settings to manage cookies or contact us about your data.",
-  ],
-  "/rewards": [
-    "Rewards",
-    "Freecash is an external rewards service. Check age, location, payout and offer requirements before signing up. Earnings are not guaranteed.",
   ],
   "/deals": [
     "How to compare offers",
@@ -123,6 +123,36 @@ const pages: Record<string, string[]> = {
     "This directory is under review. Check sizing, shipping and returns with each store.",
   ],
 };
+const merchShop = "https://nevafind-gaming-shop.fourthwall.com";
+const merchProducts = [
+  { slug: "nevafind-gaming-signature-t-shirt", title: "Signature T-shirt", image: "/merch-images/shirt.webp", description: "Everyday gaming style." },
+  { slug: "nevafind-gaming-signature-front-back-hoodie", title: "Signature hoodie", image: "/merch-images/hoodie.webp", description: "NevaFind design on the front and back." },
+  { slug: "nevafind-gaming-signature-cap", title: "Signature cap", image: "/merch-images/cap.webp", description: "Finish your gaming look." },
+];
+function Merch() {
+  return (
+    <section aria-label="Official NevaFind merchandise">
+      <div className="merch-grid">
+        {merchProducts.map(({ slug, title, image, description }) => (
+          <article className="merch-item" key={slug}>
+            <img src={image} alt={title + " product photo"} width={1536} height={2048} />
+            <div>
+              <h2>{title}</h2>
+              <p>{description}</p>
+              <a className="action" href={merchShop + "/products/" + slug} target="_blank" rel="noopener noreferrer">
+                Shop {title.toLowerCase()} <ArrowUpRight size={17} />
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+      <p>See the shop for current prices, colors, sizes and shipping options. Merchandise checkout and fulfillment are handled by Fourthwall.</p>
+      <a className="action" href={merchShop + "/collections/all"} target="_blank" rel="noopener noreferrer">
+        Browse the full merch shop <ArrowUpRight size={17} />
+      </a>
+    </section>
+  );
+}
 function Contact() {
   const [status, set] = useState("");
   async function send(e: FormEvent<HTMLFormElement>) {
@@ -258,46 +288,98 @@ function Screen() {
       "/gaming/playstation",
     ].includes(p);
   const list = ["/guides", "/review", "/reviews"].includes(p);
-  const [title, body] = game
-    ? [game[1] + " · " + game[2], game[4]]
-    : system
-      ? [system[1], system[6]]
-      : catalog
-        ? [
-            home
-              ? "Find your gear."
-              : p === "/gaming/playstation"
-                ? "PlayStation systems and gear"
-                : p === "/gaming/xbox"
-                  ? "Xbox systems and gear"
-                  : p === "/search"
-                    ? "Search NevaFind"
-                    : "Shop gaming gear",
-            home
-              ? "Compare gaming consoles, handhelds and PC gear with buying guides for new and classic systems."
-              : p === "/gaming/playstation"
-                ? "Explore PlayStation generations, PS5 and PS4 games, controllers and compatibility tips."
-                : p === "/gaming/xbox"
-                  ? "Explore Xbox consoles from the original Xbox to Series X and S, plus games and accessories."
-                  : "Explore modern consoles, handhelds, gaming PCs and retro classics.",
-          ]
-        : list
-          ? ["Buying guides", "Start with what you play and how you play it."]
-          : lessons[guide] ||
-            pages[p] ||
-            (item
-              ? [
-                  digital ? "PS5 Digital Edition" : item.name,
-                  digital
-                    ? "Download games from PlayStation Store. This edition ships without a disc drive. Original digital models cannot use the detachable drive. Check the model number on newer systems before buying one."
-                    : tips[idx][1],
-                ]
-              : old
+  // Keep aliases on the same artwork as their destination. Only trusted
+  // catalog keys may become asset paths, never the raw URL or search text.
+  const collections: Record<string, [string, string, string]> = {
+    nintendo: [
+      "nintendo",
+      "Nintendo systems",
+      "Compare Switch models, classic consoles and handhelds. Check cartridge formats and which accessories fit.",
+    ],
+    pc: [
+      "pc",
+      "Gaming PCs",
+      "Compare desktops, laptops and handheld PCs by how you play, where you play and what you can upgrade.",
+    ],
+    handhelds: [
+      "handhelds",
+      "Handhelds",
+      "Explore portable and hybrid systems. Compare game libraries, charging options and battery condition.",
+    ],
+    retro: [
+      "retro",
+      "Retro classics",
+      "Explore earlier generations. Check video outputs, region compatibility and original accessories before buying.",
+    ],
+    playstation: [
+      "playstation",
+      "PlayStation systems and gear",
+      "Explore PlayStation generations, PS5 and PS4 games, controllers and compatibility tips.",
+    ],
+    xbox: [
+      "xbox",
+      "Xbox systems and gear",
+      "Explore Xbox consoles from the original Xbox to Series X and S, plus games and accessories.",
+    ],
+  };
+  const selection = portable
+    ? "handhelds"
+    : era === "Retro"
+      ? "retro"
+      : platform;
+  const collection =
+    catalog && !home && p !== "/search" && Object.hasOwn(collections, selection)
+      ? collections[selection]
+      : undefined;
+  const sectionArt = home
+    ? undefined
+    : digital
+      ? "digital"
+      : item?.slug ||
+        collection?.[0] ||
+        (catalog
+          ? p === "/search"
+            ? "search"
+            : "shop"
+          : list
+            ? "guides"
+            : ["/games", "/deals", "/about", "/contact"].includes(p)
+              ? slug
+              : undefined);
+  const [title, body] = collection
+    ? [collection[1], collection[2]]
+    : game
+      ? [game[1] + " · " + game[2], game[4]]
+      : system
+        ? [system[1], system[6]]
+        : catalog
+          ? [
+              home
+                ? "Find your gear."
+                : p === "/search"
+                  ? "Search NevaFind"
+                  : "Shop gaming gear",
+              home
+                ? "Compare gaming consoles, handhelds and PC gear with buying guides for new and classic systems."
+                : "Explore modern consoles, handhelds, gaming PCs and retro classics.",
+            ]
+          : list
+            ? ["Buying guides", "Start with what you play and how you play it."]
+            : lessons[guide] ||
+              pages[p] ||
+              (item
                 ? [
-                    old.name,
-                    "Archived listing. Check the current model, condition and return terms with the seller.",
+                    digital ? "PS5 Digital Edition" : item.name,
+                    digital
+                      ? "Download games from PlayStation Store. This edition ships without a disc drive. Original digital models cannot use the detachable drive. Check the model number on newer systems before buying one."
+                      : tips[idx][1],
                   ]
-                : ["Page unavailable", "Explore the catalog below."]);
+                : old
+                  ? [
+                      old.name,
+                      "Archived listing. Check the current model, condition and return terms with the seller.",
+                    ]
+                  : ["Page unavailable", "Explore the catalog below."]);
   const matches = systems.filter(
     (row) =>
       (platform === "all" || row[2].toLowerCase() === platform) &&
@@ -377,12 +459,24 @@ function Screen() {
         />
         <link rel="canonical" href={canonical} />
       </Helmet>
-      <section className={home ? "hero" : "intro"}>
+      <section
+        className={home ? "hero" : sectionArt ? "section-banner" : "intro"}
+      >
+        {sectionArt && (
+          <img
+            key={sectionArt}
+            src={"/sections/" + sectionArt + ".webp"}
+            alt=""
+            width={756}
+            height={500}
+            fetchPriority="high"
+          />
+        )}
         <div>
           <small>
             {catalog
               ? "U.S.  /  GAMING GUIDE"
-              : "NEVAFIND  /  " + (item ? "SHOP" : "FIELD NOTES")}
+              : "NEVAFIND  /  " + (p === "/merch" ? "OFFICIAL MERCH" : item ? "SHOP" : "FIELD NOTES")}
           </small>
           <h1>{title}</h1>
           <p>{body}</p>
@@ -394,6 +488,13 @@ function Screen() {
         </div>
         {home && <Pad />}
       </section>
+      {home && (
+        <Link className="merch-teaser" to="/merch">
+          <div><small>OFFICIAL NEVAFIND MERCH</small><strong>Wear your game.</strong><span>Shop signature tees, hoodies and caps →</span></div>
+          <img src="/merch-images/hoodie.webp" alt="" width={1536} height={2048} />
+        </Link>
+      )}
+      {p === "/merch" && <Merch />}
       {p === "/privacy" && (
         <section className="strip">
           <h2>Optional Google Analytics</h2>
@@ -669,7 +770,7 @@ function Screen() {
         </section>
       )}
       {p === "/contact" && <Contact />}
-      {(p === "/rewards" || p === "/fashion") && (
+      {p === "/fashion" && (
         <p>Partner links are paused while we verify destinations.</p>
       )}
       {!catalog && (
