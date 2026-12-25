@@ -1,3 +1,4 @@
+/* global CustomEvent */
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 const CONSENT_KEY = 'c2_analytics_consent';
@@ -23,7 +24,7 @@ describe('analytics-consent', () => {
     });
 
     it('returns true when analytics consent is stored', async () => {
-      localStorage.setItem(CONSENT_KEY, JSON.stringify({ analytics: true, timestamp: Date.now() }));
+      localStorage.setItem(CONSENT_KEY, JSON.stringify({ purpose: 'nevafind-ga4-v1', analytics: true, timestamp: Date.now() }));
       const { getAnalyticsConsent } = await loadModule();
       expect(getAnalyticsConsent()).toBe(true);
     });
@@ -76,7 +77,7 @@ describe('analytics-consent', () => {
 
   describe('consent-gated widget integration', () => {
     it('widget loads when consent is already granted', async () => {
-      localStorage.setItem(CONSENT_KEY, JSON.stringify({ analytics: true, timestamp: Date.now() }));
+      localStorage.setItem(CONSENT_KEY, JSON.stringify({ purpose: 'nevafind-ga4-v1', analytics: true, timestamp: Date.now() }));
       const { getAnalyticsConsent } = await loadModule();
 
       const loadWidget = vi.fn();

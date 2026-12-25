@@ -26,6 +26,7 @@
     <div id="app" class="fs-unmask-airo-app-builder"><!--app-html--></div>
     <script type="module" src="/src/main.tsx"></script>
     <script>
+  window.addEventListener("nf-count-visit",function () {
   (async function countVisit() {
   const { initializeApp } = await import("https://www.gstatic.com/firebasejs/12.19.0/firebase-app.js");
   const { getDatabase, ref, runTransaction } = await import("https://www.gstatic.com/firebasejs/12.19.0/firebase-database.js");
@@ -40,6 +41,7 @@
     appId: "1:979959301094:web:1e516377fbf179d1fd8c27"
   };
 
+  if (!window._allowCT) return;
   const app = initializeApp(firebaseConfig);
   const database = getDatabase(app);
   const visitsRef = ref(database, "traffic/visits");
@@ -52,6 +54,7 @@
     });
   }
   })().catch(() => console.warn("Visit counter unavailable"));
+  }, {once:true});
 </script>
 
     <script src="/analytics.js"></script>

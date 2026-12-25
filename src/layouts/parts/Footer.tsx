@@ -34,6 +34,13 @@ export default function Footer() {
           TikTok
         </a>
       </nav>
+      <button
+        type="button"
+        style={{ textDecoration: "underline", minHeight: 44 }}
+        onClick={() => window.dispatchEvent(new window.CustomEvent("nf-preferences"))}
+      >
+        Cookie preferences
+      </button>
       <p>
         © NevaFind · As an Amazon Associate I earn from qualifying purchases. We
         may also earn commissions from eBay and other partners.
