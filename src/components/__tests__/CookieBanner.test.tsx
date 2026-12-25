@@ -1,3 +1,4 @@
+/* global MessageEvent, MessageEventSource */
 /**
  * @vitest-environment jsdom
  */
@@ -11,12 +12,14 @@ const CONSENT_KEY = 'c2_analytics_consent'
 
 describe('CookieBanner', () => {
   beforeEach(() => {
+    delete window.nevaDeclined
     localStorage.clear()
     sessionStorage.clear()
     vi.clearAllMocks()
   })
 
   afterEach(() => {
+    delete window.nevaDeclined
     localStorage.clear()
     sessionStorage.clear()
   })
@@ -28,28 +31,17 @@ describe('CookieBanner', () => {
       expect(screen.getByText(/Cookie Consent/)).toBeInTheDocument()
     })
 
-    it('saves consent and fires event on accept', async () => {
+    it('does not grant analytics on synthetic activation', async () => {
       const user = userEvent.setup()
-      const eventListener = vi.fn()
-      window.addEventListener('cookie-consent-changed', eventListener)
-
       render(<CookieBanner />)
-      const acceptButton = screen.getByRole('button', { name: /Accept/ })
+      await user.click(screen.getByRole('button', { name: /Accept/ }))
+      expect(localStorage.getItem(CONSENT_KEY)).toBeNull()
+    })
 
-      await act(async () => {
-        await user.click(acceptButton)
-      })
-
-      const storedConsent = JSON.parse(localStorage.getItem(CONSENT_KEY) || '{}')
-      expect(storedConsent.analytics).toBe(true)
-      expect(storedConsent.timestamp).toBeDefined()
-      expect(eventListener).toHaveBeenCalledWith(
-        expect.objectContaining({
-          detail: { consented: true },
-        })
-      )
-
-      window.removeEventListener('cookie-consent-changed', eventListener)
+    it('asks again for an earlier generic grant', () => {
+      localStorage.setItem(CONSENT_KEY, JSON.stringify({analytics:true,timestamp:Date.now()}))
+      render(<CookieBanner />)
+      expect(screen.getByRole('alertdialog')).toBeInTheDocument()
     })
 
     it('saves non-consent and fires event on decline', async () => {
@@ -77,7 +69,7 @@ describe('CookieBanner', () => {
     })
 
     it('does not show banner when valid consent already stored', () => {
-      localStorage.setItem(CONSENT_KEY, JSON.stringify({ analytics: true, timestamp: Date.now() }))
+      localStorage.setItem(CONSENT_KEY, JSON.stringify({ purpose: 'nevafind-ga4-v1', analytics: true, timestamp: Date.now() }))
       render(<CookieBanner />)
       expect(screen.queryByRole('alertdialog')).not.toBeInTheDocument()
     })
