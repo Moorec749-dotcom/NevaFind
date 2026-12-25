@@ -1,3 +1,4 @@
+/* global setTimeout, clearTimeout, NodeJS */
 import express, { type Express, type NextFunction, type Request, type Response } from "express";
 import { fileURLToPath } from "node:url";
 import { dirname, extname, join } from "node:path";
@@ -8,7 +9,9 @@ import analytics_config_get_0 from "./api/analytics/config/GET";
 import contact_formName_post_1 from "./api/contact/[formName]/POST";
 import health_get_2 from "./api/health/GET";
 // </api-imports>
-import { seoRoutes } from "../lib/seo-routes";
+import { publicPages, origin, knownPages } from "../lib/public-pages";
+import type { SeoRoute } from "../lib/seo-routes";
+const seoRoutes: SeoRoute[] = publicPages.map(path=>({path}));
 import {
 	loadAdSenseRuntimeConfig,
 	resolveAdSenseTextFile,
@@ -104,9 +107,7 @@ app.use("/api", (err: unknown, req: Request, res: Response, _next: NextFunction)
 	res.status(500).json({ error: "Internal server error" });
 });
 
-function baseUrl(req: Request): string {
-	return `${req.protocol}://${req.hostname}`;
-}
+function baseUrl(): string { return origin; }
 
 function escapeXml(s: string): string {
 	return s.replace(/[&<>"']/g, (c) =>
@@ -122,7 +123,7 @@ app.get("/robots.txt", (req, res) => {
 			.send("User-agent: *\nDisallow: /\n");
 		return;
 	}
-	const base = baseUrl(req);
+	const base = baseUrl();
 	const body = [
 		"User-agent: *",
 		"Allow: /",
@@ -139,7 +140,7 @@ app.get("/sitemap.xml", (req, res) => {
 		res.type("application/xml").set("Cache-Control", "public, max-age=60, must-revalidate").set("Vary", "Host").send(empty);
 		return;
 	}
-	const base = baseUrl(req);
+	const base = baseUrl();
 	const urls = seoRoutes
 		.filter((r) => typeof r.path === "string" && r.path.startsWith("/"))
 		.map((r) => {
@@ -291,14 +292,9 @@ if (import.meta.env.PROD) {
 					.send(fallbackShell);
 				return;
 			}
-			// Per-host SEO injection. System URLs get a noindex meta so
-			// crawlers drop them from the index over time; customer-attached
-			// hosts get a self-canonical link so search engines treat them
-			// as authoritative for the rendered content.
-			const seoHead = isSystemHost(req)
-				? `<meta name="robots" content="noindex,nofollow">`
-				: `<link rel="canonical" href="${escapeXml(`${req.protocol}://${req.hostname}${req.path}`)}">`;
-			// Function replacements disable String.replace's $-special sequences
+			const verification = req.path === "/" ? "<meta name='impact-site-verification' value='498a1a9a-39ad-47db-971e-a59bd00825bf'>" + '<meta name="google-site-verification" content="wUNe3n1aVRSt_wckyWK_K6SPdYTL8Jho89Mb9i1EtOc" /><meta name="google-adsense-account" content="ca-pub-8531917043664906">' : "";
+            const seoHead = verification + (isSystemHost(req) ? '<meta name="robots" content="noindex,nofollow">' : "");
+            // Function replacements disable String.replace's $-special sequences
 			// ($&, $', $`, $$) so user-authored titles / JSON-LD like
 			// "Save $& today" insert literally instead of being interpolated.
 			const out = renderSsrDocument(
@@ -307,7 +303,7 @@ if (import.meta.env.PROD) {
 				adSenseRuntimeConfig,
 			);
 			res
-				.status(result.status)
+				.status(knownPages.has(req.path) ? result.status : 404)
 				.set("Content-Type", "text/html; charset=utf-8")
 				.set("Cache-Control", "no-cache")
 				.send(out);
@@ -336,7 +332,6 @@ if (import.meta.env.PROD) {
 		try {
 			const dbClient = "./db/client" + ".js";
 			// Source-literal optional module path; no request, environment, or user input reaches import().
-			// eslint-disable-next-line no-unsanitized/method
 			mod = await import(/* @vite-ignore */ dbClient);
 		} catch (error: unknown) {
 			const code = (error as { code?: string } | null)?.code;
