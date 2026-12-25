@@ -104,7 +104,7 @@ const pages: Record<string, string[]> = {
   ],
   "/privacy": [
     "Privacy",
-    "Search filters run in your browser. The contact form sends your name, email and message to the site for replies. The live site includes Google advertising, analytics and a Firebase visit counter. These services may process device or visit data. Partner sites may use cookies to attribute purchases. Use your browser settings to manage cookies or contact us about your data.",
+    "Search filters run in your browser. The contact form sends your name, email and message to the site for replies. The site includes Google advertising. Optional analytics and a Firebase visit counter run after you accept. These services may process device or visit data. Partner sites may use cookies to attribute purchases. Use your browser settings to manage cookies or contact us about your data.",
   ],
   "/rewards": [
     "Rewards",
@@ -394,6 +394,33 @@ function Screen() {
         </div>
         {home && <Pad />}
       </section>
+      {p === "/privacy" && (
+        <section className="strip">
+          <h2>Optional Google Analytics</h2>
+          <p>
+            If you accept, Google Analytics uses cookies and device information
+            to measure page views, selected campaign labels and clicks to
+            retailers. A click does not confirm a sale. On entry we may share
+            the origin of a recognized search or social site, such as
+            https://www.google.com. We omit referring paths, search terms, form
+            entries and full retailer links from our analytics events. Google
+            signals and ad personalization are disabled for this measurement.
+          </p>
+          <p>
+            Accepting also allows site interaction measurement and the Firebase
+            visit counter. Advertising and retailers have separate practices.
+            Use Cookie preferences in the footer and choose Decline to stop
+            future measurement and clear this site’s Google Analytics cookies.
+            Your acceptance lasts up to 180 days.
+          </p>
+          <a
+            href="https://policies.google.com/technologies/partner-sites"
+            rel="noopener noreferrer"
+          >
+            How Google uses information from partner sites ↗
+          </a>
+        </section>
+      )}
       {catalog && (
         <>
           {home && (
