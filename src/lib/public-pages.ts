@@ -26,7 +26,7 @@ export const publicPages = [
   "/guides",
   "/games",
   "/deals",
-  "/rewards",
+  "/merch",
   "/privacy",
   "/terms",
   ...shop.items.map((i) => "/category/" + i.slug),
