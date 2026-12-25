@@ -3,7 +3,7 @@ export default function Footer() {
   return (
     <footer className="nf">
       <nav aria-label="Site information">
-        {["About", "Contact", "Rewards", "Privacy", "Terms", "Fashion"].map(
+        {["About", "Contact", "Privacy", "Terms", "Fashion"].map(
           (x) => (
             <Link key={x} to={"/" + x.toLowerCase()}>
               {x}

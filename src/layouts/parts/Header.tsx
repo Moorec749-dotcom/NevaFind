@@ -13,6 +13,7 @@ export default function Header() {
         <Link to="/games">Games</Link>
         <Link to="/guides">Guides</Link>
         <Link to="/deals">Deals</Link>
+        <Link className="merch-nav" to="/merch">Merch</Link>
       </nav>
     </header>
   );
