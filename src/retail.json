@@ -1,0 +1,126 @@
+{
+  "amazon": "https://www.amazon.com/dp/B0FRGMYJMG?tag=charlesmoor0a-20",
+  "ebay": "https://www.ebay.com/itm/940167209914?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339180264&customid=&toolid=10001&mkevt=1",
+  "items": {
+    "/systems/switch-2": {
+      "sku": "switch-2",
+      "model": "Switch 2 BEE-001 256 GB",
+      "condition": "New",
+      "url": "https://www.ebay.com/itm/168938004187?mkcid=1&mkrid=711-53200-19255-0&toolid=20023&campid=5339180264&customid=tel5339180264&siteid=0&mkevt=1"
+    },
+    "/systems/switch-oled": {
+      "sku": "switch-oled",
+      "model": "Switch OLED HEG-001 white 64 GB bundle",
+      "condition": "New",
+      "url": "https://www.ebay.com/itm/406105090950?mkcid=1&mkrid=711-53200-19255-0&toolid=20023&campid=5339180264&customid=tel5339180264&siteid=0&mkevt=1"
+    },
+    "/systems/switch-lite": {
+      "sku": "switch-lite",
+      "model": "Switch Lite HDH-001 turquoise",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/227667895189?mkcid=1&mkrid=711-53200-19255-0&toolid=20023&campid=5339180264&customid=tel5339180264&siteid=0&mkevt=1"
+    },
+    "/systems/steam-deck": {
+      "sku": "steam-deck",
+      "model": "Steam Deck OLED 512 GB with case and charger",
+      "condition": "Excellent - Refurbished",
+      "url": "https://www.ebay.com/itm/276441013812?mkcid=1&mkrid=711-53200-19255-0&toolid=20023&campid=5339180264&customid=tel5339180264&siteid=0&mkevt=1"
+    },
+    "/game/forza-horizon-5": {
+      "sku": "forza-horizon-5",
+      "model": "Forza Horizon 5 standard edition Xbox One / Series X",
+      "condition": "Very Good",
+      "url": "https://www.ebay.com/itm/358733305748?mkcid=1&mkrid=711-53200-19255-0&toolid=20023&campid=5339180264&customid=tel5339180264&siteid=0&mkevt=1"
+    },
+    "/game/starfield": {
+      "sku": "starfield",
+      "model": "Starfield standard edition Xbox Series X",
+      "condition": "Brand New",
+      "url": "https://www.ebay.com/itm/287316134419?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BGeg%2Bz251QaSuifG05L7UMGg1--2boZgdWItMCsUr%2FjP7s5cxqQvlRXfCTnuD0n0jnHfM%2FI7PbCMcwjjWHVbc1knFNaB9UU%2BDfhLByYa%2Fz9PRItst7U0eJFd72NPQiveY682rgAfIGbbxX5yOdNtcvb%2FA%2BgvGkMGtf0926iVHP7goLhNKya0EAEHdKulQntZs%3D&mkcid=1&mkrid=711-53200-19255-0&toolid=20023&campid=5339180264&customid=tel5339180264&siteid=0&mkevt=1"
+    },
+    "/systems/ps1": {
+      "sku": "ps1",
+      "model": "SCPH-5501 console only",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/314652860713?mkcid=1&mkrid=711-53200-19255-0&toolid=20023&campid=5339180264&customid=tel5339180264&siteid=0&mkevt=1"
+    },
+    "/systems/ps2": {
+      "sku": "ps2",
+      "model": "PS2 Slim SCPH-70012CB black",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/178179010314?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2Bo01nb5%2Fy7fUzlmAmTUyj3XEqCUThW2pBJs%2FslE9uUeUTkkjf%2Fp4CcMKDGNmArkdZE6bK4Y%2Fkr1ouAuAkFWBI4kThkbbLaMr%2Fv5ZUwtei9%2BctArIL0xxMoDkk%2FeiIcv6nwvXb%2B46XO0O00LPL8wGmKcuOhsiDOFzbVj2jnxj1Zd%2FltqIgeItLQAJfn5KzpSt8%3D&mkcid=1&mkrid=711-53200-19255-0&toolid=20023&campid=5339180264&customid=tel5339180264&siteid=0&mkevt=1"
+    },
+    "/systems/ps3": {
+      "sku": "ps3",
+      "model": "PS3 Slim CECH-2001A 120 GB",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/335517055248?mkcid=1&mkrid=711-53200-19255-0&toolid=20023&campid=5339180264&customid=tel5339180264&siteid=0&mkevt=1"
+    },
+    "/systems/original-xbox": {
+      "sku": "original-xbox",
+      "model": "Original Xbox X01267-001 black",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/277941675564?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8KL2ct00GP7EZ9uTtLlZXN%2FxBlWFwy4F1%2FE5RLEPYqGDaoQOSUYXKlnjBh8PCWqEgXmtIzNG0ADHIo7kwU2XVTkHrjwdqhzFew47Hu2Uj2ZNevADYst150WJToQy8BZWhzGaS6cgubV9piEarM3ixUe8o%2FV1ZW0z7Vg5i%2F2z55u5BbfGB0lccaSpL5G5e14qs%3D&mkcid=1&mkrid=711-53200-19255-0&toolid=20023&campid=5339180264&customid=tel5339180264&siteid=0&mkevt=1"
+    },
+    "/systems/xbox-360": {
+      "sku": "xbox-360",
+      "model": "Xbox 360 S 1439 250 GB with controller",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/920274228814?mkcid=1&mkrid=711-53200-19255-0&toolid=20023&campid=5339180264&customid=tel5339180264&siteid=0&mkevt=1"
+    },
+    "/systems/xbox-one": {
+      "sku": "xbox-one",
+      "model": "Xbox One S 1 TB white disc edition",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/365807078701?mkcid=1&mkrid=711-53200-19255-0&toolid=20023&campid=5339180264&customid=tel5339180264&siteid=0&mkevt=1"
+    },
+    "/systems/n64": {
+      "sku": "n64",
+      "model": "N64 NUS-001 charcoal with Jumper Pak",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/176519621188?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2Bh6mzaOfriUFHB9QRNCxJgsbO2ZDXXqcWwNs6yRp%2FNcZeGdVSrIHFlI0OKIkXUDw75F7kvTIugRnRzKf9YxqL5pLZ8H7tj2XSHiF2gZ7q41QS1u%2FsxbJEPM9MueEseJq7y6zEHi8uYooFVdZvJtatg8orSL48c6MUp9TiLbTAkAFjftZ0zpdmBGy6K71IH60I%3D&mkcid=1&mkrid=711-53200-19255-0&toolid=20023&campid=5339180264&customid=tel5339180264&siteid=0&mkevt=1"
+    },
+    "/systems/gamecube": {
+      "sku": "gamecube",
+      "model": "GameCube DOL-001 indigo console only",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/820497123003?mkcid=1&mkrid=711-53200-19255-0&toolid=20023&campid=5339180264&customid=tel5339180264&siteid=0&mkevt=1"
+    },
+    "/systems/ds": {
+      "sku": "ds",
+      "model": "DS Lite USG-001 black bundle",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/237089421756?mkcid=1&mkrid=711-53200-19255-0&toolid=20023&campid=5339180264&customid=tel5339180264&siteid=0&mkevt=1"
+    },
+    "/systems/3ds": {
+      "sku": "3ds",
+      "model": "Original 3DS CTR-001 Cosmo Black",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/920271147135?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FrQ2XkutwcWz60UxfzxfSz%2BAAAueuX3BOJA8M5eUV0ifSV%2Fu%2FHVn%2BMjuswEZqTMbPVocPwGW1KI%2BsIofshFbiqq2Xco5fIIU9mdZdg67Dkx2%2BkElfr%2FxqtpDkovE0ehVm12ZqVXco5OQlpDDFP6hXZSuGAl88OT%2Bb1FQTAU9u1W6EhBdIwN4Mvhw3z1t5Sg2A%3D&mkcid=1&mkrid=711-53200-19255-0&toolid=20023&campid=5339180264&customid=tel5339180264&siteid=0&mkevt=1"
+    },
+    "/systems/genesis": {
+      "sku": "genesis",
+      "model": "Sega Genesis Model 2 NTSC",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/265417711935?mkcid=1&mkrid=711-53200-19255-0&toolid=20023&campid=5339180264&customid=tel5339180264&siteid=0&mkevt=1"
+    },
+    "/systems/dreamcast": {
+      "sku": "dreamcast",
+      "model": "Dreamcast white launch edition",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/196001112747?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FibcO03uqerxqMo6S1Mj6RQcTbAgjvISeLjCRqM1L8yCvEul%2FHD9IwJabHWjeL2jA4t1Ve0z74ac4kpYTouKEi26LXm47wKD%2BJ8D%2BanOw9zdmZWutGMww98jfBVzYN4BFcoWjIJ5RfNX87t82wnMjUKC8%2BJ7xS%2FJ6jisVgldsGDutJt8oJYG%2BCjX25RJMr6U0%3D&mkcid=1&mkrid=711-53200-19255-0&toolid=20023&campid=5339180264&customid=tel5339180264&siteid=0&mkevt=1"
+    },
+    "/category/ps-controllers": {
+      "sku": "dualsense-wireless-controller",
+      "model": "DualSense white",
+      "condition": "New",
+      "url": "https://www.ebay.com/itm/166694585370?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8SkVVkbTe%2FTxB1f4yjJ8WedUKRJtrttrndC6Pu%2F69Htf%2Fz6KkuIWYxt8YmR9XwWUvvL7k%2FaehlccswnThpJGtH5cxPat2RWVmE2SRcSJyy0YCdyELDTxn8pU96oHZxPSoNS8G4TTIuurYv6VzCgQQp%2BKujMC4TrzyyI7k4y9A8sfmlWxLNfeOWDYnMU95HEBU%3D&mkcid=1&mkrid=711-53200-19255-0&toolid=20023&campid=5339180264&customid=tel5339180264&siteid=0&mkevt=1"
+    },
+    "/category/ps5-consoles": {
+      "sku": "playstation-5",
+      "model": "PS5 Slim disc edition CFI-2015 1 TB",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/307345167642?mkcid=1&mkrid=711-53200-19255-0&toolid=20023&campid=5339180264&customid=tel5339180264&siteid=0&mkevt=1"
+    }
+  }
+}

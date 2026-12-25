@@ -1,4 +1,4 @@
-import { lazy, Suspense } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import { Outlet, createBrowserRouter, type RouteObject } from "react-router";
 import { RouterProvider } from "react-router/dom";
 import AiroErrorBoundary from '../export-plugins/AiroErrorBoundary';
@@ -37,6 +37,9 @@ const routeTree: RouteObject[] = [{
 }];
 const router = createBrowserRouter(routeTree);
 export default function App() {
+  // Match the server tree until the client-only consent UI can mount.
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => { setMounted(true); }, []);
   return <>
       <RouterProvider router={router} />
       {/*
@@ -44,10 +47,10 @@ export default function App() {
         App.tsx is client-only (entry-server.tsx renders the route tree
         directly without importing App), so no SSR gate is needed here.
        */}
-      <CookieBannerErrorBoundary>
+      {mounted && <CookieBannerErrorBoundary>
         <Suspense fallback={null}>
           <CookieBanner />
         </Suspense>
-      </CookieBannerErrorBoundary>
+      </CookieBannerErrorBoundary>}
     </>;
 }
